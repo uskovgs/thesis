@@ -1,5 +1,7 @@
 project:
   type: book
+  resources:
+    - latex_src/dissertation.pdf
   post-render:
     - python3 scripts/render_english.py
 

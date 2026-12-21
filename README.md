@@ -77,7 +77,7 @@ Pandoc раскрывает макросы, а [filters/latex.lua](filters/latex
 
 **Флаг `--write` перезаписывает введение, три главы, заключение, страницу библиографии, приложение и `common/review.qmd`.** Сохраните ручные правки перед повторным импортом. Скрипт рассчитан на структуру этой диссертации. Стартовая страница, аннотация, преамбула и исходники в `latex_src/` сохраняются.
 
-Если изменились публикации, сначала обновите `references.bib` из `latex_src/biblio/author.bib` и `latex_src/biblio/external.bib`, затем выполните `Rscript scripts/fix-bib.R`. Для новой версии PDF используйте файлы `dissertation.pdf`, `dissertation.toc` и `dissertation.bbl` одной сборки. Из оглавления берутся номера страниц для ссылок на оригинал.
+Если изменились публикации, сначала обновите `references.bib` из `latex_src/biblio/author.bib` и `latex_src/biblio/external.bib`, затем выполните `Rscript scripts/fix-bib.R`. Для новой версии PDF используйте файлы `dissertation.pdf` и `dissertation.bbl` одной сборки.
 
 В PDF на страницах 65 и 74 два разных рисунка имеют номер 1.4. В HTML они пронумерованы 1.4 и 1.5, поэтому последующие рисунки первой главы также сдвинуты на единицу.
 

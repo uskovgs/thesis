@@ -1,7 +1,5 @@
 # SRGA J2306+1556: мощный рентгеновский, радиогромкий, сильно поглощенный квазар на z=0.44, обнаруженный обсерваторией СРГ {#sec-ch2}
 
-[Открыть в PDF · с. 92](latex_src/dissertation.pdf#page=92){.pdf-page target="_blank" rel="noopener"}
-
 {{< include common/preamble.qmd >}}
 
 \textit{Данная глава основана на работе 6 из списка публикаций по теме диссертации.}

@@ -1,7 +1,5 @@
 # X-ray properties of the luminous quasar PG 1634+706 at z = 1.337 from SRG and XMM-Newton observations {#sec-ch3}
 
-[Russian PDF · p. 138](latex_src/dissertation.pdf#page=138){.pdf-page target="_blank" rel="noopener"}
-
 {{< include common/preamble.qmd >}}
 
 *This chapter is based on [paper 4](https://www.srg.cosmos.ru/uploads/publications/298c711c34c63b9e32a56f47c86cce59.pdf) in the list of publications related to the dissertation.*

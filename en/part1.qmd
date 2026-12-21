@@ -1,7 +1,5 @@
 # Identification and physical properties of AGN candidates detected in the all-sky X-ray survey with the Mikhail Pavlinsky ART-XC telescope aboard SRG {#sec-ch1}
 
-[Russian PDF · p. 21](latex_src/dissertation.pdf#page=21){.pdf-page target="_blank" rel="noopener"}
-
 {{< include common/preamble.qmd >}}
 
 *This chapter is based on papers 1, 2, 3 and 5 in the list of publications related to the dissertation.*

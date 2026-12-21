@@ -33,5 +33,3 @@ Email: [dissovet@sai.msu.ru](mailto:dissovet@sai.msu.ru)
 The dissertation is available from the Dissertations Department of the Scientific Library of Moscow State University (27 Lomonosovsky Prospekt) and on the [university’s dissertation portal](https://dissovet.msu.ru/dissertation/3637).
 
 The dissertation abstract was distributed on 13 November 2025.
-
-[Russian PDF](latex_src/dissertation.pdf){.pdf-page target="_blank" rel="noopener"}

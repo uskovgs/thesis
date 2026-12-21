@@ -27,7 +27,7 @@ def check_edition(root, lang):
         assert doc.select_one(".thesis-brand").get_text() == "PhD Thesis by Grigory Uskov"
         assert doc.select_one('.thesis-tools a[href="https://github.com/uskovgs/Dissertation"]')
         assert doc.select_one('.thesis-tools a[download]')["href"].endswith("latex_src/dissertation.pdf")
-        assert doc.select_one(".quarto-title > h1 + a.pdf-page"), name
+        assert len(doc.select('a[href*="latex_src/dissertation.pdf"]')) == 1, name
         themes = doc.select("link.quarto-color-scheme[data-mode]")
         assert {theme["data-mode"] for theme in themes} == {"light", "dark"}, name
         for theme in themes:
@@ -59,10 +59,6 @@ def check_edition(root, lang):
     assert cited == set(refs)
     pdf = Path("latex_src/dissertation.pdf")
     assert (output / pdf).read_bytes() == pdf.read_bytes()
-    for chapter, page in zip(("introduction", "part1", "part2", "part3", "conclusion", "references", "appendix"),
-                             (5, 21, 92, 138, 164, 165, 185)):
-        href = pages[chapter + ".html"].main.select_one("a.pdf-page")["href"]
-        assert href.endswith(f"{pdf}#page={page}"), (chapter, href)
     items = re.findall(r"\\bibitem\{([^}]+)\}", Path("latex_src/dissertation.bbl").read_text())
     assert [item.lower() for item in items] == [entry[4:].lower() for entry in refs]
     assert counts['img[src*="figures/"]'] == 168

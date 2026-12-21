@@ -1,7 +1,5 @@
 # Spectral features of the sources {#sec-a}
 
-[Russian PDF · p. 185](latex_src/dissertation.pdf#page=185){.pdf-page target="_blank" rel="noopener"}
-
 {{< include common/preamble.qmd >}}
 
 ::: {#tbl-ch1-lines}

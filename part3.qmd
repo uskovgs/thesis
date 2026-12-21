@@ -1,7 +1,5 @@
 # Рентгеновские свойства мощного квазара PG 1634+706 на z=1.337 по данным обсерваторий СРГ и XMM им. Ньютона {#sec-ch3}
 
-[Открыть в PDF · с. 138](latex_src/dissertation.pdf#page=138){.pdf-page target="_blank" rel="noopener"}
-
 {{< include common/preamble.qmd >}}
 
 \textit{Данная глава основана на работе 4 из списка публикаций по теме диссертации.}

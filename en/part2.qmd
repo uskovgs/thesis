@@ -1,7 +1,5 @@
 # SRGA J2306+1556, a luminous, radio-loud, heavily obscured X-ray quasar at z = 0.44 discovered by SRG {#sec-ch2}
 
-[Russian PDF · p. 92](latex_src/dissertation.pdf#page=92){.pdf-page target="_blank" rel="noopener"}
-
 {{< include common/preamble.qmd >}}
 
 *This chapter is based on [paper 6](https://www.srg.cosmos.ru/uploads/publications/0f18ce533099b44ceb80fe7577707071.pdf) in the list of publications related to the dissertation.*

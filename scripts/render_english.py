@@ -43,11 +43,6 @@ def decorate(page, lang):
                        ("affiliation", "https://iki.cosmos.ru/en")]:
         text = re.sub(f'(<p class="{field}">)([^<]+)',
                       lambda m: f'{m[1]}<a href="{url}">{m[2].strip()}</a> ', text, count=1)
-    pdf = re.search(r'<p>(<a [^>]*class="pdf-page"[^>]*>.*?</a>)</p>', text)
-    if pdf:
-        text = text.replace(pdf[0], "", 1)
-        link = pdf[1].replace('rel="noopener">', 'rel="noopener"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> ')
-        text = text.replace("</h1>", "</h1>\n" + link, 1)
     page.write_text(text)
 
 
@@ -76,8 +71,7 @@ def build():
             shutil.copy2(source, project / source.name)
         for path in ["styles.css", "common/litera-dark.scss", "common/theme.html",
                      "common/galleries.html", "filters/latex.lua", "csl/ieee.csl",
-                     "references-fixed.bib", "scripts/book_references.py",
-                     "latex_src/dissertation.pdf"]:
+                     "references-fixed.bib", "scripts/book_references.py"]:
             (project / path).parent.mkdir(exist_ok=True)
             shutil.copy2(root / path, project / path)
         for source in root.glob("en/common/*.qmd"):

@@ -35,5 +35,3 @@ Email: [dissovet@sai.msu.ru](mailto:dissovet@sai.msu.ru)
 
 Автореферат разослан 13 ноября 2025 года.
 
-[Открыть в PDF](latex_src/dissertation.pdf){.pdf-page target="_blank" rel="noopener"}
-

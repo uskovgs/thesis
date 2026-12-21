@@ -265,20 +265,7 @@ def introduction():
             "Список литературы содержит 174 наименования.\n\n{{< include common/review.qmd >}}\n")
 
 
-def pdf_pages():
-    toc = SRC / "dissertation.toc"
-    if not (SRC / "dissertation.pdf").is_file() or not toc.is_file():
-        return {}
-    starts = re.findall(r"^\\contentsline \{(?:chapter|appendix)\}.*\}\{(\d+)\}\{(?:chapter|appendix)",
-                        toc.read_text(), re.M)
-    names = ("introduction", "part1", "part2", "part3", "conclusion", "references", "appendix")
-    if len(starts) != len(names):
-        raise ValueError("Проверьте структуру dissertation.toc перед привязкой страниц PDF")
-    return dict(zip(names, starts))
-
-
 def write_book():
-    pages = pdf_pages()
     chapters = {
         "introduction": introduction(),
         "conclusion": "# Заключение {.unnumbered}\n\n" + INCLUDE
@@ -291,11 +278,6 @@ def write_book():
             text = text.replace("tab:time_stat", "tab:time_stat_pg")
         chapters[name] = chapter(text)
     for name, content in chapters.items():
-        if name in pages:
-            page = pages[name]
-            link = f"[Открыть в PDF · с. {page}](latex_src/dissertation.pdf#page={page})" \
-                   '{.pdf-page target="_blank" rel="noopener"}'
-            content = content.replace("\n", "\n\n" + link + "\n", 1)
         (ROOT / (name + ".qmd")).write_text(content)
     (ROOT / "common/review.qmd").write_text(prose(read_tex("common/section_review")).strip() + "\n")
 
