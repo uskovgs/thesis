@@ -25,7 +25,7 @@ def check_edition(root, lang):
         assert alternate["hreflang"] == ("en" if lang == "ru" else "ru")
         assert doc.select_one(".edition-picker [aria-current]")["lang"] == lang
         assert doc.select_one(".thesis-brand").get_text() == "PhD Thesis by Grigory Uskov"
-        assert doc.select_one('.thesis-tools a[href="https://github.com/uskovgs/Dissertation"]')
+        assert doc.select_one('.thesis-tools a[href="https://github.com/uskovgs/thesis"]')
         assert doc.select_one('.thesis-tools a[download]')["href"].endswith("latex_src/dissertation.pdf")
         assert len(doc.select('a[href*="latex_src/dissertation.pdf"]')) == 1, name
         themes = doc.select("link.quarto-color-scheme[data-mode]")
