@@ -1,0 +1,6 @@
+# References {.unnumbered}
+
+[Russian PDF · p. 165](latex_src/dissertation.pdf#page=165){.pdf-page target="_blank" rel="noopener"}
+
+::: {#refs}
+:::

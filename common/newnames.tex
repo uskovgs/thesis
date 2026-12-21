@@ -1,0 +1,202 @@
+% Новые переменные, которые могут использоваться во всём проекте
+% ГОСТ 7.0.11-2011
+% 9.2 Оформление текста автореферата диссертации
+% 9.2.1 Общая характеристика работы включает в себя следующие основные структурные
+% элементы:
+% актуальность темы исследования;
+\newcommand{\actualityTXT}{Актуальность темы исследования}
+% степень ее разработанности;
+\newcommand{\progressTXT}{Степень разработанности темы.}
+% цели и задачи;
+\newcommand{\aimTXT}{Цели диссертационной работы}
+\newcommand{\tasksTXT}{задачи}
+% научную новизну;
+\newcommand{\noveltyTXT}{Научная новизна}
+% теоретическую и практическую значимость работы;
+%\newcommand{\influenceTXT}{Теоретическая и практическая значимость}
+% или чаще используют просто
+\newcommand{\influenceTXT}{Научная и практическая значимость}
+% методологию и методы исследования;
+\newcommand{\methodsTXT}{Методология и методы исследования.}
+% положения, выносимые на защиту;
+\newcommand{\defpositionsTXT}{Основные положения, выносимые на~защиту:}
+% степень достоверности и апробацию результатов.
+\newcommand{\reliabilityTXT}{Достоверность}
+\newcommand{\probationTXT}{Апробация работы}
+
+\newcommand{\contributionTXT}{Личный вклад автора}
+\newcommand{\publicationsTXT}{Список публикаций по теме диссертации}
+
+\newcommand{\otherpublicationsTXT}{Иные публикации}
+
+
+%%% Заголовки библиографии:
+
+% для автореферата:
+\newcommand{\bibtitleauthor}{Публикации автора по теме диссертации}
+
+% для стиля библиографии `\insertbiblioauthorgrouped`
+\newcommand{\bibtitleauthorvak}{В изданиях из списка ВАК РФ}
+\newcommand{\bibtitleauthorscopus}{В изданиях, входящих в международную базу цитирования Scopus}
+\newcommand{\bibtitleauthorwos}{В изданиях, входящих в международную базу цитирования Web of Science}
+\newcommand{\bibtitleauthorother}{В прочих изданиях}
+\newcommand{\bibtitleauthorconf}{В сборниках трудов конференций}
+\newcommand{\bibtitleauthorpatent}{Зарегистрированные патенты}
+\newcommand{\bibtitleauthorprogram}{Зарегистрированные программы для ЭВМ}
+
+% для стиля библиографии `\insertbiblioauthorimportant`:
+\newcommand{\bibtitleauthorimportant}{Наиболее значимые \protect\MakeLowercase\bibtitleauthor}
+
+% для списка литературы в диссертации и списка чужих работ в автореферате:
+\newcommand{\bibtitlefull}{Список литературы} % (ГОСТ Р 7.0.11-2011, 4)
+
+% User defined
+\newcommand\arcmin{\hbox{$^\prime$}}
+\newcommand\arcsec{\hbox{$^{\prime\prime}$}}
+\newcommand\degr{\hbox{$^\circ$}}
+
+
+
+\newcommand\aap{Astronomy \& Astrophysics}                % Astronomy and Astrophysics
+\let\astap=\aap                          % alternative shortcut
+\newcommand\aapr{The Astronomy and Astrophysics Review}             % Astronomy and Astrophysics Review (the)
+\newcommand\aaps{Astronomy and Astrophysics Supplement Series}              % Astronomy and Astrophysics Supplement Series
+\newcommand\actaa{Acta Astron.}      % Acta Astronomica
+\newcommand\afz{Afz}                 % Astrofizika
+\newcommand\aj{AJ}                   % Astronomical Journal (the)
+\newcommand\ao{Appl. Opt.}           % Applied Optics
+\let\applopt=\ao                         % alternative shortcut
+\newcommand\aplett{Astrophys.~Lett.} % Astrophysics Letters
+\newcommand\apj{The Astrophysical Journal}   % Astrophysical Journal
+\newcommand\apjl{The Astrophysical Journal Letters}                % Astrophysical Journal, Letters
+\let\apjlett=\apjl                       % alternative shortcut
+\newcommand\apjs{The Astrophysical Journal Supplement Series}  % Astrophysical Journal, Supplement
+\let\apjsupp=\apjs                       % alternative shortcut
+% The following journal does not appear to exist! Disabled.
+\newcommand\apspr{Astrophys.~Space~Phys.~Res.} % Astrophysics Space Physics Research
+\newcommand\apss{Ap\&SS}             % Astrophysics and Space Science
+\newcommand\araa{The Annual Review of Astronomy and Astrophysics}             % Annual Review of Astronomy and Astrophysics
+\newcommand\arep{Astron. Rep.}       % Astronomy Reports
+\newcommand\aspc{ASP Conf. Ser.}     % ASP Conference Series
+\newcommand\azh{Azh}                 % Astronomicheskii Zhurnal
+\newcommand\baas{BAAS}               % Bulletin of the American Astronomical Society
+\newcommand\bac{Bull. Astron. Inst. Czechoslovakia} % Bulletin of the Astronomical Institutes of Czechoslovakia 
+\newcommand\bain{Bull. Astron. Inst. Netherlands} % Bulletin Astronomical Institute of the Netherlands
+\newcommand\caa{Chinese Astron. Astrophys.} % Chinese Astronomy and Astrophysics
+\newcommand\cjaa{Chinese J.~Astron. Astrophys.} % Chinese Journal of Astronomy and Astrophysics
+\newcommand\fcp{Fundamentals Cosmic Phys.}  % Fundamentals of Cosmic Physics
+\newcommand\gca{Geochimica Cosmochimica Acta}   % Geochimica Cosmochimica Acta
+\newcommand\grl{Geophys. Res. Lett.} % Geophysics Research Letters
+\newcommand\iaucirc{IAU~Circ.}       % IAU Cirulars
+\newcommand\icarus{Icarus}           % Icarus
+\newcommand\japa{J.~Astrophys. Astron.} % Journal of Astrophysics and Astronomy
+\newcommand\jcap{J.~Cosmology Astropart. Phys.} % Journal of Cosmology and Astroparticle Physics
+\newcommand\jcp{J.~Chem.~Phys.}      % Journal of Chemical Physics
+\newcommand\jgr{J.~Geophys.~Res.}    % Journal of Geophysics Research
+\newcommand\jqsrt{J.~Quant. Spectrosc. Radiative Transfer} % Journal of Quantitiative Spectroscopy and Radiative Transfer
+\newcommand\jrasc{J.~R.~Astron. Soc. Canada} % Journal of the RAS of Canada
+\newcommand\memras{Mem.~RAS}         % Memoirs of the RAS
+\newcommand\memsai{Mem. Soc. Astron. Italiana} % Memoire della Societa Astronomica Italiana
+\newcommand\mnassa{MNASSA}           % Monthly Notes of the Astronomical Society of Southern Africa
+\newcommand\mnras{Monthly Notices of the Royal Astronomical Society}             % Monthly Notices of the Royal Astronomical Society
+\newcommand\na{New~Astron.}          % New Astronomy
+\newcommand\nar{New Astronomy Review}    % New Astronomy Review
+\newcommand\nat{Nature}              % Nature
+\newcommand\nphysa{Nuclear Phys.~A}  % Nuclear Physics A
+\newcommand\pra{Phys. Rev.~A}        % Physical Review A: General Physics
+\newcommand\prb{Phys. Rev.~B}        % Physical Review B: Solid State
+\newcommand\prc{Phys. Rev.~C}        % Physical Review C
+\newcommand\prd{Phys. Rev.~D}        % Physical Review D
+\newcommand\pre{Phys. Rev.~E}        % Physical Review E
+\newcommand\prl{Phys. Rev.~Lett.}    % Physical Review Letters
+\newcommand\pasa{Publ. Astron. Soc. Australia}  % Publications of the Astronomical Society of Australia
+\newcommand\pasp{PASP}               % Publications of the Astronomical Society of the Pacific
+\newcommand\pasj{Publications of the Astronomical Society of Japan}               % Publications of the Astronomical Society of Japan
+\newcommand\physrep{Phys.~Rep.}      % Physics Reports
+\newcommand\physscr{Physica Scripta}      % Physica Scripta
+\newcommand\planss{Planet. Space~Sci.} % Planetary Space Science
+\newcommand\procspie{Proceedings of the Society of Photo-Optical Instrumentation}     % Proceedings of the Society of Photo-Optical Instrumentation Engineers
+\newcommand\rmxaa{Rev. Mex. Astron. Astrofis.} % Revista Mexicana de Astronomia y Astrofisica
+\newcommand\qjras{QJRAS}             % Quarterly Journal of the RAS
+\newcommand\sci{Science}             % Science
+\newcommand\skytel{Sky \& Telesc.}   % Sky and Telescope
+\newcommand\solphys{Sol.~Phys.}      % Solar Physics
+\newcommand\sovast{Soviet~Ast.}      % Soviet Astronomy (aka Astronomy Reports)
+\newcommand\ssr{Space Sci. Rev.}     % Space Science Reviews
+\newcommand\zap{Z.~Astrophys.}       % Zeitschrift fuer Astrophysik
+
+\def\srg{\textit{СРГ}}
+\def\art{\textit{ART-XC}}
+\def\ero{\textit{eROSITA}}
+\def\azt{АЗТ-33ИК}
+\def\rtt{РТТ-150}
+
+\newcommand{\ass}[1]{ARTSS1-#1}
+\newcommand{\sample}[1]{Выборка №#1}
+
+
+\def\xmm{\textit{XMM-Newton}}
+\def\xmmshort{\textit{XMM}}
+\def\swift{\textit{Swift}}
+\def\xrt{XRT}
+\def\einstein{\textit{Einstein}}
+\def\integral{\textit{ИНТЕГРАЛ}}
+\def\nustar{\textit{NuSTAR}}
+
+
+\def\rosat{\textit{ROSAT}}
+\def\gaia{\textit{Gaia}}
+\def\wise{\textit{WISE}}
+
+\def\nh{N_{\textrm{H}}}
+\def\nhmw{N_{\textrm{H}}^{MW}}
+\def\lx{L_{\textrm{X}}}
+\def\mbh{M_{\textrm{BH}}}
+\def\ledd{L_{\textrm{Edd}}}
+\def\lbol{L_{\textrm{bol}}}
+
+\def\fmean{\langle f\rangle}
+
+\def\pg{PG\,1634+706}
+
+\def\fwhm{FWHM}
+\def\fwhmmes{FWHM_{\textrm{mes}}}
+\def\fwhmres{FWHM_{\textrm{res}}}
+
+\def\ha{\textrm{$H\alpha$}}
+\def\hb{\textrm{$H\beta$}}
+\def\hd{\textrm{$H\delta$}}
+\def\hg{\textrm{$H\gamma$}}
+\def\o3hb{\textrm{$\lg({}[OIII]\lambda5007/H\beta)$}}
+\def\n2ha{\textrm{$\lg({}[NII]\lambda6584/H\alpha)$}}
+
+\def\ra{R_{\textrm{a}}}
+\def\re{R_{\textrm{e}}}
+
+
+
+%%% srgaj2306
+
+\def\othreehb{\textrm{$\log({}[OIII]\lambda5007/H\beta)$}}
+\def\ntwoha{\textrm{$\log({}[NII]\lambda6584/H\alpha)$}}
+\def\srga{SRGA\,J230631.0+155633}
+\def\srgas{SRGA\,J2306+1556}
+\def\sdss{SDSS\,J230630.38+155620.4}
+
+\def\NH{N_{\textrm{H}}}
+\def\Lx{L_{\textrm{X}}}
+\def\Lbol{L_\textrm{bol}}
+\def\Lhx{L_\textrm{HX}}
+
+
+\def\Mgal{M_\textrm{gal}}
+\def\tausfh{\tau_\textrm{SFH}}
+\def\tage{t_\textrm{age}}
+\def\Mbh{M_\textrm{BH}}
+\def\Mbulge{M_\textrm{bulge}}
+\def\Msun{M_\odot}
+
+\newcommand{\comm}[1]{\textcolor{red}{#1}}
+\definecolor{darkgreen}{rgb}{0,0.5,0}
+\newcommand{\uskov}[1]{\textcolor{darkgreen}{#1}}
+\newcolumntype{P}[1]{>{\centering\arraybackslash}p{#1}}

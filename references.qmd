@@ -1,0 +1,6 @@
+# Список литературы {.unnumbered}
+
+[Открыть в PDF · с. 165](latex_src/dissertation.pdf#page=165){.pdf-page target="_blank" rel="noopener"}
+
+::: {#refs}
+:::

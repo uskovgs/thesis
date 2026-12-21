@@ -1,0 +1,26 @@
+# LaTeX — оставить только PDF
+!latex_src/dissertation.pdf
+
+# Quarto
+.quarto/
+_book/
+_freeze/
+_manuscript/
+
+# RStudio
+.Rproj.user/
+.Rhistory
+.RData
+*.Rproj
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Временные файлы
+*.zip
+*.log
+themes.html

@@ -1,0 +1,47 @@
+The **Introduction** explains the motivation, objectives, originality and practical significance of the research. It outlines the findings presented for defense and the author’s contribution, lists the conferences at which preliminary and final results were presented, gives the relevant publications and other papers, and describes the structure and content of the dissertation.
+
+**Chapter 1** presents the optical identification of AGN candidates detected by \art during the \srg all-sky survey.
+
+The chapter first describes how we selected AGN candidates from preliminary and final \art catalogs. The relatively small sample allows us to identify and study each source individually. Following optical identification, we use \ero data where available to refine X-ray positions to within a few arcseconds.
+
+The next section describes optical spectroscopy with two 1.5 m class telescopes, AZT-33IK with the ADAM spectrograph and RTT-150 with TFOSC. We also use archival SDSS spectra and, for southern sources ($\delta<-20^\circ$), 6dF spectra. We describe the instruments, the observing procedure followed by the author and colleagues, and the reduction of optical spectra.
+
+We then specify which \srg surveys provided the \art and \ero spectra and describe a uniform procedure for extracting and preparing the spectra for analysis.
+
+The results section explains how we measured redshifts, optical line fluxes, equivalent widths and intrinsic line widths corrected for instrumental broadening. We analyzed \art and \ero spectra with XSPEC, adopting a power-law continuum with Galactic and intrinsic photoelectric absorption. Several objects exhibit a soft excess. Some have substantial intrinsic absorption ($\nh>10^{22}$ cm$^{-2}$), and two are Compton-thick AGN candidates ($\nh>10^{24}$ cm$^{-2}$). Our classification uses the presence of broad $H\alpha$ and $H\beta$ lines and a BPT diagram based on flux ratios of nearby lines. For type 1 Seyferts we estimate black hole masses from the luminosities and widths of broad $\ha$ and $\hb$ lines, as well as bolometric luminosities and Eddington ratios. A $\nh$–$\Gamma$ diagram shows agreement between the gas column density and optical type. We find a correlation between infrared color $W1-W2$ and 4–12 keV luminosity. A comparison of X-ray and radio luminosities for radio detections identifies one radio-loud source.
+
+The final section summarizes these results.
+
+
+**Chapter 2** presents a multiwavelength study of the quasar SRGA J2306+1556 discovered in the \srg/\art all-sky survey.
+
+The chapter opens with the motivation and objectives for studying this rare, powerful, radio-loud and heavily obscured quasar at $z\simeq0.44$.
+
+The X-ray section describes the discovery in \ass{2} and the initial source properties. Nearly simultaneous pointed \art and \swift/\xrt observations refined the position and provided broadband X-ray coverage (0.3–20 keV). Joint spectral analysis revealed substantial intrinsic absorption ($\nh \sim 2 \times 10^{23}$ cm$^{-2}$) and no evidence of reflection. The \art data show no rapid variability at 4–16 keV. Comparison of survey and pointed \art fluxes reveals an order-of-magnitude change in X-ray luminosity.
+
+We then examine the multiwavelength properties. Archival SDSS and DESI spectra refine the redshift and optical type and allow classification using a BPT diagram. Long-term archival radio data show no detectable variability. The radio morphology is typical of an FR II source, with a core and two extended lobes whose hot spots are $\sim$​1 Mpc apart.
+
+We construct the spectral energy distribution (SED) from radio to X-ray wavelengths and estimate the bolometric luminosity using a template SED and photometry.
+
+The section on the host galaxy and central black hole uses photometric modeling and empirical relations to estimate the black hole mass and Eddington ratio.
+
+We place SRGA J2306+1556 in the context of the quasar population at $z\lesssim 0.5$ and show that its combination of X-ray luminosity, absorption and radio loudness is unique.
+
+The chapter closes by summarizing the key results and discussing the value of SRGA J2306+1556 as a benchmark for studying distant obscured quasars.
+
+
+**Chapter 3** examines the X-ray properties of PG 1634+706 with \srg and \xmm data.
+
+We aim to refine the X-ray properties of PG 1634+706 at $z=1.337$, one of the most luminous quasars, and interpret them in terms of disk and coronal physics. Its X-ray and bolometric luminosities are exceptionally high ($L_X \sim 10^{46}$ erg s$^{-1}$ and $L_\textrm{bol} \sim 10^{48}$ erg s$^{-1}$, respectively).
+
+We describe the X-ray observations and spectral extraction. The quasar was observed during the \srg calibration and performance verification phase. Nearly simultaneous \srg/\ero, \srg/\art and \xmm/EPN observations provided high photon statistics for spectral and variability studies.
+
+We then analyze short-term variability using \srg/\ero and \xmm/EPN. No statistically significant variability was detected within individual observations.
+
+We analyze the combined \ero and \art spectra separately from the EPN spectra. We test an absorbed power law and models including reflection. A broad ($\sim$​1 keV) iron emission line at 6.4 keV is detected with high significance.
+
+We trace the long-term evolution of PG 1634+706 over the full history of X-ray observations since 1981, covering $\sim$​17 years in the quasar rest frame. The 2–10 keV luminosity varies by a factor of $\sim$​2.5.
+
+The chapter concludes with a summary of the measured power-law slope $\Gamma=1.8$–1.9, a significant broad Fe K$\alpha$ line with weak continuum reflection, the absence of rapid variability and moderate long-term variability.
+
+The **Conclusion** discusses the implications of the findings for modern astronomy, their potential applications and prospects for future research.

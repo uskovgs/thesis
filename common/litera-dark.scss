@@ -1,0 +1,24 @@
+/*-- scss:defaults --*/
+// Retain Litera's type and spacing when switching modes.
+$body-bg: #151d25;
+$body-color: #e2e8ee;
+$headings-color: #edf5fb;
+$primary: #90d1f3;
+$link-color: $primary;
+$link-hover-color: #c4eaff;
+$text-muted: #b6c5d1;
+$border-color: #394957;
+$table-border-color: $border-color;
+$input-bg: #1e2a35;
+$input-color: $body-color;
+$input-border-color: #566a7a;
+$input-placeholder-color: $text-muted;
+$dropdown-bg: $input-bg;
+$dropdown-link-color: $body-color;
+$dropdown-link-hover-bg: #2b4051;
+$dropdown-link-hover-color: $headings-color;
+$popover-bg: $input-bg;
+$popover-body-color: $body-color;
+
+/*-- scss:rules --*/
+:root { color-scheme: dark; }

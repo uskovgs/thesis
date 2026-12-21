@@ -1,0 +1,43 @@
+<script>
+(() => {
+  const toggle = document.querySelector(".thesis-tools .quarto-color-scheme-toggle");
+  if (!toggle) return;
+  const offline = location.protocol === "file:";
+  const english = document.documentElement.lang.startsWith("en");
+  const dark = () => document.body.classList.contains("quarto-dark");
+
+  // Quarto uses localStorage on a server, but only in-page state for file URLs.
+  if (offline && new URLSearchParams(location.search).get("theme") === "dark" && !dark()) {
+    window.quartoToggleColorScheme();
+  }
+  toggle.setAttribute("role", "switch");
+  toggle.setAttribute("aria-label", english ? "Dark mode" : "Тёмная тема");
+  const icon = document.createElement("i");
+  icon.setAttribute("aria-hidden", "true");
+  toggle.replaceChildren(icon);
+  toggle.addEventListener("keydown", event => {
+    if (event.key === " ") {
+      event.preventDefault();
+      toggle.click();
+    }
+  });
+
+  function syncTheme() {
+    toggle.setAttribute("aria-checked", String(dark()));
+    toggle.title = english
+      ? (dark() ? "Switch to light mode" : "Switch to dark mode")
+      : (dark() ? "Включить светлую тему" : "Включить тёмную тему");
+    icon.className = dark() ? "bi-sun" : "bi-moon-stars";
+    if (!offline) return;
+    for (const link of document.querySelectorAll('a[href*=".html"]')) {
+      const url = new URL(link.href);
+      if (url.protocol !== "file:" || !url.pathname.endsWith(".html")) continue;
+      if (dark()) url.searchParams.set("theme", "dark");
+      else url.searchParams.delete("theme");
+      link.href = url.href;
+    }
+  }
+  syncTheme();
+  toggle.addEventListener("click", syncTheme);
+})();
+</script>

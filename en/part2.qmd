@@ -1,0 +1,602 @@
+# SRGA J2306+1556, a luminous, radio-loud, heavily obscured X-ray quasar at z = 0.44 discovered by SRG {#sec-ch2}
+
+[Russian PDF · p. 92](latex_src/dissertation.pdf#page=92){.pdf-page target="_blank" rel="noopener"}
+
+{{< include common/preamble.qmd >}}
+
+*This chapter is based on [paper 6](https://www.srg.cosmos.ru/uploads/publications/0f18ce533099b44ceb80fe7577707071.pdf) in the list of publications related to the dissertation.*
+
+## Introduction
+
+Active galactic nuclei span a wide range of luminosities. Excluding blazars, the brightest radiate more than $10^{47}$ erg s$^{-1}$ across the electromagnetic spectrum. Extragalactic surveys at various wavelengths show that luminous quasars were far more common in the past ($z\gtrsim 1$) than today (e.g., [@Ross2013; @Ueda2014; @Aird2015; @Shen2020]). This is generally attributed to strong evolution in supermassive black hole growth. The most massive black holes underwent their main episodes of accretion in the first few billion years after the Big Bang (e.g., [@Shankar2009; @Hirschmann2014; @Weinberger2018]).
+
+Much of the growth of SMBHs occurs in obscured AGN. An optically thick layer of cold gas and dust, usually associated with a torus, hides the primary ultraviolet emission of the accretion disk from view, largely as a result of orientation (see the review [@Hickox2018]). The torus also absorbs soft X-rays from the hot disk corona. Infrared and hard X-ray emission and relatively faint narrow optical emission lines may be the only observable signatures, making obscured AGN difficult to find and study. The fraction of obscured AGN remains a major open question. Strong evidence, particularly from the better studied nearby Universe, suggests that this fraction falls with increasing luminosity and Eddington ratio (e.g., [@Hasinger2008; @Merloni2014; @Ueda2014; @Sazonov2015; @Ricci2022]).
+
+The steep AGN luminosity function and declining obscured fraction make luminous obscured AGN extremely rare. Most lie at cosmological distances that preclude detailed observations. Finding nearby examples allows telescopes to collect enough photons for statistical analysis. This chapter presents one such rare object.
+
+We studied the heavily obscured quasar \srga (hereafter \srgas), discovered in a blind search in the all-sky X-ray survey with the Mikhail Pavlinsky \art telescope aboard \srg. We associated this bright X-ray source (4–12 keV flux $\sim 5\times 10^{-12}$ erg s$^{-1}$ cm$^{-2}$) with \sdss, which has an archival spectrum in Sloan Digital Sky Survey Data Release 16 (SDSS DR16) [@sdss_dr16]. From this spectrum we identified a type 2 quasar [@pavlinsky2022; @sazonov2024] at redshift $0.4386$. Its intrinsic X-ray luminosity during the \srg/\art survey therefore exceeded $4\times 10^{45}$ erg s$^{-1}$. Almost all known quasars this luminous are more distant. Archival data also showed that \srga is radio-loud. We arranged pointed follow-up observations with \srg/\art and the \xrt telescope [@burrows2005] aboard the Neil Gehrels \swift Observatory [@gehrels2004]. These revealed strong absorption in the X-ray spectrum.
+
+We investigate the physical properties of \srgas using nearly all available multiwavelength data. We adopt $H_0=70$ km s$^{-1}$ Mpc$^{-1}$, $\Omega_\Lambda = 0.7$ and $\Omega_\textrm{m}=0.3$.
+
+## X-ray observations {#sec-ch2-xray}
+
+### Discovery and observations in the SRG/ART-XC all-sky survey
+
+::: {#tbl-obs}
+
+```{=latex}
+\begin{tabular}{lcc}
+\toprule
+Date & Observatory/telescope/mode & Exposure, s\\
+\midrule
+2020-06-03  & \srg/\art/survey & 23  \\
+2020-12-07  & \srg/\art/survey & 22 \\
+2021-06-08  & \srg/\art/survey & 25 \\
+2021-12-11  & \srg/\art/survey & 24 \\
+2023-06-03   & \srg/\art/pointed & 72900 \\
+2023-06-09   & \swift/XRT/pointed & 2300 \\
+2023-12-13   & \srg/\art/survey & 26 \\
+2024-06-15   & \srg/\art/survey &  26 \\
+2024-12-17   & \srg/\art/survey &  26 \\
+\bottomrule
+\end{tabular}
+```
+
+Log of X-ray observations of \srgas.
+:::
+
+The source was first detected at 4–12 keV in the combined \art map from the first two six-month scans of the \srg survey (\ass{2}, [@pavlinsky2022]). The updated catalog based on four passes confirmed the detection (\ass{5}, [@sazonov2024]).^[The catalog also includes the fifth scan for $\sim 40$% of the sky.] Its designations in \ass{2} and \ass{5} are SRGA J230630.9+155637 and SRGA J230631.0+155633, respectively. To our knowledge, it does not appear in published X-ray catalogs from other missions. The ARTSS1-5 statistical position uncertainty is $R_{98}=23.2\arcsec$ (98% confidence radius, Fig. [-@fig-img-xray]).
+
+In October 2023 \art resumed the all-sky survey. By the time we prepared our paper [@uskov2025], it had scanned \srgas three more times. Table [-@tbl-obs] gives the dates and vignetting-corrected exposures for all seven \srg/\art scans.
+
+### Pointed SRG/ART-XC observation
+
+To measure the spectrum of \srgas, we obtained pointed hard X-ray observations with \srg/\art in June 2023, followed six days later by soft X-ray observations with \swift/\xrt (Table [-@tbl-obs]).
+
+We pointed \art (ID 12310089001) at the proposed optical counterpart \sdss. The 36 arcmin diameter field also covers the surrounding sky. All seven telescope modules operated during the observation. We excluded several intervals of poor data totaling about 300 s.
+
+Using attitude data from the onboard GYRO inertial navigation system, we located the source at RA=23h06m30.4s, Dec=+15\degr 56\arcmin 17\arcsec with a 98% statistical uncertainty of $r_{98}=2\arcsec$. We obtained this confidence region by maximum-likelihood fitting of the telescope point spread function (PSF) to the image. Given the accuracy of the current \art PSF model, we evaluated the likelihood on maps with 2\arcsec pixels. The 98% confidence region fell within one pixel. Including a systematic uncertainty of 7\arcsec in attitude determination gives an estimated total position uncertainty of 7.3\arcsec.
+
+::: {#fig-img-xray layout-ncol="3"}
+
+![](figures/srgaj2306/artss15_image.png){fig-alt="artss15_image" group="fig-img-xray" loading="lazy"}
+
+![](figures/srgaj2306/artxc_image.png){fig-alt="artxc_image" group="fig-img-xray" loading="lazy"}
+
+![](figures/srgaj2306/xrt_image.png){fig-alt="xrt_image" group="fig-img-xray" loading="lazy"}
+
+Smoothed X-ray images of \srgas from \ass{5} at 4–12 keV (left) and pointed observations with \srg/\art at 4–12 keV (center) and \swift/\xrt at 0.3–10 keV (right, Table [-@tbl-obs]). The red circle at left marks the 98% confidence region of radius 23.2\arcsec. In the other panels solid red circles show source extraction radii of 90\arcsec for \art and 28.32\arcsec for \xrt. Dashed green annuli mark background regions at 4\arcmin–8\arcmin for \art and 142\arcsec–260\arcsec for \xrt. The \art aperture is centered on \sdss and the \xrt aperture on the X-ray position, just 6.5\arcsec apart.
+:::
+
+We extracted source and background spectra using the standard \art package adapted to this study and current calibrations. We constructed photon, exposure and vignetting maps for each energy interval. We used a 90\arcsec aperture centered on the optical position and a background annulus from 4\arcmin to 8\arcmin (Fig. [-@fig-img-xray]). Charged particles dominate the \art background. The extragalactic X-ray background contributes only $\sim 3$% at 4–12 keV and even less above this band [@sazonov2024]. The particle component depends weakly on detector position. Using model background maps from blank survey fields, we verified that assuming a uniform background has negligible impact on the spectrum. We therefore scaled the background spectrum only by the ratio of extraction areas.
+
+During the pointing, \art detected another source (23h06m44s, +15d48m11s) 9\arcmin from \srgas.
+Its 4–12 keV flux is $\sim2\times10^{-13}$ erg s$^{-1}$ cm$^{-2}$ and its detection likelihood of 41.2 indicates a secure detection. Its faintness and large off-axis angle make its contribution to both source and background spectra negligible.
+
+We restricted spectral analysis to 4–20 keV because the background dominates above 20 keV.
+
+To search for rapid variability during the pointing, we extracted counts in several bands between 4 and 16 keV within 1\arcmin of \sdss. We retained the background counts because the \art background is very stable on these timescales.
+
+### Pointed Swift/XRT observation
+
+The \swift observatory observed the source as a Target of Opportunity (ID 18931). We processed \swift/\xrt data (Target ID 00016070) through the University of Leicester service^[<https://www.swift.ac.uk/user_objects>], which uses HEASOFT v6.32^[<https://www.heasarc.gsfc.nasa.gov/docs/software/heasoft>].
+
+We pointed at \sdss and detected the target securely in the \swift/\xrt image (Fig. [-@fig-img-xray]) at RA=23h06m30.4s, Dec=$15\degr 56\arcmin 14\arcsec$. The standard star-tracker position from the \swift pipeline has a 6.3\arcsec uncertainty, combining the 90% statistical radius $r_{90}=5.2\arcsec$ and a systematic error of 3.5\arcsec in quadrature. An enhanced position was unavailable because an attitude control anomaly affected the UVOT data [@roming2005] during this observation (Leicester Swift Helpdesk, private communication). Assuming a Gaussian source profile, we estimate a 98% statistical radius $r_{98}\approx 1.3 r_{90}=6.8\arcsec$ for comparison with \art. Adding the systematic error gives a conservative total uncertainty of 7.6\arcsec.
+
+We used event grades 0–12 in Photon Counting (PC) mode and single-pass centroiding with up to 10 attempts. We extracted the source spectrum within $28.3\arcsec$ of the X-ray position and the background from an annulus between 142\arcsec and 260\arcsec (Fig. [-@fig-img-xray]). We adopted the recommended \xrt energy range of 0.3–10 keV.
+
+No other source lies within either extraction region. The nearest pipeline detection is 6\arcmin away and cannot contaminate the spectra.
+
+### X-ray spectrum {#sec-ch2-xrayspec}
+
+We fitted the \swift/\xrt and \srg/\art spectra jointly in *XSPEC* (version 12.12.0, [@arnaud96]) using the C statistic.
+We grouped the \xrt source spectrum to at least three counts per energy bin. The resulting 0.3–5.73 keV spectrum contains nine counts.
+We grouped the \art spectrum to at least 20 counts per bin. It contains 2701 counts at 4–20 keV.
+
+::: {#fig-art-swift-spec layout-ncol="1"}
+
+![](figures/srgaj2306/SRGAJ230631+155633_pow.png){fig-alt="SRGAJ230631+155633_pow" group="fig-art-swift-spec" loading="lazy"}
+
+Upper panel, the spectrum of \srgas from \srg/\art (orange) and \swift/\xrt (green) with an absorbed power-law fit. The \art spectrum is rebinned for clarity. The lower panel shows the data-to-model ratio. Table [-@fig-art-swift-spec] lists the model parameters. Errors are at $1\sigma$ confidence.
+:::
+
+In the standard AGN picture, Comptonization of disk photons in the hot corona produces a power law with a high-energy cutoff [@sunyaev80; @haardt91], typically above $\sim 100$ keV (e.g., [@malizia2020]). Photoelectric absorption produces a low-energy cutoff. Our \art spectrum extends only to 20 keV ($\approx29$ keV in the rest frame of \srgas), so we neglected the high-energy cutoff and modeled the power law with Galactic and intrinsic absorption. In *XSPEC* notation the model is
+
+$$
+\mathrm{TBABS} \times \mathrm{ZTBABS} \times \mathrm{CFLUX} \times \mathrm{ZPOWERLAW}.
+$$ {#eq-pl}
+
+Here \textsc{tbabs} describes Galactic interstellar absorption [@wilms2000]. We adopted the HI4PI survey [@bekhti16] hydrogen column toward \srgas, $\nhmw=5.7\times 10^{20}$ cm$^{-2}$, and solar abundances. We used \textsc{ztbabs} with standard abundances for intrinsic absorption $\nh$. The power law is characterized by photon index $\Gamma$ and absorption-corrected observed-frame 4–10 keV flux (\textsc{cflux}) $F_{\textrm{4-10}}^{PL}$.
+
+This model fits the joint \xrt and \art spectrum well (Fig. [-@fig-art-swift-spec]). Table [-@tbl-xray-params] gives the spectral parameters.
+
+::: {#tbl-xray-params}
+
+```{=latex}
+\begin{tabular}{lllllllll}
+\toprule
+$\nhmw$ & $\nh$ & $F_{\textrm{4-10}}^{PL}$ & $\Gamma$ & $F_{\textrm{4-10}}^{PEXRAV}$ & $E$ & $EW$ & $\sigma_{\textrm{line}}$ & $Cstat$ (dof)\\
+$10^{22}$\,cm$^{-2}$ & $10^{22}$\,cm$^{-2}$ & $10^{-13}$\,erg\,s$^{-1}$\,cm$^{-2}$ & & $10^{-13}$\,erg\,s$^{-1}$\,cm$^{-2}$ & keV & keV & keV & \\
+\midrule
+\multicolumn{9}{l}{\textsc{\textbf{tbabs$\times$ztbabs$\times$cflux$\times$zpowerlaw}}}\\
+$0.057$ (fixed) & $24_{-15}^{+31}$ & $8_{-2}^{+5}$ & $2.0_{-0.5}^{+0.7}$ &  &  &  &  & 57.4 (65)\\
+\multicolumn{9}{l}{\textsc{\textbf{tbabs(ztbabs$\times$cflux$\times$zpowerlaw + cflux2$\times$pexrav)}}}\\
+$0.057$ (fixed) & $18_{-8}^{+10}$ & $7.6_{-1.5}^{+0.7}$ & $1.80$ (fixed) & $< 0.6$ &  &  &  & 57.8 (65)\\
+\multicolumn{9}{l}{\textsc{\textbf{tbabs(ztbabs$\times$cflux$\times$ zpowerlaw + zgauss)}}}\\
+$0.057$ (fixed) & $19_{-8}^{+11}$ & $7.6_{-0.8}^{+0.9}$ & $1.80$ (fixed) &  & $6.4$ (fixed) & $< 1.3$ & $0.01$ (fixed) & 57.4 (65)\\
+\bottomrule
+\end{tabular}
+```
+
+X-ray spectral parameters.
+:::
+
+::: {.notes}
+
+Uncertainties and upper limits are at 90% confidence. “Fixed” indicates a parameter held constant during fitting.
+
+:::
+
+The fit clearly establishes heavy intrinsic absorption. The strong degeneracy with photon index prevents a precise measurement of the column density (Fig. [-@fig-pow-nh-gamma]). At 90% confidence, $\nh$ ranges from $10^{23}$ cm$^{-2}$ to $6\times 10^{23}$ cm$^{-2}$.
+
+::: {#fig-pow-nh-gamma layout-ncol="1"}
+
+![](figures/srgaj2306/SRGAJ230631+155633_nh_gamma.png){fig-alt="SRGAJ230631+155633_nh_gamma" group="fig-pow-nh-gamma" loading="lazy"}
+
+Joint 68%, 90% and 99% confidence regions for $\nh$ and $\Gamma$ in the \textsc{tbabs$\times$ztbabs$\times$cflux$\times$zpowerlaw} model.
+:::
+
+The power-law slope $\Gamma=2.0_{-0.5}^{+0.7}$ is typical of AGN. The strong absorption likely arises in a dense dusty torus. Radiation from the central source can reflect off the torus toward the observer, producing an additional spectral component. We therefore added \textsc{pexrav} [@magdziarz1995] to our model,
+
+$$
+\mathrm{TBABS}\,(\mathrm{ZTBABS} \times \mathrm{CFLUX} \times \mathrm{ZPOWERLAW} + \mathrm{CFLUX2} \times \mathrm{PEXRAV})
+$$ {#eq-pl-pex}
+
+We fixed the photon index at 1.8 for both \textsc{zpowerlaw} and the incident continuum in \textsc{pexrav}. We set rel\_refl negative to isolate reflection and again neglected the high-energy cutoff. We fixed the inclination cosine at 0.5 and adopted solar abundances for elements heavier than helium [@anders&grevesse1989]. The only free reflection parameter was the observed-frame 4–10 keV flux corrected for Galactic absorption (\textsc{cflux2}), $F_{\textrm{4-10}}^{PEXRAV}$.
+
+We found no evidence of reflection (Table [-@tbl-xray-params]). At 90% confidence, the reflected flux is below 8% of the absorption-corrected power-law flux in the observed 4–10 keV band (5.8–14.4 keV in the quasar frame) and below 11% of the total observed flux in that band. For $\Gamma=1.8$ we constrain the column to $1.0\times 10^{23}$–$2.8\times 10^{23}$ cm$^{-2}$. At such moderate, Compton-thin columns, torus models predict a contribution below 15% of the total observed 5.8–14.4 keV emission, depending on geometry and orientation [@Melazzini2023]. This agrees with our upper limit for \srgas.
+
+Torus reflection should also produce a fluorescent iron K$\alpha$ line. We added a Gaussian component \textsc{zgauss} at rest-frame $E=6.4$ keV with a free normalization, equivalently a free equivalent width $EW$,
+
+$$
+\mathrm{TBABS} \left( \mathrm{ZTBABS} \times \mathrm{CFLUX} \times \mathrm{ZPOWERLAW} + \mathrm{ZGAUSS} \right).
+$$ {#eq-pl-gauss}
+
+We again fixed the spectral slope at $\Gamma=1.8$.
+
+The fit is almost insensitive to the Gaussian width for $\sigma_\textrm{line} <0.5$ keV. We fixed it at $0.01$ keV for the results in Table [-@tbl-xray-params]. The line remains undetected, with a 90% upper limit of 1.3 keV on its equivalent width. This is consistent with the predicted 6.4 keV line strength, $EW<200$ eV, for tori with $\nh \lesssim 3\times 10^{23}$ cm$^{-2}$ and solar iron abundance [@Melazzini2023].
+
+### Short-term variability {#sec-ch2-var}
+
+::: {#fig-artxc-lc layout-ncol="1"}
+
+![](figures/srgaj2306/lc_artxc_point.png){fig-alt="lc_artxc_point" group="fig-artxc-lc" loading="lazy"}
+
+Hourly light curves of \srgas in three X-ray bands during the \art pointing. Errors are $1\sigma$.
+:::
+
+We examined intraday variability by constructing hourly \art count-rate light curves in the main 4–12 keV band and two additional bands, 4–8 and 12–16 keV (Fig. [-@fig-artxc-lc]). We excluded the short \swift/\xrt observation ($\approx 40$ min), which yielded only ten counts from the source region at 0.3–10 keV.
+
+To test for flux variations within each band, we calculated the $\chi^2$ statistic^[The light curves contain $\gtrsim 25$ counts per bin at 4–8 and 4–12 keV and $\gtrsim 10$ counts per bin at 12–16 keV, permitting a Gaussian approximation.] as follows.
+
+$$
+\chi^2 = \sum_{i=1}^{N} \frac{(f_\textrm{i} - \overline{f})^2}{\sigma_\textrm{i}^2},
+$$ {#eq-chi2}
+
+Here $f_{\textrm{i}}$ is the count rate in the *i*th time bin, $\sigma_{\textrm{i}}$ its uncertainty, $\overline{f}$ the weighted mean count rate for the observation and $N$ the number of measurements. We define $1-p$ as the probability of obtaining a $\chi^2$ value above the measured value by chance for $\textrm{dof}=N-1$ degrees of freedom under the assumption of a constant rate.
+
+We estimated the amplitude of variability using the normalized excess variance, which corrects for flux measurement errors and normalizes the variance to the mean flux [@vaughan2003],
+
+$$
+\sigma^2_{\textrm{rms}} = \frac{S^2 - \overline{\sigma^2_{\textrm{err}}}}{\fmean^2},
+$$ {#eq-sigmarms}
+
+where
+
+$$
+S^2 = \frac{1}{N-1}\sum_{i=1}^{N}(f_{\textrm{i}} - \fmean)^2
+$$ {#eq-sigmarms-s}
+
+and
+
+$$
+\overline{\sigma^2_{\textrm{err}}} = \frac{1}{N}\sum_{i}^N \sigma_{\textrm{i}}^2.
+$$ {#eq-sigmarms-sigmaerr}
+
+We estimated the uncertainty in $\sigma_{\textrm{rms}}^2$ following [@turner1999],
+
+$$
+\delta\sigma_{\textrm{rms}}^2=\frac{s_D}{\fmean^2\sqrt{N}},
+$$ {#eq-sigmarms-err}
+
+where
+
+$$
+s^2_D = \frac{1}{N-1} \sum_{i=1}^{N}\{[(f_{\textrm{i}} - \fmean)^2 - \sigma^2_{\textrm{i}}] - \sigma^2_{\textrm{rms}}\fmean^2\}^2.
+$$ {#eq-sigmaerr}
+
+Table [-@tbl-time-stat] lists the mean count rate $\overline{R}$, $\chi^2 ({\textrm{dof}})$, $1-p$ and $\sigma_{\textrm{rms}}^2$ for each band. We found no significant variability ($1-p>0.05$) over the $\sim 20$ hours of the \art observation.
+
+::: {#tbl-time-stat}
+
+```{=latex}
+\begin{tabular}{lllll}
+\toprule
+Band, keV & $\overline{R}$, counts\,s$^{-1}$ & $\chi^2$ (dof) & $1-p$ & $\sigma^2_{\textrm{RMS}}$\\
+\midrule
+4--8 & $0.011$ & $21.88$ (20) & $0.35$ & $0.004\pm0.008$\\
+4--12 & $0.019$ & $11.39$ (20) & $0.94$ & $-0.0063\pm0.0022$\\
+12--16 & $0.004$ & $23.98$ (20) & $0.24$ & $0.02\pm0.03$\\
+\bottomrule
+\end{tabular}
+```
+
+Short-term X-ray variability statistics.
+:::
+
+### Long-term variability
+
+The \art survey and pointed observations (Table [-@tbl-obs]) allow us to probe changes on year-long timescales. We performed forced photometry within 71\arcsec of \sdss in the survey data. We converted count rates to 4–12 keV fluxes assuming a Crab-like spectrum^[As discussed in [@sazonov2024], the flux-to-count-rate conversion depends only weakly on spectral shape.] and applying a 96% aperture correction. We derived 90% upper limits from equation (7) of [@gehrels1986] with $S=1.282$ and estimated the background from 30–70 keV \art measurements (see [@sazonov2024]). Table [-@tbl-time-long-cnts] lists the fluxes.
+
+For the \art pointing we estimated the observed 4–12 keV flux using our baseline \textsc{cflux$\times$tbabs$\times$ztbabs$\times$zpowerlaw} model (Table [-@tbl-xray-params]). We obtained $(7.6\pm0.3)\times10^{-13}$ erg s$^{-1}$ cm$^{-2}$ at $1\sigma$ confidence (last row of Table [-@tbl-time-long-cnts]).
+
+::: {#fig-artxc-longterm-lc layout-ncol="1"}
+
+![](figures/srgaj2306/LC.png){fig-alt="LC" group="fig-artxc-longterm-lc" loading="lazy"}
+
+Long-term observed 4–12 keV light curve of \srgas. The lower axis shows observation dates and the upper axis shows elapsed time since the first observation in the source rest frame. Errors are $1\sigma$ and upper limits are at 90% confidence.
+:::
+
+::: {#tbl-time-long-cnts}
+
+```{=latex}
+\begin{tabular}{ccccc}
+\toprule
+\art\ scan & $S$ & $B$ & $1-p$ & $F_{4-12}$, $10^{-12}$\,erg\,s$^{-1}$\,cm$^{-2}$ \\
+\midrule
+1 & 4 & 0.69 & 0.005361 & $8_{-5}^{+7}$\\
+2 & 6 & 0.65 & 0.000060 & $13_{-6}^{+9}$\\
+3 & 1 & 0.79 & 0.544614 & $<8$\\
+4 & 3 & 0.71 & 0.035158 & $5_{-4}^{+7}$\\
+6 & 1 & 0.44 & 0.359156 & $<8$\\
+7 & 1 & 0.49 & 0.384645 & $<8$\\
+8 & 0 & 0.43 & 1.000000 & $<5$\\
+\midrule
+Pointed & & & & $0.76\pm0.03$ \\
+\bottomrule
+\end{tabular}
+```
+
+Detections of \srgas in individual \art all-sky scans.
+:::
+
+::: {.notes}
+
+$S$ and $B$ are the observed and predicted background counts in the source aperture at 4–12 keV. Under the null hypothesis of no source, the Poisson tail probability ($1-p$) is $Pr(N \geqslant S | \lambda=B$). The observed 4–12 keV flux is $F_{4-12}$. Uncertainties are $1\sigma$ and upper limits are at 90% confidence. The incomplete fifth \art survey from December 2021 to March 2022 did not cover \srgas.
+
+:::
+
+The 4–12 keV light curve (Fig. [-@fig-artxc-longterm-lc]) shows strong variability. The source was relatively bright during the first \art scans from June 3, 2020 to December 11, 2021. Its flux peaked at $13_{-6}^{+9}\times10^{-12}$ erg s$^{-1}$ cm$^{-2}$ in the second scan (December 7, 2020), although differences among the first four scans are statistically insignificant. The detection was highly significant in the second scan and less significant in the first and fourth (Table [-@tbl-time-long-cnts]). Combining the first four \art scans also yields a secure maximum-likelihood detection ($S/N=5.65$), with a mean flux of $(4.6\pm 1.6)\times10^{-12}$ erg s$^{-1}$ cm$^{-2}$ (4–12 keV, [@sazonov2024]). During the June 3, 2023 pointing the quasar was 9–30 times fainter than at its December 7, 2020 peak. After the survey resumed, the source went undetected on December 13, 2023, June 15, 2024 and December 17, 2024, although the upper limits are weak.
+
+We infer that \srgas probably underwent an X-ray outburst in 2020–2021 and was in a low state in June 2023. Given the absence of earlier data and later gaps, the outburst could have lasted $\sim 1$ year or longer in the quasar rest frame. Variable absorption cannot explain the change. Our spectral analysis in Section [-@sec-ch2-xrayspec] shows that intrinsic absorption reduced the observed 4–12 keV flux by only a factor of 1.3, much less than the decline from the high state in the \srg/\art survey to the pointed observation. The outburst therefore requires an increase in intrinsic luminosity. Clearing cold gas from the line of sight would be insufficient.
+
+Scattering of the central emission by the surrounding torus should produce an X-ray echo. Its form depends strongly on torus structure and orientation, but the inner radius $R_{\textrm{dust}}$ sets the minimum duration. For the estimated bolometric luminosity $\Lbol\sim 6\times 10^{46}$ erg s$^{-1}$ of \srgas (Section [-@sec-ch2-sed]), dust sublimation physics and AGN reverberation mapping imply $R_{\textrm{dust}}\sim 2$ pc (e.g., [@Mandal2024]). This corresponds to timescales exceeding $\sim 6$ years. The lack of strong reflection in the low state is therefore unsurprising.
+
+## Multiwavelength observations {#sec-ch2-multi}
+
+::: {#fig-desilis layout-ncol="1"}
+
+![](figures/srgaj2306/desilis_r.png){fig-alt="desilis_r" group="fig-desilis" loading="lazy"}
+
+LS DR10 optical *r*-band image. The solid red and dashed blue circles enclose the 98% confidence regions from the \srg/\art and \swift/\xrt pointings, with radii of 7.3\arcsec and 7.6\arcsec, respectively. Numbers identify optical sources in the overlap region (Table [-@tbl-objects]).
+:::
+
+::: {#tbl-objects}
+
+```{=latex}
+\begin{tabular}{cccccccccccccc}
+\toprule
+\multicolumn{7}{c}{LS} &
+\multicolumn{3}{c}{UKIRT HS} &
+\multicolumn{4}{c}{LS--WISE}  \\
+\multicolumn{1}{c}{Offset} &
+\multicolumn{1}{c}{RA} &
+\multicolumn{1}{c}{DEC} &
+\multicolumn{1}{c}{\emph{g}} &
+\multicolumn{1}{c}{\emph{r}} &
+\multicolumn{1}{c}{\emph{z}} &
+\multicolumn{1}{c}{Type} &
+\multicolumn{1}{c}{\emph{J}} &
+\multicolumn{1}{c}{\emph{K}} &
+\multicolumn{1}{c}{Class} &
+\multicolumn{1}{c}{\emph{W1}} &
+\multicolumn{1}{c}{\emph{W2}} &
+\multicolumn{1}{c}{\emph{W3}} &
+\multicolumn{1}{c}{\emph{W4}} \\
+\midrule
+\multicolumn{13}{c}{Source 1} \\
+0.0 & 346.62658 & 15.93905 & $21.17 \pm 0.02$ & $19.861 \pm 0.009$ & $18.791 \pm 0.015$ & SER & $17.8\pm 0.2$ & $15.77\pm0.12$ & Gal. & $14.606 \pm 0.008$  & $13.309 \pm 0.009$ & $9.28 \pm 0.02$ & $5.78\pm0.06$ \\
+\multicolumn{13}{c}{Source 2} \\
+6.3 & 346.62494 & 15.93828 & $24.14 \pm 0.19$ & $22.28 \pm 0.05$ & $21.37 \pm 0.10$ & REX & $-$ & $-$ & $-$ &  $18.09 \pm 0.13$ & $> 18.1$ & $>12.8$ & $ > 8.2$\\
+\multicolumn{13}{c}{Source 3} \\
+6.7 & 346.62603 & 15.93728 & $21.802 \pm 0.018$ & $19.900 \pm 0.005$ & $17.777 \pm 0.003$ & PSF & $16.19 \pm 0.03$  & $15.26\pm 0.04$ & Gal. &  $16.89 \pm 0.05$ & $15.76 \pm 0.06$ & $13.1 \pm 0.8$ & $ > 8.2$ \\
+7.3 & 346.62578 & 15.93717 & $23.84 \pm 0.11$ & $21.95 \pm 0.03$ & $19.727 \pm 0.018$ & PSF &  & & &  $15.328 \pm 0.012$ & $15.67 \pm 0.06$ & $>12.8$ & $10\pm3$\\
+\bottomrule
+\end{tabular}
+```
+
+Optical and infrared sources within the overlapping \srg/\art and \swift/\xrt localization regions.
+:::
+
+::: {.notes}
+
+The first seven columns give LS DR10 angular separations from \sdss in arcseconds, ICRS coordinates, AB magnitudes in *g*, *r* and *z*, and morphological types. The next three give UHS DR2 *J* and *K* Vega magnitudes and classifications (Gal. denotes a galaxy). The last four give *W1* through *W4* Vega magnitudes from forced \wise photometry at LS DR10 positions.
+
+:::
+
+Figure [-@fig-desilis] shows a $1\arcmin\times 1\arcmin$ *r*-band image around \srgas from the DESI Legacy Surveys (LS, [@dey2019]). Three optical/infrared objects lie in the overlap between the \srg/\art and \swift/\xrt regions. Table [-@tbl-objects] provides photometry from LS Data Release 10 (DR10) and UKIRT Hemisphere Survey Data Release 2 (UHS DR2, [@dye2018]).
+
+In addition to *g*, *r* and *z* photometry, LS DR10 includes mid-infrared (MIR) photometry from the *Wide-field Infrared Survey Explorer* (\wise). Forced photometry in *W1*, *W2*, *W3* and *W4* uses all \wise images through year 7 of NEOWISE-Reactivation, with optical positions and brightness profiles from LS. We retrieved the data online^[<https://datalab.noirlab.edu>] and calculated AB magnitudes for all seven bands from the fluxes in nanomaggies in ls\_dr10.tractor using $m = 22.5 - 2.5 \log_{10}{\textrm{flux}}$. We converted *W1* through *W4* to Vega magnitudes for comparison with standard MIR AGN diagnostics and propagated the flux uncertainties ($1 / \sqrt{\textrm{inverse   variance   of  flux}}$). For negative fluxes we estimated 2$\sigma$ upper limits. LS DR10 fluxes use the best-fitting profile for each object (Table [-@tbl-objects]).^[<https://www.legacysurvey.org/dr10/description>] The available profiles are point source (PSF), round exponential galaxy (REX), de Vaucouleurs or elliptical galaxy (DEV), exponential or spiral galaxy (EXP) and Sérsic (SER).
+
+UHS DR2 provides near-infrared (NIR) photometry in *J* and *K* calibrated on the Vega system. We used Petrosian magnitudes because they are better suited to extended sources.
+
+Source 1 is \sdss. It is extended in the optical image (Sérsic profile) and has a typical type 2 AGN spectrum (Section [-@sec-ch2-opt-spec]). Its color $W1-W2\approx 1.3$ lies well above the standard threshold $W1-W2=0.8$ for reliable AGN selection [@stern2012]. Assuming this is the counterpart, we can compare its MIR luminosity ($\lambda L_\lambda$ at 12 $\mu$m) with its 2–10 keV luminosity. Interpolating between *W3* and *W4*, where Galactic extinction is negligible, gives $\lambda L_\lambda (12 \mu{\textrm{m}}) \approx 2.7\times 10^{45}$ erg s$^{-1}$. The absorption-corrected rest-frame 2–10 keV luminosity was $6_{-3}^{+6}\times10^{45}$ erg s$^{-1}$ during the \srg/\art survey and much lower, $1.0_{-0.3}^{+0.8}\times10^{45}$ erg s$^{-1}$, during the pointing. Neglecting MIR variability, we obtain $\lambda L_\lambda (12 \mu{\textrm{m}})/L(2$–$10 \textrm{keV})=0.3\div 0.9$ and $1.5\div 3.9$ in the high and low X-ray states, respectively. We corrected the X-ray fluxes for intrinsic absorption using $\nh \sim 2\times 10^{23}$ cm$^{-2}$ from the spectral analysis and propagated its uncertainty. These estimates are close to the typical AGN ratio of 12 $\mu$m to 2–10 keV luminosity, $\sim 2$ [@Gandhi2009; @sazonov2012; @Asmus2015]. Source 1 is clearly an AGN and very likely the optical counterpart of \srgas.
+
+Source 2 is very faint. LS images suggest an extended object (Table [-@tbl-objects]), possibly a galaxy. UHS detects it in neither *J* nor *K*. No published optical spectrum is available, and \wise barely detects it. Its MIR color $W1-W2\lesssim 0.1$ strongly disfavors an AGN. We nevertheless tested the AGN counterpart hypothesis as for source 1. Using the *W1* measurement, upper limits in *W2*, *W3* and *W4*, and a power-law MIR spectrum typical of AGN (e.g., [@Mullaney2011]), we obtain an upper limit on $\lambda F_\lambda$ at rest-frame 12 $\mu$m of $3\times 10^{-15}$ erg s$^{-1}$ cm$^{-2}$ for $z<1$. The unabsorbed rest-frame 2–10 keV flux is $(3\div 14) \times 10^{-12}$ and $(1.0\div 1.6) \times 10^{-12}$ erg s$^{-1}$ cm$^{-2}$ in the high and low states, respectively, including uncertainty in the redshift-dependent intrinsic absorption. The ratio $\lambda L_\lambda$ (12 $\mu$m)/$L(2$–$10 \textrm{keV})$ is below $3\times 10^{-3}$, far lower than expected for an AGN. We rule out source 2 as the counterpart.
+
+Source 3 is a star at $660\pm 300$ pc with a significant proper motion of $20.5\pm1.0$ mas yr$^{-1}$ according to \gaia Data Release 3 [@gaiadr3collab]. Several observations suggest multiplicity. LS DR10 lists two point sources (PSF) separated by 0.95\arcsec. UHS DR2 classifies the object as a single galaxy. The \gaia astrometric solution has a renormalized unit weight error (RUWE) of 1.85, well above the single-star threshold of $\sim 1.3$ [@Castro2024]. This could be a binary. If associated with \srgas, it would have an absorption-corrected 2–10 keV luminosity of $\sim 10^{32}$ erg s$^{-1}$, possible for a cataclysmic variable (CV) with an additional unresolved white dwarf. However, fitting the joint \art and \xrt spectrum with an absorbed power law at $z=0$ yields $\nh = 7_{-4}^{+9} \times10^{22}$ (90% confidence). CVs do not exhibit such heavy absorption. Source 3 is also several optical magnitudes fainter than typical CVs with such high X-ray fluxes (e.g., [@Sazonov2006]).
+
+We conclude that \sdss (source 1) is the optical counterpart of \srgas. The ALeRCE light-curve classifier [@Sanchez2021] for the Zwicky Transient Facility (ZTF) alert stream^[<https://alerce.online>] recorded no optical flares from \sdss or any other object within 30\arcsec of \srgas in 2019–2025.
+
+### Optical spectra {#sec-ch2-opt-spec}
+
+On November 13, 2012 (MJD 56244), the SDSS Baryon Oscillation Spectroscopic Survey (BOSS, [@boss_survey2013]) obtained a spectrum of SDSS J230630.38+155620.4 with the 2.5 m telescope at Apache Point Observatory in New Mexico, USA. The BOSS spectrograph [@boss_spectrograph2013] covers 3560–10400 Å with a resolution of 2–5 Å. The mean full width at half maximum across the red and blue channels is $\fwhmres = 3.2$ Å. The observation used plate 6134 and fiber 337.
+
+::: {#fig-sdss-spec layout-ncol="1"}
+
+![](figures/srgaj2306/spec_sdss_desi.png){fig-alt="spec_sdss_desi" group="fig-sdss-spec" loading="lazy"}
+
+The upper and lower panels show the SDSS and DESI spectra, respectively. Both are corrected for Galactic extinction, with emission lines labeled. A five-bin moving average smooths the spectra for display.
+:::
+
+Figure [-@fig-sdss-spec] shows the spectrum retrieved from the SDSS Science Archive Server^[<https://dr16.sdss.org/optical>] without further reduction. A poor line fit led the automated SDSS pipeline (v5\_13\_2) to classify the source incorrectly as “QSO BROADLINE.” We therefore reanalyzed the lines.
+
+We first corrected for Galactic extinction using $E(B-V)=0.20$ from the IRSA Galactic Dust Reddening and Extinction service^[<https://irsa.ipac.caltech.edu/applications/DUST>] at the source position, based on the maps in [@schlafly2011]. We assumed $R_\textrm{V}=3.1$ and applied the extinction curve from [@cardelli1989].
+We fitted Gaussian profiles to all identified lines to determine the redshift and modeled the continuum with polynomials. We divided the spectrum into 6200 Å < $\lambda$ < 7000 Å (H$\alpha$), 4200 Å < $\lambda$ < 5100 Å (H$\beta$) and 3317 Å < $\lambda$ < 4000 Å, excluding $\lambda=$​3860–3880 Å. We fitted lines and continuum simultaneously within each interval. The centroids yielded a barycentric redshift $z=0.43891 \pm 0.00008$ ($1\sigma$ uncertainty). We derived the confidence interval using Student’s *t* distribution. The corresponding luminosity distance is $2426.32\pm0.5$ Mpc for our adopted cosmology.
+
+#### Emission lines {#sec-ch2-opt-lines}
+
+::: {#tbl-lines}
+
+```{=latex}
+\begin{tabular}{lcccc}
+\toprule
+Line & Wavelength, \AA & Flux, $10^{-15}$ erg\,s$^{-1}$\,cm$^{-2}$ & EW, \AA & FWHM, $10^2$\,km\,s$^{-1}$\\
+\midrule
+{}[NeV]$\lambda$3346 & $4814.0\pm0.3$ & $0.269\pm0.018$ & $-17.8\pm1.1$ & $6.1\pm0.7$\\
+{}[NeVI]$\lambda$3426 & $4930.83\pm0.12$ & $0.601\pm0.017$ & $-37.2\pm1.0$ & $5.1\pm0.2$\\
+{}[OII]$\lambda$3726 & $5364.33\pm0.08$ & $1.100\pm0.019$ & $-61.4\pm1.0$ & $5.45\pm0.15$\\
+H$\epsilon$ & $5710.4\pm0.5$ & $0.29\pm0.02$ & $-17.3\pm1.3$ & $6.3\pm0.8$\\
+H$\gamma$ & $6246.0\pm0.3$ & $0.302\pm0.019$ & $-13.2\pm0.8$ & $4.0\pm0.4$\\
+HeII & $6743.9\pm0.3$ & $0.251\pm0.014$ & $-9.5\pm0.5$ & $4.4\pm0.4$\\
+H$\beta$ & $6996.02\pm0.12$ & $0.812\pm0.017$ & $-28.6\pm0.5$ & $5.01\pm0.17$\\
+{}[OIII]$\lambda$4959 & $7136.57\pm0.04$ & $3.10\pm0.02$ & $-105.5\pm0.8$ & $4.90\pm0.06$\\
+{}[OIII]$\lambda$5007 & $7205.33\pm0.02$ & $9.40\pm0.05$ & $-314.4\pm1.6$ & $4.78\pm0.03$\\
+{}[OI]$\lambda$6300 & $9068.6\pm0.8$ & $0.154\pm0.019$ & $-4.9\pm0.5$ & $4.2\pm0.9$\\
+{}[NII]$\lambda$6548 & $9421.3\pm1.0$ & $0.41\pm0.05$ & $-12.8\pm1.6$ & $4.4\pm1.0$\\
+H$\alpha$ & $9443.90\pm0.19$ & $4.11\pm0.10$ & $-124\pm3$ & $5.4\pm0.2$\\
+{}[NII]$\lambda$6584 & $9474.5\pm0.4$ & $1.22\pm0.06$ & $-36.9\pm1.6$ & $4.8\pm0.4$\\
+{}[SII]$\lambda$6716 & $9664.5\pm1.2$ & $0.47\pm0.07$ & $-13.8\pm1.9$ & $4.8\pm1.0$\\
+{}[SII]$\lambda$6731 & $9686.5\pm1.6$ & $0.40\pm0.09$ & $-12\pm3$ & $5.1\pm1.8$\\
+\bottomrule
+\end{tabular}
+```
+
+Spectral lines of SDSS J230630.38+155620.4.
+:::
+
+::: {.notes}
+
+Wavelengths are in the observer frame and equivalent widths in the source rest frame. Errors are $1\sigma$.
+
+:::
+
+Table [-@tbl-lines] lists the identified lines, observed wavelengths, fluxes, equivalent widths ($EW$) and full widths at half maximum ($FWHM$). We calculated \fwhm in velocity units as
+
+$$
+\textrm{FWHM}=\frac{\sqrt{\textrm{FWHM}^2_\textrm{mes} - \textrm{FWHM}^2_\textrm{res}(\lambda)}}{1+z},
+$$ {#eq-sec-ch2-10}
+
+where $\fwhmmes$ is the measured line width and $\fwhmres$ the spectral resolution at the observed centroid $\lambda$. For $EW$ confidence intervals we simulated 1000 spectra assuming Gaussian flux errors, measured $EW$ in each and derived intervals from the resulting $EW$ distribution.
+
+All emission lines, including the Balmer series and numerous forbidden lines, have Doppler widths of about 500 km s$^{-1}$, typical of type 2 AGN. We measure \othreehb = $1.064\pm0.009$ and \ntwoha = $-0.53\pm0.02$. These ratios place the source in the Seyfert region of the Baldwin–Phillips–Terlevich (BPT) diagram (Fig. [-@fig-bpt]).
+
+::: {#fig-bpt layout-ncol="1"}
+
+![](figures/srgaj2306/BPT.png){fig-alt="BPT" group="fig-bpt" loading="lazy"}
+
+Position of \srgas on the BPT diagram [@bpt] with $1\sigma$ errors in red. The galaxy classification boundaries are from [@kauff03] (solid), [@kewly01] (dashed) and [@scha07] (dotted).
+:::
+
+The Balmer line fluxes give a narrow-line region (NLR) Balmer decrement of $(\textrm{H}\alpha/\textrm{H}\beta)_\textrm{measured} = 5.1\pm 0.2$. This lies within the $1\sigma$ interval (3.5–5.5) measured in [@lu2019] for a large SDSS AGN sample and implies dust in or around the NLR. Without dust the expected intrinsic decrement is H$\alpha$/H$\beta\approx 3.1$, slightly above the case B recombination value of 2.85 because of collisional excitation of H$\alpha$ [@osterbrock&ferland2006]. Adopting $R_V=3.1$ and the extinction curve in [@cardelli1989] as before, we infer an intrinsic extinction toward the NLR of $A_V = 7.202 [\log(\textrm{H}\alpha/\textrm{H}\beta)_\textrm{measured} - \log 3.1]=1.5\pm0.1$ mag or $E(B-V)=0.50\pm0.03$, with $B$ and $V$ defined in the rest frame. The corresponding attenuation of the [O III]$\lambda$​5007 emission line discussed below is $A(\textrm{O[III]}) = 3.475 A_V / R_V=1.7 \pm 0.1$ mag.
+
+#### Continuum {#sec-ch2-opt-cont}
+
+The optical continuum is faint but statistically significant. The [Ne V]$\lambda$​3346, [Ne VI]$\lambda$​3426 and [O II]$\lambda$​3726 lines contribute $(1.97 \pm 0.03)\times 10^{-15}$ erg s$^{-1}$ cm$^{-2}$, or 10% of the total flux in the Dark Energy Camera (DECam) *g* band. H$\epsilon$, H$\gamma$, He II, H$\beta$, [O III]$\lambda$​4959 and [O III]$\lambda$​5007 contribute $(1.415 \pm 0.007)\times 10^{-14}$ erg s$^{-1}$ cm$^{-2}$, or 40% in *r*. The [O I]$\lambda$​6300, [N II]$\lambda$​6548, H$\alpha$, [N II]$\lambda$​6584, [S II]$\lambda$​6716 and [S II]$\lambda$​6731 lines contribute $(6.8 \pm 0.2)\times 10^{-15}$ erg s$^{-1}$ cm$^{-2}$, or 14% in *z*.
+
+Applying the LS DR10 Galactic extinction correction to Table [-@tbl-objects] for \sdss gives $g=20.43 \pm 0.02$, $r=19.358 \pm 0.009$, $z = 18.510 \pm 0.015$, $J=17.6 \pm 0.2$, $K=15.77 \pm 0.12$, $W1=14.563 \pm 0.008$, $W2=13.284 \pm 0.009$, $W3=9.27 \pm 0.02$ and $W4=5.78 \pm 0.06$. We assume negligible line emission beyond the central radius of $\sim 1\arcsec$ ($\sim 6$ kpc) sampled by the SDSS/BOSS aperture. Subtracting the spectrophotometric line fluxes gives extinction-corrected continuum magnitudes $g = 20.54 \pm 0.02$, $r = 19.918 \pm 0.018$ and $z = 18.67 \pm 0.02$. We use these values together with the $J$ and $K$ magnitudes to estimate the host mass in Section [-@sec-ch2-host].
+
+Averaging five spectral bins around rest-frame 5100 Å gives a continuum luminosity of $\lambda L_\lambda = (9.9\pm0.7)\times 10^{43}$ erg s$^{-1}$, a common diagnostic in galaxy and AGN studies. The optical lines, continuum and high bolometric luminosity of \srgas = \sdss (see below) firmly establish its classification as a type 2 quasar.
+
+As we completed [@uskov2025], the first Dark Energy Spectroscopic Instrument data release (DESI DR1) [@desi2025] provided another spectrum of \sdss, taken on November 3, 2021 with a 1360 s exposure, about nine years after SDSS (Fig. [-@fig-sdss-spec], lower panel). DESI [@desi_instrum2022] operates on a 4 m telescope, using three cameras in the $B$, $R$ and $Z$ bands to cover 3600–9800 Å. Its resolving power ($\lambda/\Delta\lambda$) varies from about 2000 to 5000 with wavelength, roughly twice that of SDSS.
+
+The SDSS line fluxes systematically exceed the DESI values by $\sim 15$%. The same $\sim 15$% offset in the continua suggests an absolute flux calibration uncertainty. Little optical spectral variability is expected over $\sim 6$ rest-frame years for a type 2 quasar like \sdss, where the dusty torus hides the disk and broad-line region.
+
+### Radio observations {#sec-ch2-radio-data}
+
+The radio counterpart of \srgas = \sdss has long been known (Table [-@tbl-radio-surv] lists the surveys). The Cambridge 4C survey first detected a source about 156\arcsec from the optical position at 178 MHz [@{1967MmRAS..71...49G}] with a flux density of 2.2 Jy. Higher-resolution observations resolved a double source at 74 MHz (VLSSr, [@{2014MNRAS.440..327L}], Fig. [-@fig-rad-maps], upper panel^[Map from <https://www.cv.nrao.edu/vlss/VLSSpostage.shtml>]) and 150 MHz (TGSS, [@Intema2017]). The northern and southern components have similar flux densities of $3.02\pm0.41$ and $2.79\pm0.39$ Jy at 74 MHz and $1.51\pm0.15$ and $1.32\pm0.13$ Jy at 150 MHz, respectively. Their spectral indices $\alpha_{74-150}=-0.98\pm0.24$ and $-1.06\pm0.24$ indicate optically thin synchrotron emission with spectral aging. RACS at 887.5 MHz also shows a double structure with a total flux density near 640 mJy and two bright Gaussian components of 137 and 120 mJy [@{2021PASA...38...58H}].
+
+::: {#tbl-radio-surv}
+
+```{=latex}
+\begin{tabular}{c|c|c|c|c}
+\toprule
+Survey & Frequency, & Angular & Observing & Reference \\
+& MHz & resolution & period & \\
+\midrule
+VLSSr  & 74 & 80\arcsec & 2001--07 & \cite{2014MNRAS.440..327L} \\
+TGSS  & 150 & 25\arcsec & 2010--12 & \cite{Intema2017} \\
+4C  & 178 & 3.5\arcmin & 1960-65 & \cite{1967MmRAS..71...49G} \\
+TXS  & 365 & 20\arcsec & 1974--83 & \cite{1996AJ....111.1945D} \\
+MRC  & 408 & 3\arcmin & 1968--78 & \cite{1991Obs...111...72L} \\
+RACS  & 887.5 & 15\arcsec & 2019 & \cite{2021PASA...38...58H} \\
+NVSS  & 1400 & 45\arcsec & 1993--97 & \cite{1998AJ....115.1693C} \\
+VLASS  & 3000 & 2.5\arcsec & 2017--23 & \cite{2020PASP..132c5001L} \\
+87GB  & 4850 & 3.5\arcmin & 1987 & \cite{1991ApJS...75.1011G} \\
+GB6 & 4850 & 3.5\arcmin & 1986--87 & \cite{1996ApJS..103..427G} \\
+\bottomrule
+\end{tabular}
+```
+
+Radio surveys used in this study.
+:::
+
+::: {#fig-rad-maps layout-ncol="2"}
+
+![](figures/srgaj2306/2306_vlss.png){fig-alt="2306_vlss" group="fig-rad-maps" loading="lazy"}
+
+![](figures/srgaj2306/2306_nvss.png){fig-alt="2306_nvss" group="fig-rad-maps" loading="lazy"}
+
+Radio maps of \srgas at 74 MHz (VLSSr, top) and 1400 MHz (NVSS, bottom). The cross marks the optical counterpart.
+:::
+
+::: {#fig-img-radio-stack layout-ncol="1"}
+
+![](figures/srgaj2306/2306_vlass_stack.png){fig-alt="2306_vlass_stack" group="fig-img-radio-stack" loading="lazy"}
+
+Median stack of VLASS Quick Look images from three epochs at 3000 MHz, covering a field $6.5\arcmin$ on a side. The red cross marks the optical counterpart of \srgas. The northern component (red point at top) and southern component (two red points at bottom) are hot spots in extended radio lobes shown in green.
+:::
+
+The 1400 MHz NVSS map (Fig. [-@fig-rad-maps], lower panel^[Map from <https://www.cv.nrao.edu/nvss/postage.shtml>]) shows bright northern and southern components of $215\pm8$ and $193\pm7$ mJy, respectively [@{1998AJ....115.1693C}]. A faint central component ($14\pm1$ mJy) lies 5\arcsec from \sdss. The Very Large Array Sky Survey (VLASS) confirms this triple morphology at 3000 MHz with a central component of $\approx5$ mJy (Fig. [-@fig-img-radio-stack], [@{2020PASP..132c5001L}]) within 0.3\arcsec of the optical position. The central flux is consistent with no variability, at $4.81\pm0.28$ mJy in October 2017 (epoch 1) and $4.64\pm0.39$ mJy in August 2020 (epoch 2).
+The northern component (N) has flux densities of $20.47\pm0.69$ mJy at epoch 1 and $25.90\pm1.12$ mJy at epoch 2. The southern component (S) splits into two sources separated by 4.7\arcsec, with $13.00\pm0.26$ mJy ($\text S_{\text a}$) and $11.88\pm0.66$ mJy ($\text S_{\text b}$) at epoch 1 and $12.81\pm0.36$ mJy ($\text S_{\text a}$) and $9.69\pm0.82$ mJy ($\text S_{\text b}$) at epoch 2. VLASS observed the field again in January 2023, but the epoch 3 catalog was unavailable.
+
+At higher frequencies only 4.85 GHz measurements from the 91 m Green Bank telescope in 1986–1987 are available [@{1991ApJS...75.1011G}; @{1991ApJS...75....1B}; @{1996ApJS..103..427G}]. The source was unresolved at 3.5\arcmin resolution, with a total flux density of about 110 mJy.
+
+Figure [-@fig-rad-spec] shows the spectra of the northern, southern and central components and their sum. Despite a 55-year span of measurements, the total follows a steep power law $F_\nu\sim\nu^{\alpha}$ with $\alpha\approx-1$, indicating little strong radio variability.
+
+The exception is the measured sum of 50–55 mJy at 3 GHz, well below the roughly 200 mJy predicted from lower and higher frequencies. Diffuse emission can explain the discrepancy. VLASS has the finest angular resolution of these surveys and detects only the brightest components at high significance. Much of the emission extends beyond the beam. To estimate its possible contribution, we adopt a per-epoch rms sensitivity of 0.12 mJy/beam and a beam size of about 3\arcsec. The VLASS components are about 210\arcsec apart, giving an rms of 147 mJy over a circle of radius 105\arcsec. Adding this to the three components gives an upper limit near 200 mJy. Alternatively, assume a dumbbell shape like that at 1.4 GHz. Approximate N and S as circles of radius $r=xR$, where $R=105\arcsec$ is the distance from each to the center. For plausible $x=0.6$–$0.8$, the radius is $r=63$–$84\arcsec$. The rms is about 53 mJy per circle of radius 63\arcsec and about 24 mJy for the bridge at $r=63\arcsec$. The combined estimate is about 130 mJy over the source area, giving a total upper limit near 180 mJy, consistent with the power law in Fig. [-@fig-rad-spec].
+
+The VLASS N and S components appear to be hot spots. A median stack of Quick Look images from all three epochs^[<https://archive-new.nrao.edu/vlass/HiPS/All_VLASS/Quicklook>] centered on \sdss (Fig. [-@fig-img-radio-stack]) supports this interpretation. The combined image reveals lobes invisible at individual epochs.
+
+We define the core fraction as the central flux density divided by the total, $C_{\nu}=S_{\nu,\textrm{c}}/S_{\nu,\textrm{total}}$. We obtain
+$C_{1.4\textrm{ GHz}}=0.032\pm0.04$ and $C_{3.0\textrm{ GHz}}=0.025\pm0.001$ (assuming $S_{3.0,\textrm{total}}=180\div200$ mJy). The core fraction therefore does not increase at higher frequencies.
+
+::: {#fig-rad-spec layout-ncol="1"}
+
+![](figures/srgaj2306/2306_spectrum.png){fig-alt="2306_spectrum" group="fig-rad-spec" loading="lazy"}
+
+Broadband radio spectrum of \srgas. Purple circles represent the total flux density, blue and green stars the northern and southern components, and red pentagons the central component. The purple cross marks the 3000 MHz flux density interpolated from 888–4850 MHz measurements. Purple pentagons mark the 3000 MHz hot spots. The dashed line shows a $F_\nu \sim \nu^{-1}$ model for the total spectrum.
+:::
+
+At $z=0.4389$ the projected separation of the two symmetric components is about 0.9 Mpc in VLSSr and TGSS and 1.0 Mpc in NVSS. The VLASS separation of 1.2 Mpc supports the hot spot interpretation. The deconvolved central component size of $\leq0.9\times0.5\arcsec$ (projected size $\leq5\times3$ kpc) places it in the central region of the host galaxy. These dimensions identify the radio source as a giant radio galaxy. Its radio power is $P_{1400 \textrm{MHz}} = 2.86\times10^{26}$ W Hz$^{-1}$, equivalent to $\nu L_{\nu}=4\times10^{42}$ erg s$^{-1}$. This high luminosity and the 3 GHz morphology imply Fanaroff–Riley class II (FR II). Our identification agrees with [@{2024ApJS..273...30B}], which independently reported J2306+1556 as a giant radio quasar among 34 new giant radio sources in TGSS.
+
+## Spectral energy distribution {#sec-ch2-sed}
+
+We constructed the radio-to-X-ray spectral energy distribution (SED) of \srgas (Fig. [-@fig-sed]). We attribute the radio emission to synchrotron radiation from jets and lobes, the infrared to disk radiation reprocessed by the dusty torus, the optical mainly to the host galaxy and the X-rays to the hot disk corona.
+
+We used integrated radio flux densities at observed frequencies of 74.0–4850 MHz, excluding the high-resolution 3 GHz VLASS measurement because it misses diffuse emission (Section [-@sec-ch2-radio-data]). For optical and infrared data we used DESI LS DR10 (*grz*, *W1*–*W4*) and UKIRT HS DR2 (*JK*) photometry corrected for Galactic extinction (Section [-@sec-ch2-opt-cont]), retaining emission lines. For the low state at 0.3–20 keV (0.4–29 keV in the rest frame), we used the free-slope power law (Table [-@tbl-xray-params]) corrected for Galactic and intrinsic absorption. We estimated confidence intervals using the Goodman–Weare Markov chain Monte Carlo algorithm with 30 walkers and 600,000 steps in total. Lacking high-state X-ray spectroscopy, we assumed the same spectral shape and included the additional flux uncertainty.
+
+::: {#fig-sed layout-ncol="1"}
+
+![](figures/srgaj2306/sed_nulnu.png){fig-alt="sed_nulnu" group="fig-sed" loading="lazy"}
+
+SED of \srgas. Squares, circles and triangles show radio (74.0–4850 MHz), infrared (*W1*–*W4*, *J*, *K*) and optical (*grz*) measurements corrected for Galactic extinction and converted to intrinsic luminosity densities. At rest-frame 0.4–29 keV, solid blue and red lines show the intrinsic low- and high-state power laws, respectively, with shaded $1\sigma$ confidence intervals. Dotted and dashed lines give the radio-quiet and radio-loud type 1 quasar templates from [@shang2011] normalized to $W4$. Except for *W4*, the optical and infrared measurements lie well below these unobscured templates because the torus heavily obscures the continuum of this type 2 quasar.
+:::
+
+We compare \srgas with the composite SEDs of radio-loud and radio-quiet type 1 quasars in [@shang2011], spanning 2.45 m to 11.6 keV in the rest frame. The templates average many objects and represent their populations despite substantial individual scatter. For a type 2 quasar the torus should absorb nearly all intrinsic emission from the NIR to soft X-rays. We therefore normalize the templates [@shang2011] to the $W4$ luminosity density of \srgas at rest-frame 15 $\mu$m, where the torus is likely optically thin to its own emission and luminosity should depend little on viewing angle. Figure [-@fig-sed] shows that the radio fraction of the bolometric output is much closer to the radio-loud template, establishing the radio-loud nature of \srgas.
+
+We estimate the intrinsic bolometric luminosity by integrating the radio-loud type 1 template. The infrared hump near 15 $\mu$m comes from reprocessed optical and ultraviolet disk radiation and soft coronal X-rays. To avoid counting that energy twice we integrate only at wavelengths shorter than 1 $\mu$m.
+The ultraviolet excess or big blue bump (BBB) from 1 $\mu$m to 1 keV dominates, with $L_\textrm{BBB} = 5\times10^{46}$ erg s$^{-1}$ including a substantial emission-line contribution. The 1–11.6 keV component adds $2.6\times10^{45}$ erg s$^{-1}$. Integrating the infrared template at wavelengths $>1 \mu$m gives $L_{>1 \mu m} = 2.1 \times 10^{46}$ erg s$^{-1}$, about $\sim 40$% of the BBB luminosity, probably reflecting the fraction of the sky the torus covers as seen from the disk.
+
+The measured unabsorbed 2–10 keV luminosities of \srgas are $\Lx=1.0^{+0.8}_{-0.3}\times 10^{45}$ and $6^{+6}_{-3}\times10^{45}$ erg s$^{-1}$ in the low and high states, respectively.
+
+For a power law with $\Gamma=1.8$ and an exponential cutoff at $E_\textrm{cut}=150$ keV, typical of AGN [@malizia2014; @ricci2017], we estimate a 1–1000 keV continuum luminosity ($\Lhx$) of $\sim 4\times 10^{45}$ and $\sim 2\times 10^{46}$ erg s$^{-1}$ in the two states. More realistic bolometric luminosities are therefore $\Lbol=L_\textrm{BBB}+\Lhx\sim 5.4\times 10^{46}$ and $\sim 7\times 10^{46}$ erg s$^{-1}$, respectively, giving $\Lhx/\Lbol\sim 0.07$ and $\sim 0.3$. The integrated emission of all quasars in the Universe has a mean $\Lhx/\Lbol\sim 0.13$ [@sazonov2004]. Ignoring uncertainties, the low and high states of \srgas would be X-ray faint and X-ray bright, respectively. However, the unobserved ultraviolet luminosity may also have increased during the flare.
+
+While our X-ray data show substantial changes over a few years, the NLR extends up to several kiloparsecs and traces activity over much longer intervals. Using the measured [O III]$\lambda$​5007 flux and the internal extinction correction from Section [-@sec-ch2-opt-lines],
+we infer a line luminosity of $L_\textrm{O[III]} = (3.2 \pm 0.3) \times 10^{43}$ erg s$^{-1}$. The ratios to the 2–10 keV luminosity are $L_\textrm{O[III]} / \Lx \approx 0.03 \pm 0.02$ and $L_\textrm{O[III]} / \Lx \approx 0.005 \pm 0.004$ in the low and high states, respectively. Comparison with the typical AGN value of $\sim 0.01$ (e.g., [@Ueda2015]) suggests that the average activity and accretion rate over the past few thousand years were similar to those sampled by our X-ray observations.
+
+The observed 74–4850 MHz data give a rest-frame 106–6980 MHz luminosity of $L_\textrm{radio}\approx 2.3\times 10^{43}$ erg s$^{-1}$, hence $L_\textrm{radio}/\Lbol\approx 4\times 10^{-4}$. The radio-loud and radio-quiet composite SEDs in [@shang2011] begin at 122 and 2100 MHz and yield $L_\textrm{radio}/\Lbol\approx 4\times10^{-3}$ and $8\times10^{-7}$, respectively (we estimated bolometric luminosities as $5 \lambda L_\lambda(3000$ Å$)$ following [@shang2011]). This again indicates a radio-loud quasar. Giant FR II lobes typically have ages of $\sim 10^8$ years (e.g., [@Machalski2009]). Similar structures in \srgas suggest sustained central black hole activity over at least a comparable period.
+
+## Host galaxy and central black hole {#sec-ch2-host}
+
+Since \srgas is a type 2 quasar, starlight likely dominates the optical and possibly near-infrared SED, allowing us to estimate the stellar mass. Following [@Mendel2014], we modeled the SED with the Bayesian code Prospector [@Johnson2021], which generates synthetic stellar populations with Flexible Stellar Population Synthesis (FSPS) [@Conroy2009]. We used DESI LS DR10 optical photometry after subtracting probable AGN emission lines, together with UHS DR2 near-infrared photometry, all corrected for Galactic extinction as in Section [-@sec-ch2-opt-cont].
+
+Table [-@tbl-host-properties] gives the best-fitting total stellar mass $\Mgal$, Galactic-extinction-corrected synthetic rest-frame color $u-r$, star formation history e-folding time $\tausfh$, mean stellar age $\tage$, stellar metallicity $Z$ and internal dust reddening $E(B-V)$. Figure [-@fig-sed-w] shows that the model describes the optical and near-infrared data well. The mid-infrared measurements, excluded from fitting, far exceed the extrapolated model, likely because of hot dust emission from the torus.
+
+::: {#tbl-host-properties}
+
+```{=latex}
+\begin{tabular}{cccccc}
+\toprule
+$\log\Mgal$,   $\Msun$
+& $u-r$ mag & $\tausfh$ & $\tage$ 10$^9$ yr & $\log Z$ $Z_\odot$ & $E(B-V)$ mag\\
+\midrule
+$11.39^{+0.03}_{-0.02}$ & $1.61^{+0.06}_{-0.06}$  & $5.78^{+1.16}_{-0.88}$  & $13.18^{+0.47}_{-1.08}$  & $0.48^{+0.02}_{-0.04}$  & $0.19^{+0.03}_{-0.07}$ \\
+\bottomrule
+\end{tabular}
+```
+
+Host properties inferred from optical and near-infrared SED fitting.
+:::
+
+::: {.notes}
+
+Parameter uncertainties are at $1\sigma$ confidence.
+
+:::
+
+::: {#fig-sed-w layout-ncol="1"}
+
+![](figures/srgaj2306/SED.png){fig-alt="SED" group="fig-sed-w" loading="lazy"}
+
+Host galaxy SED fit for \srgas. Black squares show optical ($grz$) and near-infrared ($JK$) photometry corrected for Galactic extinction and optical line emission. Gray squares give the best fit. The blue region represents 100 Markov chain Monte Carlo walkers. Red squares show WISE photometry ($W1$, $W2$, $W3$ and $W4$), excluded because torus emission likely dominates these bands.
+:::
+
+The inferred population is very old. Its mean age of $13.2^{+0.5}_{-1.1}$ × 10$^9$ years formally exceeds the cosmic age of 9.1 × 10$^9$ years at $z=0.4389$. The true star formation history is probably more complex than our exponential model. Molecular gas and hot dust reprocessing AGN radiation may also contribute to the near-infrared flux. These effects are unlikely to bias the total stellar mass substantially. The host reddening is much smaller than the value derived from the NLR Balmer decrement (Section [-@sec-ch2-opt-lines]), suggesting more dust in the NLR than elsewhere in the galaxy.
+
+The high mass and old population suggest an elliptical or at least bulge-dominated galaxy. We can then estimate the black hole mass $\Mbh$ from the local relation between $\Mbh$ and bulge mass $\Mbulge$ [@Kormendy2013],
+
+$$
+\frac{\Mbh}{10^{9}\Msun}=\left(0.49^{+0.06}_{-0.05}\right)\left(\frac{\Mbulge}{10^{11}\Msun}\right)^{1.17\pm 0.08},
+$$ {#eq-mbh}
+
+Substituting $\Mgal$ from Table [-@tbl-host-properties] for $\Mbulge$ gives $\Mbh\sim 1.4\times 10^9 \Msun$ with an uncertainty of a factor of $\sim 2$, mainly from the intrinsic scatter in the $\Mbh$–$\Mbulge$ relation (0.28 dex, [@Kormendy2013]).
+
+Our estimate of $\Lbol\sim (6\pm 1)\times 10^{46}$ erg s$^{-1}$ amounts to $\sim 30$% of the Eddington luminosity for this black hole mass, indicating a high accretion rate.
+
+## SRGA J2306+1556 in the quasar population {#sec-ch2-population}
+
+::: {#fig-lx-z layout-ncol="1"}
+
+![](figures/srgaj2306/lx_z.png){fig-alt="lx_z" group="fig-lx-z" loading="lazy"}
+
+Intrinsic 2–10 keV luminosity versus redshift for non-blazar AGN in the 70-month \swift/BAT catalog. Sources are grouped into unobscured ($\NH < 10^{22}$ cm$^{-2}$), obscured ($10^{22} < \NH < 10^{24}$ cm$^{-2}$) and Compton-thick ($\NH > 10^{24}$ cm$^{-2}$) AGN. Catalog uncertainties are omitted. For comparison, both states of \srgas are shown with uncertainties (see legend).
+:::
+
+Few AGN at $z<0.5$ resemble \srgas. During our observations its intrinsic 2–10 keV luminosity ranged from $\Lx=1.0^{+0.8}_{-0.3}\times 10^{45}$ to $6^{+6}_{-3}\times 10^{45}$ erg s$^{-1}$, with heavy absorption of $\NH\sim 2\times 10^{23}$ cm$^{-2}$. Obscured AGN this X-ray luminous are extremely rare at low redshift.
+
+The clearest evidence comes from two decades of hard X-ray surveys above 15 keV, where absorption has little effect, with BAT aboard \swift (e.g., [@oh2018]) and IBIS aboard *INTEGRAL* (e.g., [@Krivonos2022]). Optical and X-ray follow-up has yielded statistically complete hard X-ray catalogs with redshifts, optical types and spectral properties. Figure [-@fig-lx-z] plots intrinsic 2–10 keV luminosity against redshift for the 70-month \swift/BAT catalog [@ricci2017]. We excluded blazars and divided the rest into unobscured ($\NH<10^{22}$ cm$^{-2}$), obscured ($10^{22}<\NH<10^{24}$ cm$^{-2}$) and Compton-thick ($\NH>10^{24}$ cm$^{-2}$) AGN. Catalog luminosities come from broadband fits to multiple X-ray datasets using the same cosmology as here and more precise distances for nearby AGN. We show \srgas at $z=0.4389$ with our low- and high-state luminosities.
+
+Only 11 non-blazar AGN in the \swift/BAT catalog have $\Lx > 10^{45}$ erg s$^{-1}$. Their redshifts span 0.1735–0.6540. The three obscured objects are Swift J0952.3$-$​6234 ($z=0.252$, $\Lx\approx 1.1\times 10^{45}$ erg s$^{-1}$, $\NH\approx 1.2\times 10^{23}$ cm$^{-2}$), Swift J0216.3+5128 ($z=0.422$, $\Lx\approx 5.5\times 10^{45}$ erg s$^{-1}$, $\NH\approx 2.8\times 10^{22}$ cm$^{-2}$) and Swift J2344.6$-$​4246 ($z=0.5975$, $\Lx\approx 8.7\times 10^{45}$ erg s$^{-1}$, $\NH\approx 3.3\times 10^{23}$ cm$^{-2}$).
+
+The 70-month \swift/BAT survey is fairly shallow. Its 14–195 keV sensitivity is $1.3\times 10^{-11}$ erg s$^{-1}$ or better over 90% of the sky [@Baumgartner2013]. For a power law with $\Gamma=1.8$ and a cutoff at $E_\textrm{cut}=150$ keV, BAT should reliably detect quasars with $\Lx>3\times 10^{45}$ erg s$^{-1}$, like \srgas in its high state, out to $z=0.336$. The only such AGN within this redshift in the catalog is the unobscured Swift J1822.0+6421 ($z=0.297$, $\Lx\approx5.9\times 10^{45}$ erg s$^{-1}$), suggesting that it is indeed unique within this volume.
+
+In addition to its high X-ray luminosity, \srgas is radio-loud. Its morphology and radio power identify a giant FR II radio galaxy. It fits the evolutionary picture for double extragalactic radio sources (e.g., [@An2012]). We observe it in the large symmetric object (LSO) stage, with a steep radio spectrum of index $\alpha\sim-1$. Inverse Compton losses on the cosmic microwave background probably dominate synchrotron losses in this stage.
+
+Low-frequency radio surveys also find luminous obscured quasars. A large FR II sample selected from 3CRR [@Laing1983] out to $z\sim2.5$ has modern soft X-ray observations (e.g., [@Massaro2015; @Jimenez-Gallardo2020]). Analysis of this sample [@Kuraszkiewicz2021] shows that luminous narrow-line radio galaxies (NLRGs) like \srgas are fairly common at $0.5<z<1$. This agrees with deep pencil-beam X-ray surveys at high redshift. The measured X-ray luminosity function (XLF) shows that the space density of luminous ($\Lx\gtrsim 10^{45}$ erg s$^{-1}$) quasars rises rapidly to $z\sim 2$. About $\sim 20$% are obscured, with the fraction decreasing as luminosity increases (e.g., [@Ueda2014]).
+
+Two factors enabled our discovery of a luminous obscured quasar, equivalently an NLRG, at $z\approx 0.44$. The XLF evolves strongly with cosmic time, and for moderately absorbed AGN ($\NH\lesssim 2\times 10^{23}$ cm$^{-2}$) the \srg/\art survey is more sensitive than \swift/BAT and \integral/IBIS. This greater reach samples a much larger comoving volume, revealing one of the few luminous obscured quasars active in the past 5 billion years.
+
+## Conclusions
+
+As one of the nearest X-ray luminous obscured quasars, \srgas resembles the powerful quasars and NLRGs common at much higher redshift. It offers an opportunity to study their physics in detail. Broadband X-ray spectroscopy could constrain the spectral shape, particularly the high-energy cutoff caused by recoil in Compton scattering in the hot disk corona. Low-frequency radio mapping could better resolve large-scale structures. Continued X-ray, optical, infrared and radio monitoring could reveal changes in luminosity and spectral properties.

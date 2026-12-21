@@ -1,0 +1,121 @@
+# Introduction {.unnumbered}
+
+[Russian PDF · p. 5](latex_src/dissertation.pdf#page=5){.pdf-page target="_blank" rel="noopener"}
+
+{{< include common/preamble.qmd >}}
+
+## Abstract
+
+{{< include common/abstract.qmd >}}
+
+## Motivation
+
+Active galactic nuclei (AGN) offer a way to study how matter accretes onto supermassive black holes (SMBHs). Together with tidal disruption events in galactic nuclei, ultraluminous X-ray sources in nearby galaxies and X-ray binaries in the Milky Way, AGN help us develop the theory of accretion onto relativistic compact objects and explore physics under extreme conditions. The properties of the accreting black holes themselves are also of great interest. The Soltan argument [@{1982MNRAS.200..115S}; @yu2002; @sazonov2004] implies that SMBHs grew primarily through radiatively efficient accretion, when the objects appeared as quasars or Seyfert galaxies. Yet AGN demographics remain uncertain even in the relatively nearby Universe, as well as at high redshift.
+
+The observed properties of AGN depend strongly on viewing angle. Along some lines of sight, a thick layer of cold gas and dust known as the torus obscures both the primary ultraviolet and optical emission from the accretion disk and the broad optical lines produced close to the SMBH (see the review [@Hickox2018]). X-ray surveys in particular have shown that these obscured AGN account for a substantial fraction of the population, ranging from $\sim 20$% of the most luminous AGN to $\sim 80$% of relatively low-luminosity AGN (e.g., [@Hasinger2008; @Merloni2014; @Ueda2014; @Sazonov2015; @Ricci2022]). These estimates remain uncertain and apply mainly to the nearby Universe.
+
+Gaps in our understanding of the internal structure of AGN also motivate better demographic measurements. A major advance in recent years has been the use of near- and mid-infrared interferometry to image the broad-line region and the dusty torus (e.g., [@jaffe2004; @gravity2018; @gravity2020]). The images still lack the resolution needed to reveal the suspected clumpy structure of these two key components. Apart from the famous black hole shadows in the Milky Way and M87, astronomers still study the inner accretion disk and its hot corona as unresolved sources through their luminosity, spectrum, variability and polarization. Fundamental questions about the geometry and physics of the corona remain open.
+
+X-rays are among the most widely applicable tracers of accretion onto SMBHs. Electrons in the hot corona near the black hole Compton-scatter ultraviolet photons from the disk, producing a power-law continuum (e.g., [@sunyaev1980; @haard1991]) that accounts for a substantial fraction ($\gtrsim 10$%) of the bolometric luminosity (e.g., [@sazonov2004]). The disk and dusty torus can reflect much of this hard X-ray emission toward the observer. X-ray spectra thus constrain the continuum slope and the absorbing column density $\nh$ along the line of sight. They also reveal signatures of reflection and reprocessing, including the broad Compton hump peaking at $\sim 30$ keV and the iron K$\alpha$ line near 6.4 keV. The latter probes the temperature, ionization state and other properties of the inner disk plasma. X-ray light curves, particularly when compared with optical variability, further constrain the properties and characteristic sizes of the disk and corona.
+
+X-rays are therefore essential for studying both AGN demographics and internal structure. Statistical studies require large, uniform samples with minimal selection bias. Two decades of research have shown the value of all-sky X-ray surveys for assembling such samples. The choice of detection band matters. Soft X-ray surveys below 2 keV, such as those with ROSAT [@voges1999; @boller2016] and more recently \ero [@pred21] aboard \srg [@sunyaev2021], have the sensitivity to detect vast numbers of AGN, including high-redshift quasars. They are strongly biased against optical type 2 AGN, which generally have substantial intrinsic absorption along the line of sight. Hard X-ray surveys above 10 keV, such as the all-sky mosaics from Swift/BAT [@lien2025] and INTEGRAL/IBIS [@krivonos2024], can detect AGN over a broad range of absorption. Their much lower sensitivity restricts the search largely to the nearby Universe ($z\lesssim 0.1$).
+
+The recently released \ass{5} catalog [@sazonov2024] lists sources detected in the intermediate 4–12 keV band by the Mikhail Pavlinsky \art telescope [@Pavlinsky_2021_art] aboard \srg during its all-sky survey. About two-thirds of the sources (over 900 objects) are AGN. This sample bridges those selected in soft and hard X-rays. In particular, it provides statistically complete coverage of moderately absorbed AGN ($\nh\sim 10^{22}$–$10^{23}$ hydrogen atoms per square centimeter) out to appreciable redshifts ($z\lesssim 0.3$). The high completeness of optical identification and classification is another advantage that large soft X-ray catalogs can rarely achieve. As this dissertation shows, \ass{5} also contains unusual AGN that warrant detailed follow-up. The catalog is small enough to identify and study every source individually, including new \art discoveries and previously known X-ray sources whose nature was unknown or poorly understood. This requires data from other X-ray telescopes, particularly \ero aboard \srg, and observations at other wavelengths, including optical spectroscopy to measure redshifts and classify AGN.
+
+## Aim and objectives
+
+This work aims to identify AGN detected in the all-sky survey and pointed observations with the Mikhail Pavlinsky \art telescope aboard \srg and to investigate their physical properties. The specific objectives were as follows.
+
+- Determine the nature and physical properties of AGN candidates from the \art all-sky survey. Obtain and reduce spectra from 1.5 m class optical telescopes, analyze X-ray spectra from the \ero and \art all-sky surveys and combine all available multiwavelength data.
+
+- Identify and study the luminous quasar candidate SRGA J2306+1556 at $z = 0.4389$ discovered in the \art all-sky survey. Analyze archival optical, infrared and radio photometry and spectroscopy, together with X-ray spectra and light curves from the \art survey and pointed \art and \swift/\xrt observations.
+
+- Study the X-ray spectrum and variability of the luminous quasar PG 1634+706 at $z=1.337$ in detail using \ero and \art data from \srg and observations with \xmm.
+
+## Original contributions
+
+All results presented in this dissertation are new.
+
+1. We established the nature of 48 sources detected in the all-sky X-ray survey with the Mikhail Pavlinsky \art telescope aboard \srg. They are Seyfert galaxies of various types at $z\lesssim 0.3$.
+
+2. We discovered and identified the quasar SRGA J2306+1556 at $z = 0.4389$. It is unique at $z\lesssim 0.5$ in combining high X-ray luminosity ($\sim 6\times 10^{45}$ erg/s at the peak of its 2–10 keV light curve), substantial intrinsic line-of-sight absorption ($\nh\sim 2\times 10^{23}$ cm$^{-2}$) and radio loudness.
+
+3. We conducted the first detailed X-ray study of PG 1634+706 at $z=1.337$, one of the most luminous quasars at $z\lesssim 1.5$. Its X-ray spectrum resembles those of much less luminous AGN. Its X-ray luminosity varied by at most a factor of 2.5 over many years of observations.
+
+## Scientific significance and applications
+
+Optical and X-ray spectroscopy of 48 AGN increased the identification and classification completeness of the \ass{5} catalog [@sazonov2024] to approximately 95%. This catalog covers four full all-sky surveys and 40% of the fifth with the Mikhail Pavlinsky \art telescope aboard \srg. The author and colleagues are working toward 100% completeness and a statistically complete, publicly accessible multiwavelength database for population studies of AGN and other sources. The identification and classification effort will expand with the release of a new catalog of $\sim 3000$ sources from eight \srg/\art surveys, expected in 2026. As exposure and sensitivity increase, newly detected faint sources grow in both number and proportion. The methods developed here will support this work.
+
+SRGA J2306+1556, discovered in the \srg/\art all-sky survey, is one of the nearest luminous, radio-loud, obscured quasars. It likely shares the physical properties of quasars common in the first few billion years of cosmic history, which are too distant for detailed study. It offers an opportunity to investigate their physics in detail. Broadband X-ray spectroscopy could better constrain the spectral shape, particularly the high-energy cutoff due to recoil during Compton scattering in the hot disk corona. Low-frequency radio imaging could reveal large-scale structures. Continued X-ray, optical, infrared and radio monitoring could trace changes in luminosity and spectral properties.
+
+## Main findings presented for defense
+
+1. Optical identification with AZT-33IK and RTT-150 and analysis of archival 6dF and SDSS spectra show that 48 \srg/\art sources at $z=0.014$–0.283 are Seyfert galaxies. They include 19 type 1 (Sy1), 17 type 2 (Sy2), 10 type 1.9 (Sy1.9) and 2 narrow-line type 1 (NLSy1) galaxies. Their nature was previously unknown, and 15 were previously unknown as X-ray sources. The fraction of identified sources in the first five \srg/\art surveys reached 95%.
+
+2. The 4–12 keV luminosities measured with \ero and \art for 39 AGN range from $10^{42}$ to $10^{45}$ erg s$^{-1}$. In 15 objects the absorbing gas column is $\nh > 10^{22}$ hydrogen atoms per square centimeter, including five with $\nh > 10^{23}$ cm$^{-2}$. SRGA J232446.8+440756 and SRGA J000132.9+240237 are candidate Compton-thick AGN ($\nh\gtrsim 10^{24}$ cm$^{-2}$).
+
+3. For 18 Sy1 and NLSy1 objects in the \srg/\art sample, black hole masses $M_\textrm{BH}$ range from $\sim 5\times10^6 M_\odot$ to $\sim 7\times10^8 M_\odot$ and Eddington ratios $\lambda_\textrm{Edd}$ from $\sim 0.005$ to $\sim 0.2$. The exception is the NLSy1 galaxy SRGA J224125.9+760343, with $\lambda_\textrm{Edd}\sim 1$, consistent with the prevailing view that NLSy1 galaxies accrete near the critical rate.
+
+4. SRGA J2306+1556, a new X-ray source in the \srg/\art all-sky survey, is a radio-loud quasar at $z = 0.4389$. Its peak 2–10 keV luminosity is $\sim 6\times 10^{45}$ erg s$^{-1}$. We detected substantial intrinsic absorption. The combination of high luminosity, heavy obscuration and radio loudness is unique at $z<0.5$ (the last five billion years of cosmic history), making the object particularly valuable for studying the physics of powerful quasars.
+
+5. Observations of the luminous quasar PG 1634+706 at $z=1.337$ with \ero and \art aboard \srg and with \xmm yield a continuum slope of $\Gamma=1.8$–$2.0$. This is typical of lower-luminosity AGN and provides no support for the proposed steepening of AGN X-ray spectra with increasing luminosity. We detected a broad Fe K$\alpha$ emission line likely produced by reflection of hot coronal radiation from the disk. Over 17 years of observations the X-ray luminosity varied by at most a factor of 2.5, with comparable amplitudes on timescales of weeks and years.
+
+## Author’s contribution
+
+The author participated actively at every stage. Together with his supervisor and coauthors, he defined the research objectives, selected AGN candidates for optical and X-ray follow-up, conducted observations, reduced the data, analyzed the results and developed the algorithms used in the analysis. This work led to six peer-reviewed papers.
+
+The author carried out most of the work in papers 2–6 (90% in each) and contributed 40% to paper 1. His contribution was central to all findings presented for defense.
+
+## Publications related to the dissertation
+
+The six papers appeared in peer-reviewed journals indexed in the core of the Russian Science Citation Index (eLibrary Science Index) and in international databases (Web of Science, Scopus and RSCI). These journals are recommended for dissertation defenses at Moscow State University in specialty 1.3.1, Space Physics and Astronomy.
+
+1. Zaznobin, I. A., **Uskov, G. S.**, Sazonov, S. Yu., Burenin, R. A., Medvedev, P. S., Khorunzhev, G. A., Lyapin, A. R., Krivonos, R. A., Filippova, E. V., Gilfanov, M. R., Sunyaev, R. A., Eselevich, M. V., Bikmaev, I. F., Irtuganov, E. N., and Nikolaeva, E. A., Optical Identification of Candidates for Active Galactic Nuclei Detected by the Mikhail Pavlinsky ART-XC Telescope Onboard the SRG Observatory during an All-Sky X-ray Survey, Astronomy Letters, 2021, Vol. 47, No. 2, pp. 71-87, EDN: FXQNBL, Impact factor 0.20 (JCI). Author’s contribution 40\%. Length 0.95 printed sheets.
+
+   Russian edition in *Pis’ma v Astronomicheskii Zhurnal*, 2021, Vol. 47, No. 2, pp. 89–106, EDN: QECHOZ, Impact factor 0.193 (RSCI). Author’s contribution 40\%. Length 1.0 printed sheets.
+
+2. **Uskov, G. S.**, Zaznobin, I. A., Sazonov, S. Yu., Semena, A. N., Gilfanov, M. R., Burenin, R. A., Eselevich, M. V., Krivonos, R. A., Lyapin, A. R., Medvedev, P. S., Khorunzhev, G. A., and Sunyaev, R. A., New Active Galactic Nuclei Detected by the ART-XC and eROSITA Telescopes Onboard the SRG Observatory during an All-Sky X-ray Survey, Astronomy Letters, 2022, Vol. 48, No. 2, p. 87-108, EDN: DMCQKG, Impact factor 0.20 (JCI). Author’s contribution 90\%. Length 1.24 printed sheets.
+
+   Russian edition in *Pis’ma v Astronomicheskii Zhurnal*, 2022, Vol. 48, No. 2, pp. 95–118, EDN: EWXCHF, Impact factor 0.193 (RSCI). Author’s contribution 90\%. Length 1.29 printed sheets.
+
+3. **Uskov, G. S.**, Sazonov, S. Yu., Zaznobin, I. A., Burenin, R. A., Gilfanov, M. R., Medvedev, P. S., Sunyaev, R. A., Krivonos, R. A., Filippova, E. V., Khorunzhev, G. A., and Eselevich, M. V., New Active Galactic Nuclei Detected by the ART-XC and eROSITA Telescopes during the First Five SRG All-Sky X-ray Surveys, Astronomy Letters, 2023, Vol. 49, No. 2, p. 25-48. EDN: VFZJYO, Impact factor 0.20 (JCI). Author’s contribution 90\%. Length 1.28 printed sheets.
+
+   Russian edition in *Pis’ma v Astronomicheskii Zhurnal*, 2023, Vol. 49, No. 2, pp. 97–121, EDN: PZLSPL, Impact factor 0.193 (RSCI). Author’s contribution 90\%. Length 1.33 printed sheets.
+
+4. **Uskov, G. S.**, Sazonov, S. Yu., Gilfanov, M. R., Lapshov, I. Yu., and Sunyaev, R. A., X-ray Properties of the Luminous Quasar PG 1634+706 at z=1.337 from SRG and XMM-Newton Data, Astronomy Letters, 2023, Vol. 49, No. 11, p. 621-638, EDN: DOOKID, Impact factor 0.20 (JCI). Author’s contribution 90\%. Length 1.09 printed sheets.
+
+   Russian edition in *Pis’ma v Astronomicheskii Zhurnal*, 2023, Vol. 49, No. 11, pp. 717–734, EDN: RYAUQD, Impact factor 0.193 (RSCI). Author’s contribution 90\%. Length 1.11 printed sheets.
+
+5. **Uskov, G. S.**, Sazonov, S. Yu., Zaznobin, I. A., Gilfanov, M. R., Burenin, R. A., Filippova, E. V., Medvedev, P. S., Moskaleva, A. V., Sunyaev, R. A., Krivonos, R. A., and Eselevich, M. V., New Active Galactic Nuclei Detected by the ART-XC and eROSITA Telescopes during the First Five SRG All-Sky X-ray Surveys. Part 2, Astronomy Letters, 2024, Vol. 50, No. 5, p. 279-301, EDN: FNQAIJ, Impact factor 0.20 (JCI). Author’s contribution 90\%. Length 1.21 printed sheets.
+
+   Russian edition in *Pis’ma v Astronomicheskii Zhurnal*, 2024, Vol. 50, No. 5, pp. 339–360, EDN: MYIHKY, Impact factor 0.193 (RSCI). Author’s contribution 90\%. Length 1.24 printed sheets.
+
+6. **Uskov G. S.**, Sazonov S., Lapshov I., Mikhailov A. G., Filippova E., Lutovinov A., Mereminskiy I. A., Mochalina M., Semena A., Tkachenko A., SRGA J2306+1556: an extremely X-ray luminous, heavily obscured, radio-loud quasar at z = 0.44 discovered by SRG/ART-XC, Monthly Notices of the Royal Astronomical Society, 2025, Vol. 540, No. 4, P. 3170–3185, DOI: 10.1093/mnras/staf924 (EDN unknown), Impact factor 1.03 (JCI). Author’s contribution 80\%. Length 1.75 printed sheets.
+
+## Presentations and dissemination
+
+The six papers appeared in peer-reviewed journals indexed in the core of the Russian Science Citation Index (eLibrary Science Index) and in international databases (Web of Science, Scopus and RSCI). These journals are recommended for dissertation defenses at Moscow State University in specialty 1.3.1, Space Physics and Astronomy.
+
+The author presented the findings at seminars of the Department of High Energy Astrophysics at the Space Research Institute and the Sternberg Astronomical Institute of Moscow State University, and at the following conferences.
+
+1. 18th Young Scientists Conference on Fundamental and Applied Space Research, “Analysis of AGN X-ray spectra using SRG data,” Moscow, Russia, 2021.
+
+2. Russian Conference on High Energy Astrophysics Today and Tomorrow (HEA-2021), “Discovery of new active galactic nuclei with the Pavlinsky ART-XC telescope and their study with SRG/eROSITA, the 1.6 m Sayan telescope and the 1.5 m Russian–Turkish telescope,” Moscow, Russia, 2021.
+
+3. 19th Young Scientists Conference on Fundamental and Applied Space Research, “Optical identification of SRG/ART-XC sources from Milky Way stars to active nuclei of distant galaxies,” Moscow, Russia, 2022.
+
+4. Russian Conference on High Energy Astrophysics Today and Tomorrow (HEA-2022), “The X-ray bright quasar PG 1634+706 as seen by SRG,” Moscow, Russia, 2022.
+
+5. 20th Young Scientists Conference on Fundamental and Applied Space Research, “The X-ray bright quasar PG 1634+706 as seen by SRG,” Moscow, Russia, 2023.
+
+6. Russian Conference on the Ultraviolet Universe 2023, “New active galactic nuclei detected by ART-XC and eROSITA during the first five SRG all-sky X-ray surveys,” Moscow, Russia, 2023.
+
+7. Russian Conference on High Energy Astrophysics Today and Tomorrow (HEA-2022), “New obscured active galactic nuclei detected by ART-XC and eROSITA during the SRG all-sky survey,” Moscow, Russia, 2023.
+
+8. Russian Astronomical Conference 2024, Modern Astronomy from the Early Universe to Exoplanets and Black Holes, “New active galactic nuclei detected by ART-XC and eROSITA during the SRG all-sky survey,” Nizhny Arkhyz, Russia, 2024.
+
+## Organization of the dissertation
+
+The dissertation consists of an introduction, three chapters, a conclusion and one appendix. The electronic edition contains 32 figures and 21 tables. The bibliography lists 174 references.
+
+{{< include common/review.qmd >}}

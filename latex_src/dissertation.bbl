@@ -1,0 +1,1536 @@
+\begin{thebibliography}{100}
+\def\selectlanguageifdefined#1{
+\expandafter\ifx\csname date#1\endcsname\relax
+\else\language\csname l@#1\endcsname\fi}
+\ifx\undefined\url\def\url#1{{\small #1}}\else\fi
+\ifx\undefined\BibUrl\def\BibUrl#1{\url{#1}}\else\fi
+\ifx\undefined\BibAnnote\long\def\BibAnnote#1{}\else\fi
+\ifx\undefined\BibEmph\def\BibEmph#1{\emph{#1}}\else\fi
+
+\bibitem{1982MNRAS.200..115S}
+\selectlanguageifdefined{english}
+\BibEmph{{Soltan}~A.} {Masses of quasars.}~// \BibEmph{\mnras}. ---
+\newblock 1982. --- \bbljul{}. ---
+\newblock Vol. 200. ---
+\newblock Pp.~115--122.
+
+\bibitem{yu2002}
+\selectlanguageifdefined{english}
+\BibEmph{{Yu}~Qingjuan, {Tremaine}~Scott}. {Observational constraints on growth
+  of massive black holes}~// \BibEmph{\mnras}. ---
+\newblock 2002. --- \bbloct{}. ---
+\newblock Vol. 335, no.~4. ---
+\newblock Pp.~965--976.
+
+\bibitem{sazonov2004}
+\selectlanguageifdefined{english}
+\BibEmph{{Sazonov}~S.~Yu., {Ostriker}~J.~P., {Sunyaev}~R.~A.} {Quasars: the
+  characteristic spectrum and the induced radiative heating}~//
+  \BibEmph{\mnras}. ---
+\newblock 2004. --- jan. ---
+\newblock Vol. 347, no.~1. ---
+\newblock Pp.~144--156.
+
+\bibitem{Hickox2018}
+\selectlanguageifdefined{english}
+\BibEmph{{Hickox}~Ryan~C., {Alexander}~David~M.} {Obscured Active Galactic
+  Nuclei}~// \BibEmph{\araa}. ---
+\newblock 2018. --- sep. ---
+\newblock Vol.~56. ---
+\newblock Pp.~625--671.
+
+\bibitem{Hasinger2008}
+\selectlanguageifdefined{english}
+\BibEmph{{Hasinger}~G.} {Absorption properties and evolution of active galactic
+  nuclei}~// \BibEmph{\aap}. ---
+\newblock 2008. --- nov. ---
+\newblock Vol. 490, no.~3. ---
+\newblock Pp.~905--922.
+
+\bibitem{Merloni2014}
+\selectlanguageifdefined{english}
+{The incidence of obscuration in active galactic nuclei}~/ A.~{Merloni},
+  A.~{Bongiorno}, M.~{Brusa} et~al.~// \BibEmph{\mnras}. ---
+\newblock 2014. --- feb. ---
+\newblock Vol. 437, no.~4. ---
+\newblock Pp.~3550--3567.
+
+\bibitem{Ueda2014}
+\selectlanguageifdefined{english}
+{Toward the Standard Population Synthesis Model of the X-Ray Background:
+  Evolution of X-Ray Luminosity and Absorption Functions of Active Galactic
+  Nuclei Including Compton-thick Populations}~/ Yoshihiro~{Ueda},
+  Masayuki~{Akiyama}, G{\"u}nther~{Hasinger} et~al.~// \BibEmph{\apj}. ---
+\newblock 2014. --- may. ---
+\newblock Vol. 786, no.~2. ---
+\newblock P.~104.
+
+\bibitem{Sazonov2015}
+\selectlanguageifdefined{english}
+\BibEmph{{Sazonov}~S., {Churazov}~E., {Krivonos}~R.} {Does the obscured AGN
+  fraction really depend on luminosity?}~// \BibEmph{\mnras}. ---
+\newblock 2015. --- dec. ---
+\newblock Vol. 454, no.~2. ---
+\newblock Pp.~1202--1220.
+
+\bibitem{Ricci2022}
+\selectlanguageifdefined{english}
+{BASS XXXVII: The Role of Radiative Feedback in the Growth and Obscuration
+  Properties of Nearby Supermassive Black Holes}~/ C.~{Ricci}, T.~T.~{Ananna},
+  M.~J.~{Temple} et~al.~// \BibEmph{\apj}. ---
+\newblock 2022. --- oct. ---
+\newblock Vol. 938, no.~1. ---
+\newblock P.~67.
+
+\bibitem{jaffe2004}
+\selectlanguageifdefined{english}
+{The central dusty torus in the active nucleus of NGC 1068}~/ W.~{Jaffe},
+  K.~{Meisenheimer}, H.~J.~A.~{R{\"o}ttgering} et~al.~// \BibEmph{\nat}. ---
+\newblock 2004. --- \bblmay{}. ---
+\newblock Vol. 429, no. 6987. ---
+\newblock Pp.~47--49.
+
+\bibitem{gravity2018}
+\selectlanguageifdefined{english}
+{Spatially resolved rotation of the broad-line region of a quasar at sub-parsec
+  scale}~/ ~{Gravity Collaboration}, E.~{Sturm}, J.~{Dexter} et~al.~//
+  \BibEmph{\nat}. ---
+\newblock 2018. --- \bblnov{}. ---
+\newblock Vol. 563, no. 7733. ---
+\newblock Pp.~657--660.
+
+\bibitem{gravity2020}
+\selectlanguageifdefined{english}
+{An image of the dust sublimation region in the nucleus of NGC 1068}~/
+  ~{GRAVITY Collaboration}, O.~{Pfuhl}, R.~{Davies} et~al.~// \BibEmph{\aap}.
+  ---
+\newblock 2020. --- \bblfeb{}. ---
+\newblock Vol. 634. ---
+\newblock P.~A1.
+
+\bibitem{sunyaev1980}
+\selectlanguageifdefined{english}
+\BibEmph{{Sunyaev}~R.~A., {Titarchuk}~L.~G.} {Comptonization of X-Rays in
+  Plasma Clouds - Typical Radiation Spectra}~// \BibEmph{\aap}. ---
+\newblock 1980. --- \bbljun{}. ---
+\newblock Vol.~86. ---
+\newblock P.~121.
+
+\bibitem{haard1991}
+\selectlanguageifdefined{english}
+\BibEmph{{Haardt}~F., {Maraschi}~L.} {A Two-Phase Model for the X-Ray Emission
+  from Seyfert Galaxies}~// \BibEmph{\apjl}. ---
+\newblock 1991. --- \bbloct{}. ---
+\newblock Vol. 380. ---
+\newblock P.~L51.
+
+\bibitem{voges1999}
+\selectlanguageifdefined{english}
+{The ROSAT all-sky survey bright source catalogue}~/ W.~{Voges},
+  B.~{Aschenbach}, Th.~{Boller} et~al.~// \BibEmph{\aap}. ---
+\newblock 1999. --- \bblsep{}. ---
+\newblock Vol. 349. ---
+\newblock Pp.~389--405.
+
+\bibitem{boller2016}
+\selectlanguageifdefined{english}
+{Second ROSAT all-sky survey (2RXS) source catalogue}~/ Th.~{Boller},
+  M.~J.~{Freyberg}, J.~{Tr{\"u}mper} et~al.~// \BibEmph{\aap}. ---
+\newblock 2016. --- \bblapr{}. ---
+\newblock Vol. 588. ---
+\newblock P.~A103.
+
+\bibitem{pred21}
+\selectlanguageifdefined{english}
+The eROSITA X-ray telescope on SRG~/ P.~Predehl, R.~Andritschke, V.~Arefiev
+  et~al.~// \BibEmph{\aap}. ---
+\newblock 2021. --- 02. ---
+\newblock Vol. 647. ---
+\newblock P.~A1. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1051/0004-6361/202039313}.
+
+\bibitem{sunyaev2021}
+\selectlanguageifdefined{english}
+{SRG X-ray orbital observatory. Its telescopes and first scientific results}~/
+  R.~{Sunyaev}, V.~{Arefiev}, V.~{Babyshkin} et~al.~// \BibEmph{\aap}. ---
+\newblock 2021. --- dec. ---
+\newblock Vol. 656. ---
+\newblock P.~A132.
+
+\bibitem{lien2025}
+\selectlanguageifdefined{english}
+{The 157 Month Swift/BAT All-sky Hard X-Ray Survey}~/ Amy~Y.~{Lien},
+  Hans~A.~{Krimm}, Craig~B.~{Markwardt} et~al.~// \BibEmph{\apj}. ---
+\newblock 2025. --- \bblaug{}. ---
+\newblock Vol. 989, no.~2. ---
+\newblock P.~161.
+
+\bibitem{krivonos2024}
+\selectlanguageifdefined{english}
+{INTEGRAL/IBIS 17-yr hard X-ray all-sky survey}~/ Roman~A.~{Krivonos},
+  Sergey~Yu~{Sazonov}, Ekaterina~A.~{Kuznetsova} et~al.~// \BibEmph{\mnras}.
+  ---
+\newblock 2022. --- \bblmar{}. ---
+\newblock Vol. 510, no.~4. ---
+\newblock Pp.~4796--4807.
+
+\bibitem{sazonov2024}
+\selectlanguageifdefined{english}
+{SRG/ART-XC all-sky X-ray survey: Catalog of sources detected during the first
+  five surveys}~/ S.~{Sazonov}, R.~{Burenin}, E.~{Filippova} et~al.~//
+  \BibEmph{\aap}. ---
+\newblock 2024. --- jul. ---
+\newblock Vol. 687. ---
+\newblock P.~A183.
+
+\bibitem{Pavlinsky_2021_art}
+\selectlanguageifdefined{english}
+The ART-XC telescope on board the SRG observatory~/ M.~Pavlinsky, A.~Tkachenko,
+  V.~Levin et~al.~// \BibEmph{\aap}. ---
+\newblock 2021. --- 06. ---
+\newblock Vol. 650. ---
+\newblock P.~A42. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1051/0004-6361/202040265}.
+
+\bibitem{srg}
+\selectlanguageifdefined{english}
+SRG X-ray orbital observatory~/ R.~Sunyaev, V.~Arefiev, V.~Babyshkin et~al.~//
+  \BibEmph{\aap}. ---
+\newblock 2021. --- 12. ---
+\newblock Vol. 656. ---
+\newblock P.~A132. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1051/0004-6361/202141179}.
+
+\bibitem{artsurvey}
+\selectlanguageifdefined{english}
+SRG/ART-XC all-sky X-ray survey: Catalog of sources detected during the first
+  year~/ M.~Pavlinsky, S.~Sazonov, R.~Burenin et~al.~// \BibEmph{\aap}. ---
+\newblock 2022. --- 05. ---
+\newblock Vol. 661. ---
+\newblock P.~A38. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1051/0004-6361/202141770}.
+
+\bibitem{zaznobin2021}
+\selectlanguageifdefined{russian}
+{Оптическое отождествление кандидатов в
+  активные ядра галактик, обнаруженных
+  телескопом ART-XC им. М.Н. Павлинского
+  обсерватории СРГ в ходе рентгеновского
+  обзора всего неба}~/ И.~А.~Зазнобин,
+  Г.~С.~Усков, С.~Ю.~Сазонов {и~др.}~//
+  \BibEmph{Письма в Астрономический журнал}. ---
+\newblock 2021. --- feb. ---
+\newblock Т.~47, {№}~2. ---
+\newblock {С.}~89--106.
+
+\bibitem{lutovinov2022}
+\selectlanguageifdefined{english}
+{SRG/ART-XC discovery of SRGA J204318.2+443815: Towards the complete population
+  of faint X-ray pulsars}~/ A.~A.~{Lutovinov}, S.~S.~{Tsygankov},
+  I.~A.~{Mereminskiy} et~al.~// \BibEmph{\aap}. ---
+\newblock 2022. --- may. ---
+\newblock Vol. 661. ---
+\newblock P.~A28.
+
+\bibitem{mereminsky2022}
+\selectlanguageifdefined{english}
+{Peculiar X-ray transient SRGA J043520.9+552226/AT2019wey discovered with
+  SRG/ART-XC}~/ I.~A.~{Mereminskiy}, A.~V.~{Dodin}, A.~A.~{Lutovinov} et~al.~//
+  \BibEmph{\aap}. ---
+\newblock 2022. --- may. ---
+\newblock Vol. 661. ---
+\newblock P.~A32.
+
+\bibitem{uskov2022}
+\selectlanguageifdefined{russian}
+{Новые активные ядра галактик,
+  обнаруженные телескопами ART-XC и еРОЗИТА
+  обсерватории СРГ в ходе рентгеновского
+  обзора всего неба}~/ Г.~С.~Усков,
+  И.~А.~Зазнобин, С.~Ю.~Сазонов {и~др.}~//
+  \BibEmph{Письма в Астрономический журнал}. ---
+\newblock 2022. --- feb. ---
+\newblock Т.~48, {№}~2. ---
+\newblock {С.}~95--118.
+
+\bibitem{uskov2023}
+\selectlanguageifdefined{russian}
+{Новые активные ядра галактик,
+  обнаруженные телескопами ART-XC и еРОЗИТА в
+  ходе первых пяти рентгеновских обзоров
+  всего неба обсерватории СРГ}~/ Г.~С.~Усков,
+  С.~Ю.~Сазонов, И.~А.~Зазнобин {и~др.}~//
+  \BibEmph{Письма в Астрономический журнал}. ---
+\newblock 2023. --- feb. ---
+\newblock Т.~49, {№}~2. ---
+\newblock {С.}~97--121.
+
+\bibitem{uskov2024}
+\selectlanguageifdefined{russian}
+{Новые активные ядра галактик,
+  обнаруженные телескопами ART-XC и еРОЗИТА в
+  ходе первых пяти рентгеновских обзоров
+  всего неба обсерватории СРГ. Часть 2}~/
+  Г.~С.~Усков, С.~Ю.~Сазонов, И.~А.~Зазнобин
+  {и~др.}~// \BibEmph{Письма в Астрономический
+  журнал}. ---
+\newblock 2024. --- may. ---
+\newblock Т.~50, {№}~5. ---
+\newblock {С.}~339--360.
+
+\bibitem{chambers2016}
+\selectlanguageifdefined{english}
+{The Pan-STARRS1 Surveys}~/ K.~C.~{Chambers}, E.~A.~{Magnier}, N.~{Metcalfe}
+  et~al.~// \BibEmph{arXiv e-prints}. ---
+\newblock 2016. --- dec. ---
+\newblock P.~arXiv:1612.05560.
+
+\bibitem{keller2007}
+\selectlanguageifdefined{english}
+{The SkyMapper Telescope and The Southern Sky Survey}~/ S.~C.~{Keller},
+  B.~P.~{Schmidt}, M.~S.~{Bessell} et~al.~// \BibEmph{\pasa}. ---
+\newblock 2007. --- may. ---
+\newblock Vol.~24, no.~1. ---
+\newblock Pp.~1--12.
+
+\bibitem{sdssdr16}
+\selectlanguageifdefined{english}
+{The 16th Data Release of the Sloan Digital Sky Surveys: First Release from the
+  APOGEE-2 Southern Survey and Full Release of eBOSS Spectra}~/
+  Romina~{Ahumada}, Carlos~{Allende Prieto}, Andr{\'e}s~{Almeida} et~al.~//
+  \BibEmph{\apjs}. ---
+\newblock 2020. --- jul. ---
+\newblock Vol. 249, no.~1. ---
+\newblock P.~3.
+
+\bibitem{6dftotal}
+\selectlanguageifdefined{english}
+The 6dF Galaxy Survey: final redshift release (DR3) and southern large-scale
+  structures~/ D.~Heath~Jones, Mike~A.~Read, Will~Saunders et~al.~//
+  \BibEmph{Monthly Notices of the Royal Astronomical Society}. ---
+\newblock 2009. --- 10. ---
+\newblock Vol. 399, no.~2. ---
+\newblock Pp.~683--698. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1111/j.1365-2966.2009.15338.x}.
+
+\bibitem{kamus02}
+\selectlanguageifdefined{english}
+Wide-range astronomical telescope~/ S.~F.~Kamus, S.~A.~Denisenko, N.~A.~Lipin
+  et~al.~// \BibEmph{J. Opt. Technol.} ---
+\newblock 2002. --- Sep. ---
+\newblock Vol.~69, no.~9. ---
+\newblock P.~674. ---
+\newblock URL:
+  \BibUrl{https://opg.optica.org/jot/abstract.cfm?URI=jot-69-9-674}.
+
+\bibitem{adam16}
+\selectlanguageifdefined{english}
+ADAM low- and medium-resolution spectrograph for 1.6-m AZT-33IK telescope~/
+  V.~L.~Afanasiev, S.~N.~Dodonov, V.~R.~Amirkhanyan, A.~V.~Moiseev~//
+  \BibEmph{Astrophysical Bulletin}. ---
+\newblock 2016. --- 10. ---
+\newblock Vol.~71, no.~4. ---
+\newblock Pp.~479--488. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1134/S1990341316040118}.
+
+\bibitem{adam16a}
+\selectlanguageifdefined{english}
+Observational capabilities of the new medium- and low-resolution spectrograph
+  at the 1.6-m telescope of the Sayan Observatory~/ R.~A.~Burenin,
+  A.~L.~Amvrosov, M.~V.~Eselevich et~al.~// \BibEmph{Astronomy Letters}. ---
+\newblock 2016. --- 05. ---
+\newblock Vol.~42, no.~5. ---
+\newblock Pp.~295--306. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1134/S1063773716050017}.
+
+\bibitem{extinct_law}
+\selectlanguageifdefined{english}
+\BibEmph{{Cardelli}~Jason~A., {Clayton}~Geoffrey~C., {Mathis}~John~S.} {The
+  Relationship between Infrared, Optical, and Ultraviolet Extinction}~//
+  \BibEmph{\apj}. ---
+\newblock 1989. --- oct. ---
+\newblock Vol. 345. ---
+\newblock P.~245.
+
+\bibitem{Schlafly14}
+\selectlanguageifdefined{english}
+{A Map of Dust Reddening to 4.5 kpc from Pan-STARRS1}~/ E.~F.~{Schlafly},
+  G.~{Green}, D.~P.~{Finkbeiner} et~al.~// \BibEmph{\apj}. ---
+\newblock 2014. --- jul. ---
+\newblock Vol. 789, no.~1. ---
+\newblock P.~15.
+
+\bibitem{Schlafly11}
+\selectlanguageifdefined{english}
+\BibEmph{{Schlafly}~Edward~F., {Finkbeiner}~Douglas~P.} {Measuring Reddening
+  with Sloan Digital Sky Survey Stellar Spectra and Recalibrating SFD}~//
+  \BibEmph{\apj}. ---
+\newblock 2011. --- aug. ---
+\newblock Vol. 737, no.~2. ---
+\newblock P.~103.
+
+\bibitem{boss_survey2013}
+\selectlanguageifdefined{english}
+{The Baryon Oscillation Spectroscopic Survey of SDSS-III}~/ Kyle~S.~{Dawson},
+  David~J.~{Schlegel}, Christopher~P.~{Ahn} et~al.~// \BibEmph{\aj}. ---
+\newblock 2013. --- jan. ---
+\newblock Vol. 145, no.~1. ---
+\newblock P.~10.
+
+\bibitem{boss_spectrograph2013}
+\selectlanguageifdefined{english}
+{The Multi-object, Fiber-fed Spectrographs for the Sloan Digital Sky Survey and
+  the Baryon Oscillation Spectroscopic Survey}~/ Stephen~A.~{Smee},
+  James~E.~{Gunn}, Alan~{Uomoto} et~al.~// \BibEmph{\aj}. ---
+\newblock 2013. --- aug. ---
+\newblock Vol. 146, no.~2. ---
+\newblock P.~32.
+
+\bibitem{pavlinsky2022}
+\selectlanguageifdefined{english}
+{SRG/ART-XC all-sky X-ray survey: Catalog of sources detected during the first
+  year}~/ M.~{Pavlinsky}, S.~{Sazonov}, R.~{Burenin} et~al.~// \BibEmph{\aap}.
+  ---
+\newblock 2022. --- may. ---
+\newblock Vol. 661. ---
+\newblock P.~A38.
+
+\bibitem{arnaud96}
+\selectlanguageifdefined{english}
+\BibEmph{{Arnaud}~K.~A.} {XSPEC: The First Ten Years}~// Astronomical Data
+  Analysis Software and Systems V~/ Ed. by George~H.~{Jacoby},
+  Jeannette~{Barnes}. ---
+\newblock Vol.~101 of \BibEmph{Astronomical Society of the Pacific Conference
+  Series}. ---
+\newblock 1996. --- jan. ---
+\newblock P.~17.
+
+\bibitem{cash1979}
+\selectlanguageifdefined{english}
+\BibEmph{{Cash}~W.} {Parameter estimation in astronomy through application of
+  the likelihood ratio.}~// \BibEmph{\apj}. ---
+\newblock 1979. --- mar. ---
+\newblock Vol. 228. ---
+\newblock Pp.~939--947.
+
+\bibitem{turner1989}
+\selectlanguageifdefined{english}
+\BibEmph{{Turner}~T.~J., {Pounds}~K.~A.} {The EXOSAT spectral survey of
+  AGN.}~// \BibEmph{\mnras}. ---
+\newblock 1989. --- oct. ---
+\newblock Vol. 240. ---
+\newblock Pp.~833--880.
+
+\bibitem{guainazzi2007}
+\selectlanguageifdefined{english}
+\BibEmph{{Guainazzi}~Matteo, {Bianchi}~Stefano}. {On the origin of soft X-rays
+  in obscured AGN: answers from high-resolution spectroscopy with
+  XMM-Newton}~// \BibEmph{\mnras}. ---
+\newblock 2007. --- feb. ---
+\newblock Vol. 374, no.~4. ---
+\newblock Pp.~1290--1302.
+
+\bibitem{boissay2016}
+\selectlanguageifdefined{english}
+\BibEmph{{Boissay}~Rozenn, {Ricci}~Claudio, {Paltani}~St{\'e}phane}. {A hard
+  X-ray view of the soft excess in AGN}~// \BibEmph{\aap}. ---
+\newblock 2016. --- apr. ---
+\newblock Vol. 588. ---
+\newblock P.~A70.
+
+\bibitem{guainazzi05}
+\selectlanguageifdefined{english}
+\BibEmph{{Guainazzi}~M., {Matt}~G., {Perola}~G.~C.} {X-ray obscuration and
+  obscured AGN in the local universe}~// \BibEmph{\aap}. ---
+\newblock 2005. --- dec. ---
+\newblock Vol. 444, no.~1. ---
+\newblock Pp.~119--132.
+
+\bibitem{guainazzi07}
+\selectlanguageifdefined{english}
+\BibEmph{{Guainazzi}~Matteo, {Bianchi}~Stefano}. {On the origin of soft X-rays
+  in obscured AGN: answers from high-resolution spectroscopy with
+  XMM-Newton}~// \BibEmph{\mnras}. ---
+\newblock 2007. --- feb. ---
+\newblock Vol. 374, no.~4. ---
+\newblock Pp.~1290--1302.
+
+\bibitem{apec}
+\selectlanguageifdefined{english}
+{Collisional Plasma Models with APEC/APED: Emission-Line Diagnostics of
+  Hydrogen-like and Helium-like Ions}~/ Randall~K.~{Smith},
+  Nancy~S.~{Brickhouse}, Duane~A.~{Liedahl}, John~C.~{Raymond}~//
+  \BibEmph{\apjl}. ---
+\newblock 2001. --- aug. ---
+\newblock Vol. 556, no.~2. ---
+\newblock Pp.~L91--L95.
+
+\bibitem{wilms2000}
+\selectlanguageifdefined{english}
+\BibEmph{{Wilms}~J., {Allen}~A., {McCray}~R.} {On the Absorption of X-Rays in
+  the Interstellar Medium}~// \BibEmph{\apj}. ---
+\newblock 2000. --- oct. ---
+\newblock Vol. 542, no.~2. ---
+\newblock Pp.~914--924.
+
+\bibitem{bekhti16}
+\selectlanguageifdefined{english}
+{HI4PI: A full-sky H I survey based on EBHIS and GASS}~/ ~{HI4PI
+  Collaboration}, N.~{Ben Bekhti}, L.~{Fl{\"o}er} et~al.~// \BibEmph{\aap}. ---
+\newblock 2016. --- oct. ---
+\newblock Vol. 594. ---
+\newblock P.~A116.
+
+\bibitem{pozdnyakov83}
+\selectlanguageifdefined{english}
+\BibEmph{{Pozdnyakov}~L.~A., {Sobol}~I.~M., {Syunyaev}~R.~A.} {Comptonization
+  and the shaping of X-ray source spectra - Monte Carlo calculations}~//
+  \BibEmph{\apspr}. ---
+\newblock 1983. --- jan. ---
+\newblock Vol.~2. ---
+\newblock Pp.~189--331.
+
+\bibitem{magdziarz1995}
+\selectlanguageifdefined{english}
+\BibEmph{{Magdziarz}~Pawel, {Zdziarski}~Andrzej~A.} {Angle-dependent Compton
+  reflection of X-rays and gamma-rays}~// \BibEmph{\mnras}. ---
+\newblock 1995. --- apr. ---
+\newblock Vol. 273, no.~3. ---
+\newblock Pp.~837--848.
+
+\bibitem{melazzini23}
+\selectlanguageifdefined{english}
+\BibEmph{{Melazzini}~F., {Sazonov}~S.} {What Can We Learn about Compton-Thin
+  AGN Tori from Their X-ray Spectra? *}~// \BibEmph{Astronomy Letters}. ---
+\newblock 2023. --- jun. ---
+\newblock Vol.~49, no.~6. ---
+\newblock Pp.~301--319.
+
+\bibitem{oster}
+\selectlanguageifdefined{english}
+\BibEmph{Osterbrock~D.~E.} Seyfert galaxies with weak broad H alpha emission
+  lines~// \BibEmph{The Astrophysical Journal}. ---
+\newblock 1981. --- 10. ---
+\newblock Vol. 249. ---
+\newblock P.~462. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1086/159306}.
+
+\bibitem{veron}
+\selectlanguageifdefined{english}
+\BibEmph{{Véron-Cetty}~M.-P., {Véron}~P., {Gonçalves}~A.~C.} A
+  spectrophotometric atlas of Narrow-Line Seyfert 1 galaxies~// \BibEmph{\aap}.
+  ---
+\newblock 2001. --- 06. ---
+\newblock Vol. 372, no.~3. ---
+\newblock Pp.~730--754. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1051/0004-6361:20010489}.
+
+\bibitem{bpt}
+\selectlanguageifdefined{english}
+\BibEmph{Baldwin~J.~A., Phillips~M.~M., Terlevich~R.} Classification parameters
+  for the emission-line spectra of extragalactic objects~//
+  \BibEmph{Publications of the Astronomical Society of the Pacific}. ---
+\newblock 1981. --- 02. ---
+\newblock Vol.~93. ---
+\newblock P.~5. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1086/130766}.
+
+\bibitem{kauff03}
+\selectlanguageifdefined{english}
+The host galaxies of active galactic nuclei~/ Guinevere~Kauffmann,
+  Timothy~M.~Heckman, Christy~Tremonti et~al.~// \BibEmph{Monthly Notices of
+  the Royal Astronomical Society}. ---
+\newblock 2003. --- 12. ---
+\newblock Vol. 346, no.~4. ---
+\newblock Pp.~1055--1077. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1111/j.1365-2966.2003.07154.x}.
+
+\bibitem{kewly01}
+\selectlanguageifdefined{english}
+Theoretical Modeling of Starburst Galaxies~/ L.~J.~Kewley, M.~A.~Dopita,
+  R.~S.~Sutherland et~al.~// \BibEmph{The Astrophysical Journal}. ---
+\newblock 2001. --- 07. ---
+\newblock Vol. 556, no.~1. ---
+\newblock Pp.~121--140. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1086/321545}.
+
+\bibitem{scha07}
+\selectlanguageifdefined{english}
+Observational evidence for AGN feedback in early-type galaxies~/ K.~Schawinski,
+  D.~Thomas, M.~Sarzi et~al.~// \BibEmph{Monthly Notices of the Royal
+  Astronomical Society}. ---
+\newblock 2007. --- 12. ---
+\newblock Vol. 382, no.~4. ---
+\newblock Pp.~1415--1431. ---
+\newblock URL: \BibUrl{http://dx.doi.org/10.1111/j.1365-2966.2007.12487.x}.
+
+\bibitem{cardelli1989}
+\selectlanguageifdefined{english}
+\BibEmph{{Cardelli}~Jason~A., {Clayton}~Geoffrey~C., {Mathis}~John~S.} {The
+  Relationship between Infrared, Optical, and Ultraviolet Extinction}~//
+  \BibEmph{\apj}. ---
+\newblock 1989. --- oct. ---
+\newblock Vol. 345. ---
+\newblock P.~245.
+
+\bibitem{dong2008}
+\selectlanguageifdefined{english}
+{Broad-line Balmer decrements in blue active galactic nuclei}~/ Xiaobo~{Dong},
+  Tinggui~{Wang}, Jianguo~{Wang} et~al.~// \BibEmph{\mnras}. ---
+\newblock 2008. --- \bbljan{}. ---
+\newblock Vol. 383, no.~2. ---
+\newblock Pp.~581--592.
+
+\bibitem{green2005}
+\selectlanguageifdefined{english}
+\BibEmph{{Greene}~Jenny~E., {Ho}~Luis~C.} {Estimating Black Hole Masses in
+  Active Galaxies Using the H{\ensuremath{\alpha}} Emission Line}~//
+  \BibEmph{\apj}. ---
+\newblock 2005. --- \bblsep{}. ---
+\newblock Vol. 630, no.~1. ---
+\newblock Pp.~122--129.
+
+\bibitem{sazonov2012}
+\selectlanguageifdefined{english}
+{Contribution of the Accretion Disk, Hot Corona, and Obscuring Torus to the
+  Luminosity of Seyfert Galaxies: INTEGRAL and Spitzer Observations}~/
+  S.~{Sazonov}, S.~P.~{Willner}, A.~D.~{Goulding} et~al.~// \BibEmph{\apj}. ---
+\newblock 2012. --- oct. ---
+\newblock Vol. 757, no.~2. ---
+\newblock P.~181.
+
+\bibitem{prokhorenko21}
+\selectlanguageifdefined{english}
+\BibEmph{{Prokhorenko}~S.~A., {Sazonov}~S.~Yu.} {The Growth Rate of
+  Supermassive Black Holes and Its Dependence on the Stellar Mass of Galaxies
+  at the Present Epoch}~// \BibEmph{Astronomy Letters}. ---
+\newblock 2021. --- \bblaug{}. ---
+\newblock Vol.~47, no.~8. ---
+\newblock Pp.~515--533.
+
+\bibitem{ananna2022}
+\selectlanguageifdefined{english}
+{BASS. XXX. Distribution Functions of DR2 Eddington Ratios, Black Hole Masses,
+  and X-Ray Luminosities}~/ Tonima~Tasnim~{Ananna}, Anna~K.~{Weigel},
+  Benny~{Trakhtenbrot} et~al.~// \BibEmph{\apjs}. ---
+\newblock 2022. --- jul. ---
+\newblock Vol. 261, no.~1. ---
+\newblock P.~9.
+
+\bibitem{mathur2000}
+\selectlanguageifdefined{english}
+\BibEmph{{Mathur}~Smita}. {Narrow-line Seyfert 1 galaxies and the evolution of
+  galaxies and active galaxies}~// \BibEmph{\mnras}. ---
+\newblock 2000. --- \bbljun{}. ---
+\newblock Vol. 314, no.~4. ---
+\newblock Pp.~L17--L20.
+
+\bibitem{trakhtenbrot17}
+\selectlanguageifdefined{english}
+{BAT AGN Spectroscopic Survey (BASS) - VI. The
+  {\ensuremath{\Gamma}}$_{X}$-L/L$_{Edd}$ relation}~/ Benny~{Trakhtenbrot},
+  Claudio~{Ricci}, Michael~J.~{Koss} et~al.~// \BibEmph{\mnras}. ---
+\newblock 2017. --- \bblsep{}. ---
+\newblock Vol. 470, no.~1. ---
+\newblock Pp.~800--814.
+
+\bibitem{brandt1997}
+\selectlanguageifdefined{english}
+\BibEmph{{Brandt}~W.~N., {Mathur}~S., {Elvis}~M.} {A comparison of the hard
+  ASCA spectral slopes of broad- and narrow-line Seyfert 1 galaxies}~//
+  \BibEmph{\mnras}. ---
+\newblock 1997. --- \bblmar{}. ---
+\newblock Vol. 285, no.~3. ---
+\newblock Pp.~L25--L30.
+
+\bibitem{leighly1999}
+\selectlanguageifdefined{english}
+\BibEmph{{Leighly}~Karen~M.} {A Comprehensive Spectral and Variability Study of
+  Narrow-Line Seyfert 1 Galaxies Observed by ASCA. II. Spectral Analysis and
+  Correlations}~// \BibEmph{\apjs}. ---
+\newblock 1999. --- \bbldec{}. ---
+\newblock Vol. 125, no.~2. ---
+\newblock Pp.~317--348.
+
+\bibitem{allwisecat}
+\selectlanguageifdefined{english}
+\BibEmph{{Cutri}~R.~M., {Wright}~E.~L., {Conrow}~T. et~al.} {VizieR Online Data
+  Catalog: AllWISE Data Release (Cutri+ 2013)}. ---
+\newblock VizieR On-line Data Catalog: II/328. Originally published in:
+  IPAC/Caltech (2013). ---
+\newblock 2021. --- feb.
+
+\bibitem{wright2010}
+\selectlanguageifdefined{english}
+{The Wide-field Infrared Survey Explorer (WISE): Mission Description and
+  Initial On-orbit Performance}~/ Edward~L.~{Wright}, Peter R.~M.~{Eisenhardt},
+  Amy~K.~{Mainzer} et~al.~// \BibEmph{\aj}. ---
+\newblock 2010. --- \bbldec{}. ---
+\newblock Vol. 140, no.~6. ---
+\newblock Pp.~1868--1881.
+
+\bibitem{2020PASP..132c5001L}
+\selectlanguageifdefined{english}
+{The Karl G. Jansky Very Large Array Sky Survey (VLASS). Science Case and
+  Survey Design}~/ M.~{Lacy}, S.~A.~{Baum}, C.~J.~{Chandler} et~al.~//
+  \BibEmph{\pasp}. ---
+\newblock 2020. --- mar. ---
+\newblock Vol. 132, no. 1009. ---
+\newblock P.~035001.
+
+\bibitem{1998AJ....115.1693C}
+\selectlanguageifdefined{english}
+{The NRAO VLA Sky Survey}~/ J.~J.~{Condon}, W.~D.~{Cotton}, E.~W.~{Greisen}
+  et~al.~// \BibEmph{\aj}. ---
+\newblock 1998. --- may. ---
+\newblock Vol. 115, no.~5. ---
+\newblock Pp.~1693--1716.
+
+\bibitem{2021PASA...38...58H}
+\selectlanguageifdefined{english}
+{The Rapid ASKAP Continuum Survey Paper II: First Stokes I Source Catalogue
+  Data Release}~/ Catherine~L.~{Hale}, D.~{McConnell}, A.~J.~M.~{Thomson}
+  et~al.~// \BibEmph{\pasa}. ---
+\newblock 2021. --- nov. ---
+\newblock Vol.~38. ---
+\newblock P.~e058.
+
+\bibitem{stern2012}
+\selectlanguageifdefined{english}
+{Mid-infrared Selection of Active Galactic Nuclei with the Wide-Field Infrared
+  Survey Explorer. I. Characterizing WISE-selected Active Galactic Nuclei in
+  COSMOS}~/ Daniel~{Stern}, Roberto~J.~{Assef}, Dominic~J.~{Benford} et~al.~//
+  \BibEmph{\apj}. ---
+\newblock 2012. --- jul. ---
+\newblock Vol. 753, no.~1. ---
+\newblock P.~30.
+
+\bibitem{2017MNRAS.469.3468C}
+\selectlanguageifdefined{english}
+{The LOFAR window on star-forming galaxies and AGNs - curved radio SEDs and
+  IR-radio correlation at 0<z<2.5}~/ G.~{Calistro Rivera}, W.~L.~{Williams},
+  M.~J.~{Hardcastle} et~al.~// \BibEmph{\mnras}. ---
+\newblock 2017. --- \bblaug{}. ---
+\newblock Vol. 469, no.~3. ---
+\newblock Pp.~3468--3488.
+
+\bibitem{ueda14}
+\selectlanguageifdefined{english}
+{Toward the Standard Population Synthesis Model of the X-Ray Background:
+  Evolution of X-Ray Luminosity and Absorption Functions of Active Galactic
+  Nuclei Including Compton-thick Populations}~/ Yoshihiro~{Ueda},
+  Masayuki~{Akiyama}, G{\"u}nther~{Hasinger} et~al.~// \BibEmph{\apj}. ---
+\newblock 2014. --- \bblmay{}. ---
+\newblock Vol. 786, no.~2. ---
+\newblock P.~104.
+
+\bibitem{sazonov15}
+\selectlanguageifdefined{english}
+\BibEmph{{Sazonov}~S., {Churazov}~E., {Krivonos}~R.} {Does the obscured AGN
+  fraction really depend on luminosity?}~// \BibEmph{\mnras}. ---
+\newblock 2015. --- \bbldec{}. ---
+\newblock Vol. 454, no.~2. ---
+\newblock Pp.~1202--1220.
+
+\bibitem{ricci2017}
+\selectlanguageifdefined{english}
+{BAT AGN Spectroscopic Survey. V. X-Ray Properties of the Swift/BAT 70-month
+  AGN Catalog}~/ C.~{Ricci}, B.~{Trakhtenbrot}, M.~J.~{Koss} et~al.~//
+  \BibEmph{\apjs}. ---
+\newblock 2017. --- dec. ---
+\newblock Vol. 233, no.~2. ---
+\newblock P.~17.
+
+\bibitem{Ross2013}
+\selectlanguageifdefined{english}
+{The SDSS-III Baryon Oscillation Spectroscopic Survey: The Quasar Luminosity
+  Function from Data Release Nine}~/ Nicholas~P.~{Ross}, Ian~D.~{McGreer},
+  Martin~{White} et~al.~// \BibEmph{\apj}. ---
+\newblock 2013. --- aug. ---
+\newblock Vol. 773, no.~1. ---
+\newblock P.~14.
+
+\bibitem{Aird2015}
+\selectlanguageifdefined{english}
+{The evolution of the X-ray luminosity functions of unabsorbed and absorbed
+  AGNs out to z{\ensuremath{\sim}} 5}~/ J.~{Aird}, A.~L.~{Coil},
+  A.~{Georgakakis} et~al.~// \BibEmph{\mnras}. ---
+\newblock 2015. --- aug. ---
+\newblock Vol. 451, no.~2. ---
+\newblock Pp.~1892--1927.
+
+\bibitem{Shen2020}
+\selectlanguageifdefined{english}
+{The bolometric quasar luminosity function at z = 0-7}~/ Xuejian~{Shen},
+  Philip~F.~{Hopkins}, Claude-Andr{\'e}~{Faucher-Gigu{\`e}re} et~al.~//
+  \BibEmph{\mnras}. ---
+\newblock 2020. --- jan. ---
+\newblock Vol. 495, no.~3. ---
+\newblock Pp.~3252--3275.
+
+\bibitem{Shankar2009}
+\selectlanguageifdefined{english}
+\BibEmph{{Shankar}~Francesco, {Weinberg}~David~H., {Miralda-Escud{\'e}}~Jordi}.
+  {Self-Consistent Models of the AGN and Black Hole Populations: Duty Cycles,
+  Accretion Rates, and the Mean Radiative Efficiency}~// \BibEmph{\apj}. ---
+\newblock 2009. --- jan. ---
+\newblock Vol. 690, no.~1. ---
+\newblock Pp.~20--41.
+
+\bibitem{Hirschmann2014}
+\selectlanguageifdefined{english}
+{Cosmological simulations of black hole growth: AGN luminosities and
+  downsizing}~/ Michaela~{Hirschmann}, Klaus~{Dolag}, Alexandro~{Saro}
+  et~al.~// \BibEmph{\mnras}. ---
+\newblock 2014. --- aug. ---
+\newblock Vol. 442, no.~3. ---
+\newblock Pp.~2304--2324.
+
+\bibitem{Weinberger2018}
+\selectlanguageifdefined{english}
+{Supermassive black holes and their feedback effects in the IllustrisTNG
+  simulation}~/ Rainer~{Weinberger}, Volker~{Springel}, R{\"u}diger~{Pakmor}
+  et~al.~// \BibEmph{\mnras}. ---
+\newblock 2018. --- sep. ---
+\newblock Vol. 479, no.~3. ---
+\newblock Pp.~4056--4072.
+
+\bibitem{sdss_dr16}
+\selectlanguageifdefined{english}
+{The 16th Data Release of the Sloan Digital Sky Surveys: First Release from the
+  APOGEE-2 Southern Survey and Full Release of eBOSS Spectra}~/
+  Romina~{Ahumada}, Carlos~{Allende Prieto}, Andr{\'e}s~{Almeida} et~al.~//
+  \BibEmph{\apjs}. ---
+\newblock 2020. --- jul. ---
+\newblock Vol. 249, no.~1. ---
+\newblock P.~3.
+
+\bibitem{burrows2005}
+\selectlanguageifdefined{english}
+{The Swift X-Ray Telescope}~/ David~N.~{Burrows}, J.~E.~{Hill}, J.~A.~{Nousek}
+  et~al.~// \BibEmph{\ssr}. ---
+\newblock 2005. --- oct. ---
+\newblock Vol. 120, no. 3-4. ---
+\newblock Pp.~165--195.
+
+\bibitem{gehrels2004}
+\selectlanguageifdefined{english}
+{The Swift Gamma-Ray Burst Mission}~/ N.~{Gehrels}, G.~{Chincarini},
+  P.~{Giommi} et~al.~// \BibEmph{\apj}. ---
+\newblock 2004. --- aug. ---
+\newblock Vol. 611, no.~2. ---
+\newblock Pp.~1005--1020.
+
+\bibitem{uskov2025}
+\selectlanguageifdefined{english}
+{SRGA J2306 + 1556: an extremely X-ray luminous, heavily obscured, radio-loud
+  quasar at z = 0.44 discovered by SRG/ART-XC}~/ G.~S.~{Uskov}, S.~{Sazonov},
+  I.~{Lapshov} et~al.~// \BibEmph{\mnras}. ---
+\newblock 2025. --- jul. ---
+\newblock Vol. 540, no.~4. ---
+\newblock Pp.~3170--3185.
+
+\bibitem{roming2005}
+\selectlanguageifdefined{english}
+{The Swift Ultra-Violet/Optical Telescope}~/ Peter W.~A.~{Roming},
+  Thomas~E.~{Kennedy}, Keith~O.~{Mason} et~al.~// \BibEmph{\ssr}. ---
+\newblock 2005. --- oct. ---
+\newblock Vol. 120, no. 3-4. ---
+\newblock Pp.~95--142.
+
+\bibitem{sunyaev80}
+\selectlanguageifdefined{english}
+\BibEmph{{Sunyaev}~R.~A., {Titarchuk}~L.~G.} {Comptonization of X-Rays in
+  Plasma Clouds - Typical Radiation Spectra}~// \BibEmph{\aap}. ---
+\newblock 1980. --- jun. ---
+\newblock Vol.~86. ---
+\newblock P.~121.
+
+\bibitem{haardt91}
+\selectlanguageifdefined{english}
+\BibEmph{{Haardt}~F., {Maraschi}~L.} {A Two-Phase Model for the X-Ray Emission
+  from Seyfert Galaxies}~// \BibEmph{\apjl}. ---
+\newblock 1991. --- oct. ---
+\newblock Vol. 380. ---
+\newblock P.~L51.
+
+\bibitem{malizia2020}
+\selectlanguageifdefined{english}
+{INTEGRAL view of AGN}~/ Angela~{Malizia}, Sergey~{Sazonov}, Loredana~{Bassani}
+  et~al.~// \BibEmph{\nar}. ---
+\newblock 2020. --- nov. ---
+\newblock Vol.~90. ---
+\newblock P.~101545.
+
+\bibitem{anders&grevesse1989}
+\selectlanguageifdefined{english}
+\BibEmph{{Anders}~E., {Grevesse}~N.} {Abundances of the elements: Meteoritic
+  and solar}~// \BibEmph{\gca}. ---
+\newblock 1989. --- jan. ---
+\newblock Vol.~53, no.~1. ---
+\newblock Pp.~197--214.
+
+\bibitem{Melazzini2023}
+\selectlanguageifdefined{english}
+\BibEmph{{Melazzini}~F., {Sazonov}~S.} {What Can We Learn about Compton-Thin
+  AGN Tori from Their X-ray Spectra? *}~// \BibEmph{Astronomy Letters}. ---
+\newblock 2023. --- jun. ---
+\newblock Vol.~49, no.~6. ---
+\newblock Pp.~301--319.
+
+\bibitem{vaughan2003}
+\selectlanguageifdefined{english}
+{On characterizing the variability properties of X-ray light curves from active
+  galaxies}~/ S.~{Vaughan}, R.~{Edelson}, R.~S.~{Warwick}, P.~{Uttley}~//
+  \BibEmph{\mnras}. ---
+\newblock 2003. --- nov. ---
+\newblock Vol. 345, no.~4. ---
+\newblock Pp.~1271--1284.
+
+\bibitem{turner1999}
+\selectlanguageifdefined{english}
+{On X-Ray Variability in Seyfert Galaxies}~/ T.~J.~{Turner}, I.~M.~{George},
+  K.~{Nandra}, D.~{Turcan}~// \BibEmph{\apj}. ---
+\newblock 1999. --- oct. ---
+\newblock Vol. 524, no.~2. ---
+\newblock Pp.~667--673.
+
+\bibitem{gehrels1986}
+\selectlanguageifdefined{english}
+\BibEmph{{Gehrels}~N.} {Confidence Limits for Small Numbers of Events in
+  Astrophysical Data}~// \BibEmph{\apj}. ---
+\newblock 1986. --- apr. ---
+\newblock Vol. 303. ---
+\newblock P.~336.
+
+\bibitem{Mandal2024}
+\selectlanguageifdefined{english}
+{Revisiting the Dust Torus Size{\textendash}Luminosity Relation Based on a
+  Uniform Reverberation-mapping Analysis}~/ Amit~Kumar~{Mandal},
+  Jong-Hak~{Woo}, Shu~{Wang} et~al.~// \BibEmph{\apj}. ---
+\newblock 2024. --- jun. ---
+\newblock Vol. 968, no.~2. ---
+\newblock P.~59.
+
+\bibitem{dey2019}
+\selectlanguageifdefined{english}
+{Overview of the DESI Legacy Imaging Surveys}~/ Arjun~{Dey},
+  David~J.~{Schlegel}, Dustin~{Lang} et~al.~// \BibEmph{\aj}. ---
+\newblock 2019. --- may. ---
+\newblock Vol. 157, no.~5. ---
+\newblock P.~168.
+
+\bibitem{dye2018}
+\selectlanguageifdefined{english}
+{The UKIRT Hemisphere Survey: definition and J-band data release}~/ S.~{Dye},
+  A.~{Lawrence}, M.~A.~{Read} et~al.~// \BibEmph{\mnras}. ---
+\newblock 2018. --- feb. ---
+\newblock Vol. 473, no.~4. ---
+\newblock Pp.~5113--5125.
+
+\bibitem{Gandhi2009}
+\selectlanguageifdefined{english}
+{Resolving the mid-infrared cores of local Seyferts}~/ P.~{Gandhi}, H.~{Horst},
+  A.~{Smette} et~al.~// \BibEmph{\aap}. ---
+\newblock 2009. --- aug. ---
+\newblock Vol. 502, no.~2. ---
+\newblock Pp.~457--472.
+
+\bibitem{asmus2015}
+\selectlanguageifdefined{english}
+{The subarcsecond mid-infrared view of local active galactic nuclei - II. The
+  mid-infrared-X-ray correlation}~/ D.~{Asmus}, P.~{Gandhi}, S.~F.~{H{\"o}nig}
+  et~al.~// \BibEmph{\mnras}. ---
+\newblock 2015. --- nov. ---
+\newblock Vol. 454, no.~1. ---
+\newblock Pp.~766--803.
+
+\bibitem{Mullaney2011}
+\selectlanguageifdefined{english}
+{Defining the intrinsic AGN infrared spectral energy distribution and measuring
+  its contribution to the infrared output of composite galaxies}~/
+  J.~R.~{Mullaney}, D.~M.~{Alexander}, A.~D.~{Goulding}, R.~C.~{Hickox}~//
+  \BibEmph{\mnras}. ---
+\newblock 2011. --- jun. ---
+\newblock Vol. 414, no.~2. ---
+\newblock Pp.~1082--1110.
+
+\bibitem{gaiadr3collab}
+\selectlanguageifdefined{english}
+{Gaia Data Release 3. Summary of the content and survey properties}~/ ~{Gaia
+  Collaboration}, A.~{Vallenari}, A.~G.~A.~{Brown} et~al.~// \BibEmph{\aap}.
+  ---
+\newblock 2023. --- jun. ---
+\newblock Vol. 674. ---
+\newblock P.~A1.
+
+\bibitem{Castro2024}
+\selectlanguageifdefined{english}
+{Gaia DR3 detectability of unresolved binary systems}~/ Alfred~{Castro-Ginard},
+  Zephyr~{Penoyre}, Andrew~R.~{Casey} et~al.~// \BibEmph{\aap}. ---
+\newblock 2024. --- aug. ---
+\newblock Vol. 688. ---
+\newblock P.~A1.
+
+\bibitem{Sazonov2006}
+\selectlanguageifdefined{english}
+{X-ray luminosity function of faint point sources in the Milky Way}~/
+  S.~{Sazonov}, M.~{Revnivtsev}, M.~{Gilfanov} et~al.~// \BibEmph{\aap}. ---
+\newblock 2006. --- apr. ---
+\newblock Vol. 450, no.~1. ---
+\newblock Pp.~117--128.
+
+\bibitem{Sanchez2021}
+\selectlanguageifdefined{english}
+{Alert Classification for the ALeRCE Broker System: The Light Curve
+  Classifier}~/ P.~{S{\'a}nchez-S{\'a}ez}, I.~{Reyes}, C.~{Valenzuela}
+  et~al.~// \BibEmph{\aj}. ---
+\newblock 2021. --- mar. ---
+\newblock Vol. 161, no.~3. ---
+\newblock P.~141.
+
+\bibitem{schlafly2011}
+\selectlanguageifdefined{english}
+\BibEmph{{Schlafly}~Edward~F., {Finkbeiner}~Douglas~P.} {Measuring Reddening
+  with Sloan Digital Sky Survey Stellar Spectra and Recalibrating SFD}~//
+  \BibEmph{\apj}. ---
+\newblock 2011. --- aug. ---
+\newblock Vol. 737, no.~2. ---
+\newblock P.~103.
+
+\bibitem{lu2019}
+\selectlanguageifdefined{english}
+{Reddening of the BLR and NLR in AGNs from a systematic analysis of Balmer
+  decrement}~/ Kai-Xing~{Lu}, Yinghe~{Zhao}, Jin-Ming~{Bai}, Xu-Liang~{Fan}~//
+  \BibEmph{\mnras}. ---
+\newblock 2019. --- feb. ---
+\newblock Vol. 483, no.~2. ---
+\newblock Pp.~1722--1730.
+
+\bibitem{osterbrock&ferland2006}
+\selectlanguageifdefined{english}
+\BibEmph{{Osterbrock}~Donald~E., {Ferland}~Gary~J.} {Astrophysics of gaseous
+  nebulae and active galactic nuclei}. ---
+\newblock 2006.
+
+\bibitem{desi2025}
+\selectlanguageifdefined{english}
+{Data Release 1 of the Dark Energy Spectroscopic Instrument}~/ ~{DESI
+  Collaboration}, M.~{Abdul-Karim}, A.~G.~{Adame} et~al.~// \BibEmph{arXiv
+  e-prints}. ---
+\newblock 2025. --- mar. ---
+\newblock P.~arXiv:2503.14745.
+
+\bibitem{desi_instrum2022}
+\selectlanguageifdefined{english}
+{Overview of the Instrumentation for the Dark Energy Spectroscopic
+  Instrument}~/ ~{DESI Collaboration}, B.~{Abareshi}, J.~{Aguilar} et~al.~//
+  \BibEmph{\aj}. ---
+\newblock 2022. --- nov. ---
+\newblock Vol. 164, no.~5. ---
+\newblock P.~207.
+
+\bibitem{1967MmRAS..71...49G}
+\selectlanguageifdefined{english}
+\BibEmph{{Gower}~J.~F.~R., {Scott}~P.~F., {Wills}~D.} {A survey of radio
+  sources in the declination ranges {\textemdash}07{\textdegree} to
+  20{\textdegree} and 40{\textdegree} to 80{\textdegree}}~// \BibEmph{\memras}.
+  ---
+\newblock 1967. --- jan. ---
+\newblock Vol.~71. ---
+\newblock P.~49.
+
+\bibitem{2014MNRAS.440..327L}
+\selectlanguageifdefined{english}
+{The Very Large Array Low-frequency Sky Survey Redux (VLSSr)}~/ W.~M.~{Lane},
+  W.~D.~{Cotton}, S.~{van Velzen} et~al.~// \BibEmph{\mnras}. ---
+\newblock 2014. --- may. ---
+\newblock Vol. 440, no.~1. ---
+\newblock Pp.~327--338.
+
+\bibitem{Intema2017}
+\selectlanguageifdefined{english}
+{The GMRT 150 MHz all-sky radio survey. First alternative data release TGSS
+  ADR1}~/ H.~T.~{Intema}, P.~{Jagannathan}, K.~P.~{Mooley}, D.~A.~{Frail}~//
+  \BibEmph{\aap}. ---
+\newblock 2017. --- feb. ---
+\newblock Vol. 598. ---
+\newblock P.~A78.
+
+\bibitem{1996AJ....111.1945D}
+\selectlanguageifdefined{english}
+{The Texas Survey of Radio Sources Covering -35.5 degrees < declination < 71.5
+  degrees at 365 MHz}~/ James~N.~{Douglas}, Frank~N.~{Bash}, F.~Arakel~{Bozyan}
+  et~al.~// \BibEmph{\aj}. ---
+\newblock 1996. --- may. ---
+\newblock Vol. 111. ---
+\newblock P.~1945.
+
+\bibitem{1991Obs...111...72L}
+\selectlanguageifdefined{english}
+\BibEmph{{Large}~M.~I., {Cram}~L.~E., {Burgess}~A.~M.} {A machine-readable
+  release of the Molonglo Reference Catalogue of Radio Sources}~// \BibEmph{The
+  Observatory}. ---
+\newblock 1991. --- apr. ---
+\newblock Vol. 111. ---
+\newblock Pp.~72--75.
+
+\bibitem{1991ApJS...75.1011G}
+\selectlanguageifdefined{english}
+\BibEmph{{Gregory}~P.~C., {Condon}~J.~J.} {The 87GB Catalog of Radio Sources
+  Covering 0 degrees < delta < +75 degrees at 4.85 GHz}~// \BibEmph{\apjs}. ---
+\newblock 1991. --- apr. ---
+\newblock Vol.~75. ---
+\newblock P.~1011.
+
+\bibitem{1996ApJS..103..427G}
+\selectlanguageifdefined{english}
+{The GB6 Catalog of Radio Sources}~/ P.~C.~{Gregory}, W.~K.~{Scott},
+  K.~{Douglas}, J.~J.~{Condon}~// \BibEmph{\apjs}. ---
+\newblock 1996. --- apr. ---
+\newblock Vol. 103. ---
+\newblock P.~427.
+
+\bibitem{1991ApJS...75....1B}
+\selectlanguageifdefined{english}
+\BibEmph{{Becker}~Robert~H., {White}~Richard~L., {Edwards}~Alan~L.} {A New
+  Catalog of 53,522 4.85 GHz Sources}~// \BibEmph{\apjs}. ---
+\newblock 1991. --- jan. ---
+\newblock Vol.~75. ---
+\newblock P.~1.
+
+\bibitem{2024ApJS..273...30B}
+\selectlanguageifdefined{english}
+{Discovery of Giant Radio Sources from TGSS Alternative Data Release 1: Radio,
+  Optical, and Infrared Properties}~/ Netai~{Bhukta}, Souvik~{Manik},
+  Sabyasachi~{Pal}, Sushanta~K.~{Mondal}~// \BibEmph{\apjs}. ---
+\newblock 2024. --- aug. ---
+\newblock Vol. 273, no.~2. ---
+\newblock P.~30.
+
+\bibitem{shang2011}
+\selectlanguageifdefined{english}
+{The Next Generation Atlas of Quasar Spectral Energy Distributions from Radio
+  to X-Rays}~/ Zhaohui~{Shang}, Michael~S.~{Brotherton}, Beverley~J.~{Wills}
+  et~al.~// \BibEmph{\apjs}. ---
+\newblock 2011. --- sep. ---
+\newblock Vol. 196, no.~1. ---
+\newblock P.~2.
+
+\bibitem{Malizia2014}
+\selectlanguageifdefined{english}
+{The INTEGRAL High-energy Cut-off Distribution of Type 1 Active Galactic
+  Nuclei}~/ A.~{Malizia}, M.~{Molina}, L.~{Bassani} et~al.~// \BibEmph{\apjl}.
+  ---
+\newblock 2014. --- feb. ---
+\newblock Vol. 782, no.~2. ---
+\newblock P.~L25.
+
+\bibitem{Ueda2015}
+\selectlanguageifdefined{english}
+{[O iii] {\ensuremath{\lambda}}5007 and X-Ray Properties of a Complete Sample
+  of Hard X-Ray Selected AGNs in the Local Universe}~/ Y.~{Ueda},
+  Y.~{Hashimoto}, K.~{Ichikawa} et~al.~// \BibEmph{\apj}. ---
+\newblock 2015. --- dec. ---
+\newblock Vol. 815, no.~1. ---
+\newblock P.~1.
+
+\bibitem{Machalski2009}
+\selectlanguageifdefined{english}
+\BibEmph{{Machalski}~J., {Jamrozy}~M., {Saikia}~D.~J.} {A multifrequency study
+  of giant radio sources - III. Dynamical age versus spectral age of the lobes
+  of selected sources}~// \BibEmph{\mnras}. ---
+\newblock 2009. --- may. ---
+\newblock Vol. 395, no.~2. ---
+\newblock Pp.~812--822.
+
+\bibitem{Mendel2014}
+\selectlanguageifdefined{english}
+{A Catalog of Bulge, Disk, and Total Stellar Mass Estimates for the Sloan
+  Digital Sky Survey}~/ J.~Trevor~{Mendel}, Luc~{Simard}, Michael~{Palmer}
+  et~al.~// \BibEmph{\apjs}. ---
+\newblock 2014. --- jan. ---
+\newblock Vol. 210, no.~1. ---
+\newblock P.~3.
+
+\bibitem{Johnson2021}
+\selectlanguageifdefined{english}
+{Stellar Population Inference with Prospector}~/ Benjamin~D.~{Johnson},
+  Joel~{Leja}, Charlie~{Conroy}, Joshua~S.~{Speagle}~// \BibEmph{\apjs}. ---
+\newblock 2021. --- jun. ---
+\newblock Vol. 254, no.~2. ---
+\newblock P.~22.
+
+\bibitem{Conroy2009}
+\selectlanguageifdefined{english}
+\BibEmph{{Conroy}~Charlie, {Wechsler}~Risa~H.} {Connecting Galaxies, Halos, and
+  Star Formation Rates Across Cosmic Time}~// \BibEmph{\apj}. ---
+\newblock 2009. --- may. ---
+\newblock Vol. 696, no.~1. ---
+\newblock Pp.~620--635.
+
+\bibitem{Kormendy2013}
+\selectlanguageifdefined{english}
+\BibEmph{{Kormendy}~John, {Ho}~Luis~C.} {Coevolution (Or Not) of Supermassive
+  Black Holes and Host Galaxies}~// \BibEmph{\araa}. ---
+\newblock 2013. --- aug. ---
+\newblock Vol.~51, no.~1. ---
+\newblock Pp.~511--653.
+
+\bibitem{Oh2018}
+\selectlanguageifdefined{english}
+{The 105-Month Swift-BAT All-sky Hard X-Ray Survey}~/ Kyuseok~{Oh},
+  Michael~{Koss}, Craig~B.~{Markwardt} et~al.~// \BibEmph{\apjs}. ---
+\newblock 2018. --- \bblmar{}. ---
+\newblock Vol. 235, no.~1. ---
+\newblock P.~4.
+
+\bibitem{Krivonos2022}
+\selectlanguageifdefined{english}
+{INTEGRAL/IBIS 17-yr hard X-ray all-sky survey}~/ Roman~A.~{Krivonos},
+  Sergey~Yu~{Sazonov}, Ekaterina~A.~{Kuznetsova} et~al.~// \BibEmph{\mnras}.
+  ---
+\newblock 2022. --- mar. ---
+\newblock Vol. 510, no.~4. ---
+\newblock Pp.~4796--4807.
+
+\bibitem{Baumgartner2013}
+\selectlanguageifdefined{english}
+{The 70 Month Swift-BAT All-sky Hard X-Ray Survey}~/ W.~H.~{Baumgartner},
+  J.~{Tueller}, C.~B.~{Markwardt} et~al.~// \BibEmph{\apjs}. ---
+\newblock 2013. --- aug. ---
+\newblock Vol. 207, no.~2. ---
+\newblock P.~19.
+
+\bibitem{An2012}
+\selectlanguageifdefined{english}
+\BibEmph{{An}~Tao, {Baan}~Willem~A.} {The Dynamic Evolution of Young
+  Extragalactic Radio Sources}~// \BibEmph{\apj}. ---
+\newblock 2012. --- nov. ---
+\newblock Vol. 760, no.~1. ---
+\newblock P.~77.
+
+\bibitem{Laing1983}
+\selectlanguageifdefined{english}
+\BibEmph{{Laing}~R.~A., {Riley}~J.~M., {Longair}~M.~S.} {Bright radio sources
+  at 178 MHz : flux densities, optical identifications and the cosmological
+  evolution of powerful radio galaxies.}~// \BibEmph{\mnras}. ---
+\newblock 1983. --- jul. ---
+\newblock Vol. 204. ---
+\newblock Pp.~151--187.
+
+\bibitem{Massaro2015}
+\selectlanguageifdefined{english}
+{The Chandra Survey of Extragalactic Sources in the 3CR Catalog: X-ray Emission
+  from Nuclei, Jets, and Hotspots in the Chandra Archival Observations}~/
+  F.~{Massaro}, D.~E.~{Harris}, E.~{Liuzzo} et~al.~// \BibEmph{\apjs}. ---
+\newblock 2015. --- sep. ---
+\newblock Vol. 220, no.~1. ---
+\newblock P.~5.
+
+\bibitem{Jimenez-Gallardo2020}
+\selectlanguageifdefined{english}
+{Completing the 3CR Chandra Snapshot Survey: Extragalactic Radio Sources at
+  High Redshift}~/ A.~{Jimenez-Gallardo}, F.~{Massaro}, M.~A.~{Prieto}
+  et~al.~// \BibEmph{\apjs}. ---
+\newblock 2020. --- sep. ---
+\newblock Vol. 250, no.~1. ---
+\newblock P.~7.
+
+\bibitem{Kuraszkiewicz2021}
+\selectlanguageifdefined{english}
+{Beyond Simple AGN Unification with Chandra-observed 3CRR Sources at 0.5 < z <
+  1}~/ Joanna~{Kuraszkiewicz}, Belinda~J.~{Wilkes}, Adam~{Atanas} et~al.~//
+  \BibEmph{\apj}. ---
+\newblock 2021. --- jun. ---
+\newblock Vol. 913, no.~2. ---
+\newblock P.~134.
+
+\bibitem{elvis1994}
+\selectlanguageifdefined{english}
+{Atlas of Quasar Energy Distributions}~/ Martin~{Elvis}, Belinda~J.~{Wilkes},
+  Jonathan~C.~{McDowell} et~al.~// \BibEmph{\apjs}. ---
+\newblock 1994. --- nov. ---
+\newblock Vol.~95. ---
+\newblock P.~1.
+
+\bibitem{vasudevan2007}
+\selectlanguageifdefined{english}
+\BibEmph{{Vasudevan}~R.~V., {Fabian}~A.~C.} {Piecing together the X-ray
+  background: bolometric corrections for active galactic nuclei}~//
+  \BibEmph{\mnras}. ---
+\newblock 2007. --- nov. ---
+\newblock Vol. 381, no.~3. ---
+\newblock Pp.~1235--1251.
+
+\bibitem{derosa2012}
+\selectlanguageifdefined{english}
+{Broad-band study of hard X-ray-selected absorbed active galactic nuclei}~/
+  A.~{de Rosa}, F.~{Panessa}, L.~{Bassani} et~al.~// \BibEmph{\mnras}. ---
+\newblock 2012. --- mar. ---
+\newblock Vol. 420, no.~3. ---
+\newblock Pp.~2087--2101.
+
+\bibitem{khorunzhev2012}
+\selectlanguageifdefined{english}
+{Masses and accretion rates of supermassive black holes in active galactic
+  nuclei from the INTEGRAL survey}~/ G.~A.~{Khorunzhev}, S.~Yu.~{Sazonov},
+  R.~A.~{Burenin}, A.~Yu.~{Tkachenko}~// \BibEmph{Astronomy Letters}. ---
+\newblock 2012. --- aug. ---
+\newblock Vol.~38, no.~8. ---
+\newblock Pp.~475--491.
+
+\bibitem{prokhorenko2021}
+\selectlanguageifdefined{english}
+\BibEmph{{Prokhorenko}~S.~A., {Sazonov}~S.~Yu.} {The Growth Rate of
+  Supermassive Black Holes and Its Dependence on the Stellar Mass of Galaxies
+  at the Present Epoch}~// \BibEmph{Astronomy Letters}. ---
+\newblock 2021. --- aug. ---
+\newblock Vol.~47, no.~8. ---
+\newblock Pp.~515--533.
+
+\bibitem{shakura1973}
+\selectlanguageifdefined{english}
+\BibEmph{{Shakura}~N.~I., {Sunyaev}~R.~A.} {Black holes in binary systems.
+  Observational appearance.}~// \BibEmph{\aap}. ---
+\newblock 1973. --- jan. ---
+\newblock Vol.~24. ---
+\newblock Pp.~337--355.
+
+\bibitem{jin2012}
+\selectlanguageifdefined{english}
+{A combined optical and X-ray study of unobscured type 1 active galactic nuclei
+  - I. Optical spectra and spectral energy distribution modelling}~/
+  Chichuan~{Jin}, Martin~{Ward}, Chris~{Done}, Jonathan~{Gelbord}~//
+  \BibEmph{\mnras}. ---
+\newblock 2012. --- mar. ---
+\newblock Vol. 420, no.~3. ---
+\newblock Pp.~1825--1847.
+
+\bibitem{lyke2020}
+\selectlanguageifdefined{english}
+{The Sloan Digital Sky Survey Quasar Catalog: Sixteenth Data Release}~/
+  Brad~W.~{Lyke}, Alexandra~N.~{Higley}, J.~N.~{McLane} et~al.~//
+  \BibEmph{\apjs}. ---
+\newblock 2020. --- sep. ---
+\newblock Vol. 250, no.~1. ---
+\newblock P.~8.
+
+\bibitem{richards2006}
+\selectlanguageifdefined{english}
+{Spectral Energy Distributions and Multiwavelength Selection of Type 1
+  Quasars}~/ Gordon~T.~{Richards}, Mark~{Lacy}, Lisa~J.~{Storrie-Lombardi}
+  et~al.~// \BibEmph{\apjs}. ---
+\newblock 2006. --- oct. ---
+\newblock Vol. 166, no.~2. ---
+\newblock Pp.~470--497.
+
+\bibitem{shemmer2014}
+\selectlanguageifdefined{english}
+{Exploratory X-Ray Monitoring of Luminous Radio-quiet Quasars at High Redshift:
+  Initial Results}~/ Ohad~{Shemmer}, W.~N.~{Brandt}, Maurizio~{Paolillo}
+  et~al.~// \BibEmph{\apj}. ---
+\newblock 2014. --- mar. ---
+\newblock Vol. 783, no.~2. ---
+\newblock P.~116.
+
+\bibitem{neeleman2016}
+\selectlanguageifdefined{english}
+{The H I Content of the Universe Over the Past 10 GYRS}~/ Marcel~{Neeleman},
+  J.~Xavier~{Prochaska}, Joseph~{Ribaudo} et~al.~// \BibEmph{\apj}. ---
+\newblock 2016. --- feb. ---
+\newblock Vol. 818, no.~2. ---
+\newblock P.~113.
+
+\bibitem{green1986}
+\selectlanguageifdefined{english}
+\BibEmph{{Green}~R.~F., {Schmidt}~M., {Liebert}~J.} {The Palomar-Green Catalog
+  of Ultraviolet-Excess Stellar Objects}~// \BibEmph{\apjs}. ---
+\newblock 1986. --- jun. ---
+\newblock Vol.~61. ---
+\newblock P.~305.
+
+\bibitem{tananbaum1986}
+\selectlanguageifdefined{english}
+{X-Ray Observations of the Bright Quasar Survey}~/ H.~{Tananbaum}, Y.~{Avni},
+  R.~F.~{Green} et~al.~// \BibEmph{\apj}. ---
+\newblock 1986. --- jun. ---
+\newblock Vol. 305. ---
+\newblock P.~57.
+
+\bibitem{krawczyk2013}
+\selectlanguageifdefined{english}
+{Mean Spectral Energy Distributions and Bolometric Corrections for Luminous
+  Quasars}~/ Coleman~M.~{Krawczyk}, Gordon~T.~{Richards}, Sajjan~S.~{Mehta}
+  et~al.~// \BibEmph{\apjs}. ---
+\newblock 2013. --- may. ---
+\newblock Vol. 206, no.~1. ---
+\newblock P.~4.
+
+\bibitem{kelly2008}
+\selectlanguageifdefined{english}
+{Observational Constraints on the Dependence of Radio-Quiet Quasar X-Ray
+  Emission on Black Hole Mass and Accretion Rate}~/ Brandon~C.~{Kelly},
+  Jill~{Bechtold}, Jonathan~R.~{Trump} et~al.~// \BibEmph{\apjs}. ---
+\newblock 2008. --- jun. ---
+\newblock Vol. 176, no.~2. ---
+\newblock Pp.~355--373.
+
+\bibitem{jansen2001}
+\selectlanguageifdefined{english}
+{XMM-Newton observatory. I. The spacecraft and operations}~/ F.~{Jansen},
+  D.~{Lumb}, B.~{Altieri} et~al.~// \BibEmph{\aap}. ---
+\newblock 2001. --- jan. ---
+\newblock Vol. 365. ---
+\newblock Pp.~L1--L6.
+
+\bibitem{piconcelli2005}
+\selectlanguageifdefined{english}
+{The XMM-Newton view of PG quasars. I. X-ray continuum and absorption}~/
+  E.~{Piconcelli}, E.~{Jimenez-Bail{\'o}n}, M.~{Guainazzi} et~al.~//
+  \BibEmph{\aap}. ---
+\newblock 2005. --- mar. ---
+\newblock Vol. 432, no.~1. ---
+\newblock Pp.~15--30.
+
+\bibitem{elvis1989}
+\selectlanguageifdefined{english}
+\BibEmph{{Elvis}~Martin, {Lockman}~Felix~J., {Wilkes}~Belinda~J.} {Accurate
+  Galactic N(H) Values Toward Quasars and AGN}~// \BibEmph{\aj}. ---
+\newblock 1989. --- mar. ---
+\newblock Vol.~97. ---
+\newblock P.~777.
+
+\bibitem{anders1989}
+\selectlanguageifdefined{english}
+\BibEmph{{Anders}~E., {Grevesse}~N.} {Abundances of the elements: Meteoritic
+  and solar}~// \BibEmph{\gca}. ---
+\newblock 1989. --- jan. ---
+\newblock Vol.~53, no.~1. ---
+\newblock Pp.~197--214.
+
+\bibitem{nandra1995}
+\selectlanguageifdefined{english}
+{X-ray spectra of two quasars at
+  <e1>z<\raisebox{-0.5ex}\textasciitilde</e1>1}~/ K.~{Nandra}, A.~C.~{Fabian},
+  W.~N.~{Brandt} et~al.~// \BibEmph{\mnras}. ---
+\newblock 1995. --- sep. ---
+\newblock Vol. 276, no.~1. ---
+\newblock Pp.~1--8.
+
+\bibitem{george2000}
+\selectlanguageifdefined{english}
+{X-Ray Observations of Optically Selected, Radio-quiet Quasars. I. The ASCA
+  Results}~/ I.~M.~{George}, T.~J.~{Turner}, T.~{Yaqoob} et~al.~//
+  \BibEmph{\apj}. ---
+\newblock 2000. --- mar. ---
+\newblock Vol. 531, no.~1. ---
+\newblock Pp.~52--80.
+
+\bibitem{page2004}
+\selectlanguageifdefined{english}
+{XMM-Newton observations of high-luminosity radio-quiet quasi-stellar
+  objects}~/ K.~L.~{Page}, J.~N.~{Reeves}, P.~T.~{O'Brien} et~al.~//
+  \BibEmph{\mnras}. ---
+\newblock 2004. --- sep. ---
+\newblock Vol. 353, no.~1. ---
+\newblock Pp.~133--142.
+
+\bibitem{jimenez2005}
+\selectlanguageifdefined{english}
+{The XMM-Newton view of PG quasars. II. Properties of the Fe
+  K\_{\ensuremath{\alpha}} line}~/ E.~{Jim{\'e}nez-Bail{\'o}n},
+  E.~{Piconcelli}, M.~{Guainazzi} et~al.~// \BibEmph{\aap}. ---
+\newblock 2005. --- may. ---
+\newblock Vol. 435, no.~2. ---
+\newblock Pp.~449--457.
+
+\bibitem{harocorzo2007}
+\selectlanguageifdefined{english}
+{Energy Distribution of Individual Quasars from Far-Ultraviolet to X-Rays. I.
+  Intrinsic Ultraviolet Hardness and Dust Opacities}~/ Sinhu{\'e}
+  A.~R.~{Haro-Corzo}, Luc~{Binette}, Yair~{Krongold} et~al.~// \BibEmph{\apj}.
+  ---
+\newblock 2007. --- jun. ---
+\newblock Vol. 662, no.~1. ---
+\newblock Pp.~145--165.
+
+\bibitem{park2008}
+\selectlanguageifdefined{english}
+\BibEmph{{Park}~Taeyoung, {van Dyk}~David~A., {Siemiginowska}~Aneta}.
+  {Searching for Narrow Emission Lines in X-ray Spectra: Computation and
+  Methods}~// \BibEmph{\apj}. ---
+\newblock 2008. --- dec. ---
+\newblock Vol. 688, no.~2. ---
+\newblock Pp.~807--825.
+
+\bibitem{prokhorenko2024}
+\selectlanguageifdefined{english}
+{X-ray variability of SDSS quasars based on the SRG/eROSITA all-sky survey}~/
+  S.~A.~{Prokhorenko}, S.~Yu~{Sazonov}, M.~R.~{Gilfanov} et~al.~//
+  \BibEmph{\mnras}. ---
+\newblock 2024. --- mar. ---
+\newblock Vol. 528, no.~4. ---
+\newblock Pp.~5972--5989.
+
+\bibitem{george1991}
+\selectlanguageifdefined{english}
+\BibEmph{{George}~I.~M., {Fabian}~A.~C.} {X-ray reflection from cold matter in
+  Active Galactic Nuclei and X-ray binaries.}~// \BibEmph{\mnras}. ---
+\newblock 1991. --- mar. ---
+\newblock Vol. 249. ---
+\newblock P.~352.
+
+\bibitem{miller2007}
+\selectlanguageifdefined{english}
+\BibEmph{{Miller}~J.~M.} {Relativistic X-Ray Lines from the Inner Accretion
+  Disks Around Black Holes}~// \BibEmph{\araa}. ---
+\newblock 2007. --- sep. ---
+\newblock Vol.~45, no.~1. ---
+\newblock Pp.~441--479.
+
+\bibitem{nayakshin2000}
+\selectlanguageifdefined{english}
+\BibEmph{{Nayakshin}~Sergei, {Kazanas}~Demosthenes, {Kallman}~Timothy~R.}
+  {Thermal Instability and Photoionized X-Ray Reflection in Accretion Disks}~//
+  \BibEmph{\apj}. ---
+\newblock 2000. --- jul. ---
+\newblock Vol. 537, no.~2. ---
+\newblock Pp.~833--852.
+
+\bibitem{ross2005}
+\selectlanguageifdefined{english}
+\BibEmph{{Ross}~R.~R., {Fabian}~A.~C.} {A comprehensive range of X-ray
+  ionized-reflection models}~// \BibEmph{\mnras}. ---
+\newblock 2005. --- mar. ---
+\newblock Vol. 358, no.~1. ---
+\newblock Pp.~211--216.
+
+\bibitem{shemmer2008}
+\selectlanguageifdefined{english}
+{The Hard X-Ray Spectrum as a Probe for Black Hole Growth in Radio-Quiet Active
+  Galactic Nuclei}~/ Ohad~{Shemmer}, W.~N.~{Brandt}, Hagai~{Netzer} et~al.~//
+  \BibEmph{\apj}. ---
+\newblock 2008. --- jul. ---
+\newblock Vol. 682, no.~1. ---
+\newblock Pp.~81--93.
+
+\bibitem{brightman2013}
+\selectlanguageifdefined{english}
+{A statistical relation between the X-ray spectral index and Eddington ratio of
+  active galactic nuclei in deep surveys}~/ M.~{Brightman}, J.~D.~{Silverman},
+  V.~{Mainieri} et~al.~// \BibEmph{\mnras}. ---
+\newblock 2013. --- aug. ---
+\newblock Vol. 433, no.~3. ---
+\newblock Pp.~2485--2496.
+
+\bibitem{trakhtenbrot2017}
+\selectlanguageifdefined{english}
+{BAT AGN Spectroscopic Survey (BASS) - VI. The
+  {\ensuremath{\Gamma}}$_{X}$-L/L$_{Edd}$ relation}~/ Benny~{Trakhtenbrot},
+  Claudio~{Ricci}, Michael~J.~{Koss} et~al.~// \BibEmph{\mnras}. ---
+\newblock 2017. --- sep. ---
+\newblock Vol. 470, no.~1. ---
+\newblock Pp.~800--814.
+
+\end{thebibliography}

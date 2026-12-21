@@ -1,0 +1,37 @@
+---
+toc: false
+---
+
+# About the dissertation {#defense .unnumbered}
+
+This is an English translation of the dissertation submitted for the degree of Candidate of Sciences in Physics and Mathematics at Lomonosov Moscow State University. The research was carried out in the Department of High Energy Astrophysics at the Space Research Institute of the Russian Academy of Sciences.
+
+::: {.defense-people}
+Supervisor
+
+:   **Sergei Yuryevich Sazonov**  
+    Doctor of Sciences in Physics and Mathematics, Professor of the Russian Academy of Sciences
+
+Official opponents
+
+:   **Valery Valentinovich Vlasyuk**  
+    Candidate of Sciences in Physics and Mathematics,  
+    Head of a research program at the Special Astrophysical Observatory of the Russian Academy of Sciences
+
+    **Anatoly Vladimirovich Zasov**  
+    Doctor of Sciences in Physics and Mathematics, Professor,  
+    Faculty of Physics, Lomonosov Moscow State University
+
+    **Sergei Vadimovich Troitsky**  
+    Doctor of Sciences in Physics and Mathematics, Corresponding Member of the Russian Academy of Sciences,  
+    Chief Research Scientist at the Institute for Nuclear Research of the Russian Academy of Sciences
+:::
+
+The defense took place on 18 December 2025 at 16:30 before Dissertation Council MSU.013.1 of Lomonosov Moscow State University in the conference hall at 13 Universitetsky Prospekt, Moscow 119234, Russia.  
+Email: [dissovet@sai.msu.ru](mailto:dissovet@sai.msu.ru)
+
+The dissertation is available from the Dissertations Department of the Scientific Library of Moscow State University (27 Lomonosovsky Prospekt) and on the [university’s dissertation portal](https://dissovet.msu.ru/dissertation/3637).
+
+The dissertation abstract was distributed on 13 November 2025.
+
+[Russian PDF](latex_src/dissertation.pdf){.pdf-page target="_blank" rel="noopener"}

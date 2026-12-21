@@ -1,0 +1,121 @@
+%%% Основные сведения %%%
+\newcommand{\thesisAuthorLastName}{Усков}
+\newcommand{\thesisAuthorOtherNames}{Григорий Сергеевич}
+\newcommand{\thesisAuthorInitials}{\fixme{Г.\,С.}}
+\newcommand{\thesisAuthor}             % Диссертация, ФИО автора
+{%
+    \texorpdfstring{% \texorpdfstring takes two arguments and uses the first for (La)TeX and the second for pdf
+        \thesisAuthorLastName~\thesisAuthorOtherNames% так будет отображаться на титульном листе или в тексте, где будет использоваться переменная
+    }{%
+        \thesisAuthorLastName, \thesisAuthorOtherNames% эта запись для свойств pdf-файла. В таком виде, если pdf будет обработан программами для сбора библиографических сведений, будет правильно представлена фамилия.
+    }
+}
+\newcommand{\thesisAuthorShort}        % Диссертация, ФИО автора инициалами
+{\thesisAuthorInitials~\thesisAuthorLastName}
+%\newcommand{\thesisUdk}                % Диссертация, УДК
+%{\fixme{xxx.xxx}}
+\newcommand{\thesisTitle}              % Диссертация, название
+{Отождествление и многоволновое исследование активных ядер галактик, обнаруженных телескопом ART-XC орбитальной рентгеновской обсерватории Спектр-РГ}
+\newcommand{\thesisSpecialtyNumber}    % Диссертация, специальность, номер
+{1.3.1}
+\newcommand{\thesisSpecialtyTitle}     % Диссертация, специальность, название (название взято с сайта ВАК для примера)
+{Физика космоса, астрономия}
+%% \newcommand{\thesisSpecialtyTwoNumber} % Диссертация, вторая специальность, номер
+%% {\fixme{XX.XX.XX}}
+%% \newcommand{\thesisSpecialtyTwoTitle}  % Диссертация, вторая специальность, название
+%% {\fixme{Теория и~методика физического воспитания, спортивной тренировки,
+%% оздоровительной и~адаптивной физической культуры}}
+\newcommand{\thesisDegree}             % Диссертация, ученая степень
+{кандидата физико-математических наук}
+\newcommand{\thesisDegreeShort}        % Диссертация, ученая степень, краткая запись
+{канд. физ.-мат. наук}
+\newcommand{\thesisCity}               % Диссертация, город написания диссертации
+{Москва}
+\newcommand{\thesisYear}               % Диссертация, год написания диссертации
+{2025}
+\newcommand{\thesisOrganization}       % Диссертация, организация
+{РОССИЙСКАЯ АКАДЕМИЯ НАУК ИНСТИТУТ КОСМИЧЕСКИХ ИССЛЕДОВАНИЙ}
+\newcommand{\thesisOrganizationShort}  % Диссертация, краткое название организации для доклада
+{ИКИ РАН}
+
+\newcommand{\thesisInOrganization}     % Диссертация, организация в предложном падеже: Работа выполнена в ...
+% {Федеральном государственном бюджетном учреждении науки Институте космических исследований Российской академии наук (ИКИ РАН)}
+{Институте космических исследований Российской академии наук}
+
+%% \newcommand{\supervisorDead}{}           % Рисовать рамку вокруг фамилии
+\newcommand{\supervisorFio}              % Научный руководитель, ФИО
+{Сазонов Сергей Юрьевич}
+\newcommand{\supervisorRegalia}          % Научный руководитель, регалии
+{доктор физико-математических наук, профессор РАН}
+\newcommand{\supervisorFioShort}         % Научный руководитель, ФИО
+{С.\,Ю.~Сазонов}
+\newcommand{\supervisorRegaliaShort}     % Научный руководитель, регалии
+{д.ф.-м.н., проф. РАН}
+
+%% \newcommand{\supervisorTwoDead}{}        % Рисовать рамку вокруг фамилии
+%% \newcommand{\supervisorTwoFio}           % Второй научный руководитель, ФИО
+%% {\fixme{Фамилия Имя Отчество}}
+%% \newcommand{\supervisorTwoRegalia}       % Второй научный руководитель, регалии
+%% {\fixme{уч. степень, уч. звание}}
+%% \newcommand{\supervisorTwoFioShort}      % Второй научный руководитель, ФИО
+%% {\fixme{И.\,О.~Фамилия}}
+%% \newcommand{\supervisorTwoRegaliaShort}  % Второй научный руководитель, регалии
+%% {\fixme{уч.~ст.,~уч.~зв.}}
+
+
+\newcommand{\opponentOneFio}         % Оппонент 3, ФИО
+{Власюк Валерий Валентинович}
+\newcommand{\opponentOneRegalia}     % Оппонент 3, регалии
+{кандидат физико-математических наук}
+\newcommand{\opponentOneJobPlace}    % Оппонент 3, место работы
+{руководитель научного направления Специальной астрофизической обсерватории Российской академии наук}
+\newcommand{\opponentOneJobPost}     % Оппонент 3, должность
+{руководитель научного направления}
+
+\newcommand{\opponentTwoFio}           % Оппонент 1, ФИО
+{Засов Анатолий Владимирович}
+\newcommand{\opponentTwoRegalia}       % Оппонент 1, регалии
+{доктор физико-математических наук, профессор}
+\newcommand{\opponentTwoJobPlace}      % Оппонент 1, место работы
+{профессор Физического факультета Московского государственного университета имени М.В. Ломоносова}
+\newcommand{\opponentTwoJobPost}       % Оппонент 1, должность
+{профессор физфака МГУ}
+
+
+\newcommand{\opponentThreeFio}           % Оппонент 2, ФИО
+{Троицкий Сергей Вадимович}
+\newcommand{\opponentThreeRegalia}       % Оппонент 2, регалии
+{доктор физико-математических наук, член-корреспондент РАН}
+\newcommand{\opponentThreeJobPlace}      % Оппонент 2, место работы
+{главный научный сотрудник Института ядерных исследований Российской академии наук}
+\newcommand{\opponentThreeJobPost}       % Оппонент 2, должность
+{главный научный сотрудник}
+
+
+% \newcommand{\leadingOrganizationTitle} % Ведущая организация, дополнительные строки. Удалить, чтобы не отображать в автореферате
+% {Федеральное государственное автономное образовательное учреждение высшего образования "Казанский (Приволжский) федеральный университет".}
+
+\newcommand{\defenseDate}              % Защита, дата
+{\fixme{DD mmmmmmmm YYYY~г.~в~XX часов}}
+\newcommand{\defenseCouncilNumber}     % Защита, номер диссертационного совета
+{МГУ.013.1}
+\newcommand{\defenseCouncilTitle}      % Защита, учреждение диссертационного совета
+{Государственный астрономический институт имени П.К. Штернберга Московского государственного университета имени М.В. Ломоносова}
+\newcommand{\defenseCouncilAddress}    % Защита, адрес учреждение диссертационного совета
+{119234, г. Москва, Университетский п-кт, д. 13, конференц-зал}
+\newcommand{\defenseCouncilPhone}      % Телефон для справок
+{\fixme{+7~(0000)~00-00-00}}
+
+\newcommand{\defenseSecretaryFio}      % Секретарь диссертационного совета, ФИО
+{Богомазов Алексей Иванович}
+\newcommand{\defenseSecretaryRegalia}  % Секретарь диссертационного совета, регалии
+{доктор физико-математических наук}            % Для сокращений есть ГОСТы, например: ГОСТ Р 7.0.12-2011 + http://base.garant.ru/179724/#block_30000
+
+\newcommand{\synopsisLibrary}          % Автореферат, название библиотеки
+{научная библиотека МГУ имени М.В.Ломоносова (Ломоносовский п-кт, д. 27)}
+\newcommand{\synopsisDate}             % Автореферат, дата рассылки
+{13 ноября \the\year~года}
+
+% To avoid conflict with beamer class use \providecommand
+\providecommand{\keywords}%            % Ключевые слова для метаданных PDF диссертации и автореферата
+{}

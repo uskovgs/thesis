@@ -1,0 +1,1063 @@
+# Identification and physical properties of AGN candidates detected in the all-sky X-ray survey with the Mikhail Pavlinsky ART-XC telescope aboard SRG {#sec-ch1}
+
+[Russian PDF · p. 21](latex_src/dissertation.pdf#page=21){.pdf-page target="_blank" rel="noopener"}
+
+{{< include common/preamble.qmd >}}
+
+*This chapter is based on papers 1, 2, 3 and 5 in the list of publications related to the dissertation.*
+
+## Introduction {#sec-ch1-sec1}
+
+The Spektr-Rentgen-Gamma (\srg) observatory [@srg] began its all-sky X-ray survey on December 12, 2019, interrupting it for observations of individual targets and fields. It carries two grazing-incidence X-ray telescopes, \ero [@pred21] and the Mikhail Pavlinsky \art [@Pavlinsky_2021_art], operating at 0.2–8 and 4–30 keV, respectively.
+
+The first four all-sky scans ended in June 2020, December 2020, June 2021 and December 2021. By March 2022 the observatory had completed about 40% of the fifth. The \art telescope then spent a year and a half surveying the Galactic plane and central regions in depth before resuming the all-sky survey in October 2023.^[The \ero telescope has been in sleep mode since February 26, 2022.]
+
+The \art and \ero catalogs are updated regularly as data accumulate and are processed. The first official \art catalog covered the first two scans (\ass{2}, [@artsurvey]). The second, recently released, covers four full scans and the partial fifth (\ass{5}, [@sazonov2024]). Source detection uses 4–12 keV for \art. The primary \ero band is 0.2–2.3 keV, with additional searches in harder bands up to 8 keV.
+
+Most X-ray spectra decline as a power law or even exponentially above $\sim 2$–3 keV. Consequently, the 0.2–2.3 keV \ero catalog contains 3–4 million sources across the eastern and western Galactic hemispheres, processed by Russian and German teams, respectively. The 4–12 keV \art catalog contains about 1500. Its modest size allows us to identify and study every source individually, including new discoveries. This would require enormous effort for \ero, where other methods suit such large catalogs. However, \ero often refines \art positions and provides additional soft X-ray spectral information.
+
+As the catalogs evolved, we cross-matched each working version of the \art catalog with
+
+- catalogs from previous X-ray surveys,
+
+- a preliminary \ero soft X-ray catalog for the eastern Galactic hemisphere ($0 < l < 180^\circ$),
+
+- catalogs of astrophysical objects at other wavelengths.
+
+This yielded both new \art discoveries and previously detected X-ray sources confirmed by \art whose nature was unknown or poorly studied. Most were also detected by \ero.
+
+To establish or refine their identification, we obtained ground-based optical spectra and analyzed public archival data. This work began almost simultaneously with the \srg survey. We used two telescopes supporting \srg from the ground, the 1.6 m \azt at the Sayan Observatory of the Institute of Solar-Terrestrial Physics, Siberian Branch of the Russian Academy of Sciences, and the 1.5 m Russian–Turkish Telescope (\rtt). We also used SDSS, 6dF and DESI archival data.
+
+Optical follow-up and publication proceeded alongside compilation and revision of the \srg/\art catalogs. Most sources proved to be AGN, the subject of this dissertation. The rest were Galactic cataclysmic variables [@zaznobin2021] or X-ray binaries containing neutron stars or black holes [@lutovinov2022; @mereminsky2022]. To date we have published identifications for four AGN subsamples, each in a separate paper.
+
+- After the first \srg scan we identified and classified six AGN from a preliminary \art catalog (sample 1, [@zaznobin2021]).
+
+The paper [@zaznobin2021] also discussed SRGA J005751.0+210846 and SRGA J014157.0$-$​032915. Both had low-significance \art detections and no \ero detection. The optical spectra of their proposed counterparts failed standard AGN emission-line flux criteria. Given insufficient evidence for the reality and nature of these X-ray sources, we excluded them.
+
+- After the second \srg scan we identified 17 AGN from \ass{2} (sample 2, [@uskov2022]).
+
+- After the fourth and partial fifth scans we identified 14 AGN from a preliminary \ass{5} catalog (sample 3, [@uskov2023]).
+
+- Finally, we reported another 11 AGN using the published \ass{5} catalog (sample 4, [@uskov2024]).
+
+In total we identified and classified 48 AGN detected in the \art all-sky survey, and the sample continues to grow. Alongside optical spectroscopy, we analyzed their X-ray spectra using \ero and \art. This chapter brings together the results.
+
+We calculate luminosities in a flat cosmology with $H_0=70$ km s$^{-1}$ Mpc$^{-1}$ and $\Omega_m=0.3$.
+
+## Sample selection
+
+::: {#tbl-sources}
+
+```{=latex}
+\begin{tabular}{lccccc}
+\toprule
+\art\ source & \ass{5} source & \ero\ source & $\alpha$ & $\delta$ & Discovered by \\
+\midrule
+\multicolumn{6}{c}{\sample{1}}\\
+SRGA\,J043209.6$+$354917 & SRGA\,J043208.9$+$354922 & SRGe\,J043208.3$+$354921 & 68.03333 & 35.824722 & \rosat\\
+SRGA\,J045049.8$+$301449 & SRGA\,J045048.9$+$301443 & SRGe\,J045048.5$+$301500 & 72.70000 & 30.250833 & \swift\\
+SRGA\,J152102.3$+$320418 & SRGA\,J152102.1$+$320410 & SRGe\,J152102.0$+$320420 & 230.25750 & 32.070556 & \swift\\
+SRGA\,J200431.6$+$610211 & SRGA\,J200431.2$+$610218 & SRGe\,J200431.7$+$610232 & 301.13500 & 61.041944 & \rosat\\
+SRGA\,J224125.9$+$760343 & --                       & SRGe\,J224128.0$+$760356 & 340.35750 & 76.064722 & \rosat\\
+SRGA\,J232446.8$+$440756 & --                       & --                    & 351.20167 & 44.132500 & \srg\\
+\hline
+\multicolumn{6}{c}{\sample{2}}\\
+SRGA\,J025234.3$+$431004 & SRGA\,J025234.6$+$431001 & See note below & 43.14170 & 43.167400 & \swift\\
+SRGA\,J062627.2$+$072734 & SRGA\,J062627.7$+$072726 & DE & 96.61250 & 7.458060 & \rosat\\
+SRGA\,J070636.4$+$635109 & SRGA\,J070637.0$+$635109 & SRGe\,J070634.9$+$635056 & 106.64500 & 63.848890 & \srg\\
+SRGA\,J092021.6$+$860249 & -- & SRGe\,J092016.6$+$860302 & 140.06973 & 86.050120 & \rosat\\
+SRGA\,J195702.4$+$615036 & SRGA\,J195702.7$+$615028 & SRGe\,J195702.4$+$615034 & 299.26000 & 61.843060 & \rosat\\
+SRGA\,J221913.2$+$362014 & SRGA\,J221913.5$+$362004 & SRGe\,J221914.6$+$362005 & 334.81050 & 36.336300 & \srg\\
+SRGA\,J223714.9$+$402939 & SRGA\,J223715.8$+$402944 & SRGe\,J223715.4$+$402943 & 339.31458 & 40.495830 & \rosat\\
+SRGA\,J232037.8$+$482329 & SRGA\,J232038.1$+$482320 & SRGe\,J232039.5$+$482329 & 350.16417 & 48.390560 & \rosat\\
+SRGA\,J235250.6$-$170449 & SRGA\,J235250.7$-$170448 & SRGe\,J235251.4$-$170438 & 358.21417 & -17.076940 & \swift\\
+SRGA\,J030838.1$-$552041 & SRGA\,J030838.7$-$552042 & DE & 47.15875 & -55.344720 & \srg\\
+SRGA\,J052959.8$-$340157 & SRGA\,J052959.2$-$340205 & DE & 82.49669 & -34.032930 & \xmm\\
+SRGA\,J055053.7$-$621457 & SRGA\,J055052.7$-$621453 & DE & 87.72339 & -62.248630 & \rosat\\
+SRGA\,J060241.1$-$595152 & SRGA\,J060241.7$-$595155 & DE & 90.67472 & -59.864560 & \xmm\\
+SRGA\,J061322.9$-$290027 & SRGA\,J061324.1$-$290027 & DE & 93.35120 & -29.006330 & \rosat\\
+SRGA\,J063324.9$-$561424 & SRGA\,J063326.9$-$561425 & DE & 98.36091 & -56.239140 & \rosat\\
+SRGA\,J064421.5$-$662620 & SRGA\,J064421.9$-$662623 & DE & 101.09111 & -66.438860 & \rosat\\
+SRGA\,J072823.5$-$440823 & --                       & DE & 112.09742 & -44.140050 & \rosat\\
+\hline
+\multicolumn{6}{c}{\sample{3}}\\
+SRGA\,J001439.6$+$183503 & SRGA\,J001439.6$+$183500 & SRGe\,J001440.7$+$183457 & 3.66712 & 18.582030 & \xmmshort and \swift\\
+SRGA\,J002240.8$+$804348 & SRGA\,J002241.4$+$804348 & SRGe\,J002243.6$+$804347 & 5.68204 & 80.729470 & \rosat\\
+SRGA\,J010742.9$+$574419 & SRGA\,J010743.0$+$574423 & SRGe\,J010743.0$+$574420 & 16.92964 & 57.738250 & \srg\\
+SRGA\,J021227.3$+$520953 & -- & SRGe\,J021226.6$+$520954 & 33.11032 & 52.164830 & \rosat\\
+SRGA\,J025208.4$+$482955 & SRGA\,J025208.6$+$482952 & SRGe\,J025209.8$+$482960 & 43.04017 & 48.499830 & \rosat\\
+SRGA\,J045432.1$+$524003 & SRGA\,J045431.4$+$524008 & SRGe\,J045431.8$+$524008 & 73.63262 & 52.668470 & \srg\\
+SRGA\,J051313.5$+$662747 & SRGA\,J051313.8$+$662746 & SRGe\,J051316.6$+$662751 & 78.31846 & 66.463980 & \swift\\
+SRGA\,J110945.8$+$800815 & SRGA\,J110946.0$+$800817 & SRGe\,J110944.2$+$800807 & 167.43237 & 80.134890 & \srg\\
+SRGA\,J161251.4$-$052100 & SRGA\,J161251.4$-$052105 & SRGe\,J161251.1$-$052118 & 243.21342 & -5.354850 & \rosat\\
+SRGA\,J161943.7$-$132609 & SRGA\,J161944.1$-$132618 & SRGe\,J161944.2$-$132616 & 244.93354 & -13.437810 & \srg\\
+SRGA\,J182109.8$+$765819 & SRGA\,J182111.0$+$765816 & SRGe\,J182111.8$+$765817 & 275.29846 & 76.971390 & \srg\\
+SRGA\,J193707.6$+$660816 & SRGA\,J193707.1$+$660811 & SRGe\,J193708.1$+$660821 & 294.28417 & 66.139250 & \rosat\\
+SRGA\,J200331.2$+$701332 & SRGA\,J200331.8$+$701331 & SRGe\,J200333.8$+$701336 & 300.89162 & 70.226920 & \rosat\\
+SRGA\,J211149.5$+$722815 & SRGA\,J211148.9$+$722812 & SRGe\,J211151.0$+$722816 & 317.96575 & 72.471220 & \srg\\
+\hline
+\multicolumn{6}{c}{\sample{4}}\\
+SRGA\,J000132.9$+$240237 & SRGA\,J000132.9$+$240237 & SRGe\,J000132.4$+$240229 & 0.38474 & 24.041770 & \srg\\
+SRGA\,J001059.5$+$424341 & -- & SRGe\,J001059.5$+$424351 & 2.74883 & 42.731330 & \srg\\
+SRGA\,J023800.1$+$193818 & SRGA\,J023800.1$+$193818 & SRGe\,J023800.0$+$193811 & 39.50000 & 19.636610 & \rosat\\
+SRGA\,J025900.3$+$502958 & SRGA\,J025900.3$+$502958 & SRGe\,J025901.0$+$503013 & 44.75421 & 50.504080 & \srg\\
+SRGA\,J040335.6$+$472440 & SRGA\,J040335.6$+$472440 & SRGe\,J040336.4$+$472439 & 60.90171 & 47.410700 & \rosat\\
+SRGA\,J165143.2$+$532539 & SRGA\,J165143.2$+$532539 & SRGe\,J165144.1$+$532539 & 252.93225 & 53.427720 & \einstein\\
+SRGA\,J181749.5$+$234311 & SRGA\,J181749.5$+$234311 & SRGe\,J181749.1$+$234313 & 274.45412 & 23.720190 & \srg\\
+SRGA\,J191628.1$+$711619 & SRGA\,J191628.1$+$711619 & SRGe\,J191629.4$+$711614 & 289.12188 & 71.271220 & \rosat\\
+SRGA\,J194412.5$-$243619 & SRGA\,J194412.5$-$243619 & SRGe\,J194412.5$-$243623 & 296.05168 & -24.605900 & \xmmshort\\
+SRGA\,J195226.6$+$380011 & SRGA\,J195226.6$+$380011 & SRGe\,J195225.4$+$380028 & 298.10454 & 38.007480 & \rosat\\
+SRGA\,J201633.2$+$705525 & SRGA\,J201633.2$+$705525 & SRGe\,J201632.4$+$705525 & 304.13587 & 70.924220 & \srg\\
+\end{tabular}
+```
+
+X-ray sources identified as active galactic nuclei
+:::
+
+::: {.notes}
+
+Column 1 gives the source name when the sample was published.
+Column 2 gives the \ass{5} designation.
+Column 3 gives the name in the Russian half of the \ero catalog. A dash indicates no match. SRGA J025234.3$+$​431004 is absent from the standard 0.3–2.3 keV catalog but detected above 2.3 keV. DE marks \art sources in the German half of the \ero sky, where we did not check for matches.
+Columns 4 and 5 give right ascension and declination of the optical counterpart.
+Column 6 names the observatory that first detected the X-ray source.
+
+:::
+
+Regular updates to the 4–12 keV \art catalogs during the all-sky survey mean that our samples correspond to different catalog versions. We used the following selection criteria.
+
+- Sample 1 [@zaznobin2021] consists of point sources in the eastern Galactic hemisphere ($0<l<180^\circ$) from the internal catalog of the first six-month \art scan with $S/N\geq 4.5$.
+
+- Sample 2 [@uskov2022] comes from the published catalog of the first two scans (\ass{2}). We required point sources detected at $4.82$ standard deviations or higher. For eight of the 17 objects in the eastern Galactic hemisphere we had \ero data for X-ray spectroscopy. The German \srg/\ero consortium holds the data for the remaining nine, so we performed only optical identification for them.
+
+- Sample 3 [@uskov2023] uses the preliminary \ass{5} catalog (the first $\sim4.4$ scans). We selected point sources with $S/N\geq 4.5$ in the eastern Galactic hemisphere.
+
+- Sample 4 [@uskov2024] uses sources in the eastern Galactic hemisphere from a working version of \ass{5}. One object, SRGA J001059.5$+$​424341, fell outside the final list [@sazonov2024] when the maximum-likelihood detection threshold was raised slightly to $S/N\geq 5.3$.
+
+Table [-@tbl-sources] lists all sources in samples 1–4 with \art and \ero designations, optical positions and the observatory that first detected each source. Even for objects detected before \srg, the nature of the sources was unknown or poorly understood. Some early sample members are absent from the published \ass{5} catalog. AGN variability can make a bright source in early scans fade below the detection threshold in the combined four or five scans. Detection thresholds also varied between catalog versions according to the acceptable fraction of spurious detections.
+
+Optical spectroscopy identified 48 AGN. For 39 we also analyzed broadband 0.2–20 keV spectra from \ero and \art. Where available, \ero data served only to refine X-ray positions and analyze spectra after optical identification. The initial selection of likely counterparts within \art error regions used multiwavelength photometry and lies outside the scope of this dissertation.
+
+Figures [-@fig-guid-images] and [-@fig-guid-images-6df] show optical images and \art and, where available, \ero error regions. Each source has an unambiguous optical counterpart, usually a discernible galaxy.
+
+::: {#fig-guid-images layout-ncol="3"}
+
+![](figures/new_agn1/guidance_images/SRGAJ043209.6+354917.jpg){fig-alt="SRGAJ043209.6+354917" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn1/guidance_images/SRGAJ045049.8+301449.jpg){fig-alt="SRGAJ045049.8+301449" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn1/guidance_images/SRGAJ152102.3+320418.jpg){fig-alt="SRGAJ152102.3+320418" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn1/guidance_images/SRGAJ200431.6+610211.jpg){fig-alt="SRGAJ200431.6+610211" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn1/guidance_images/SRGAJ224125.9+760343.jpg){fig-alt="SRGAJ224125.9+760343" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn1/guidance_images/SRGAJ232446.8+440756.jpg){fig-alt="SRGAJ232446.8+440756" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/ps1/SRGAJ025234.3+431004.png){fig-alt="SRGAJ025234.3+431004" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/ps1/SRGAJ062627.2+072734.png){fig-alt="SRGAJ062627.2+072734" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/ps1/SRGAJ070636.4+635109.png){fig-alt="SRGAJ070636.4+635109" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/ps1/SRGAJ092021.6+860249.png){fig-alt="SRGAJ092021.6+860249" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/ps1/SRGAJ195702.4+615036.png){fig-alt="SRGAJ195702.4+615036" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/ps1/SRGAJ221913.2+362014.png){fig-alt="SRGAJ221913.2+362014" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/ps1/SRGAJ223714.9+402939.png){fig-alt="SRGAJ223714.9+402939" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/ps1/SRGAJ232037.8+482329.png){fig-alt="SRGAJ232037.8+482329" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/ps1/SRGAJ235250.6-170449.png){fig-alt="SRGAJ235250.6-170449" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ001439.6+183503.png){fig-alt="SRGAJ001439.6+183503" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ002240.8+804348.png){fig-alt="SRGAJ002240.8+804348" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ010742.9+574419.png){fig-alt="SRGAJ010742.9+574419" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ021227.3+520953.png){fig-alt="SRGAJ021227.3+520953" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ025208.4+482955.png){fig-alt="SRGAJ025208.4+482955" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ045432.1+524003.png){fig-alt="SRGAJ045432.1+524003" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ051313.5+662747.png){fig-alt="SRGAJ051313.5+662747" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ110945.8+800815.png){fig-alt="SRGAJ110945.8+800815" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ161251.4-052100.png){fig-alt="SRGAJ161251.4-052100" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ161943.7-132609.png){fig-alt="SRGAJ161943.7-132609" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ182109.8+765819.png){fig-alt="SRGAJ182109.8+765819" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ193707.6+660816.png){fig-alt="SRGAJ193707.6+660816" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ200331.2+701332.png){fig-alt="SRGAJ200331.2+701332" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn3/guidance_images/SRGAJ211149.5+722815.png){fig-alt="SRGAJ211149.5+722815" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn4/guidance_images/SRGAJ000132.9+240237.png){fig-alt="SRGAJ000132.9+240237" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn4/guidance_images/SRGAJ001059.5+424341.png){fig-alt="SRGAJ001059.5+424341" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn4/guidance_images/SRGAJ023800.1+193818.png){fig-alt="SRGAJ023800.1+193818" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn4/guidance_images/SRGAJ025900.3+502958.png){fig-alt="SRGAJ025900.3+502958" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn4/guidance_images/SRGAJ040335.6+472440.png){fig-alt="SRGAJ040335.6+472440" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn4/guidance_images/SRGAJ165143.2+532539.png){fig-alt="SRGAJ165143.2+532539" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn4/guidance_images/SRGAJ181749.5+234311.png){fig-alt="SRGAJ181749.5+234311" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn4/guidance_images/SRGAJ191628.1+711619.png){fig-alt="SRGAJ191628.1+711619" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn4/guidance_images/SRGAJ194412.5-243619.png){fig-alt="SRGAJ194412.5-243619" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn4/guidance_images/SRGAJ195226.6+380011.png){fig-alt="SRGAJ195226.6+380011" group="fig-guid-images" loading="lazy"}
+
+![](figures/new_agn4/guidance_images/SRGAJ201633.2+705525.png){fig-alt="SRGAJ201633.2+705525" group="fig-guid-images" loading="lazy"}
+
+Pan-STARRS PS1 *r*-band images [@chambers2016]. Large and small circles show \art and \ero error regions, respectively. Arrows mark the objects whose optical spectra we studied. Each horizontal bar spans 1\arcmin.
+:::
+
+::: {#fig-guid-images-6df layout-ncol="2"}
+
+![](figures/new_agn2/guidance_images/6df/SRGAJ030838.1-552041.png){fig-alt="SRGAJ030838.1-552041" group="fig-guid-images-6df" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/6df/SRGAJ052959.8-340157.png){fig-alt="SRGAJ052959.8-340157" group="fig-guid-images-6df" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/6df/SRGAJ055053.7-621457.png){fig-alt="SRGAJ055053.7-621457" group="fig-guid-images-6df" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/6df/SRGAJ060241.1-595152.png){fig-alt="SRGAJ060241.1-595152" group="fig-guid-images-6df" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/6df/SRGAJ061322.9-290027.png){fig-alt="SRGAJ061322.9-290027" group="fig-guid-images-6df" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/6df/SRGAJ063324.9-561424.png){fig-alt="SRGAJ063324.9-561424" group="fig-guid-images-6df" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/6df/SRGAJ064421.5-662620.png){fig-alt="SRGAJ064421.5-662620" group="fig-guid-images-6df" loading="lazy"}
+
+![](figures/new_agn2/guidance_images/6df/SRGAJ072823.5-440823.png){fig-alt="SRGAJ072823.5-440823" group="fig-guid-images-6df" loading="lazy"}
+
+As in Fig. [-@fig-guid-images], using *SkyMapper* *i*-band images [@keller2007] for sample 2 objects with southern *6dF* spectra. Only \art error regions are shown because these sources lie in the German half of the \ero sky.
+:::
+
+## Optical observations {#sec-ch1-opt-obs}
+
+We observed northern targets ($\delta>-20^\circ$) with \rtt and \azt and used archival SDSS spectroscopy [@sdssdr16] in one case. For southern sources ($\delta<0^\circ$) we used archival 6dF spectra [@6dftotal] (Table [-@tbl-opt-obs]). We describe the instruments, observing procedures and data reduction below.
+
+### Observations with Russian telescopes
+
+The 1.6 m \azt telescope [@kamus02] at the Sayan Observatory near Mondy, Russia (51\degr 37$\arcmin$ 18.1\arcsec N, 100\degr 55\arcmin 07.65\arcsec E), stands at $\simeq2000$ m elevation. Its Ritchey–Chrétien optics have a 30 m focal length and a $\sim12$\arcmin field. The low- and medium-resolution ADAM spectrograph [@adam16; @adam16a] was developed in 2014–2015 at the Special Astrophysical Observatory for ground support of the \srg survey. The combined system has an effective focal ratio of f/4.1, a $3.46\arcmin \times3.46$\arcmin field, a scale of $0.81\arcsec  \textrm{pix}^{-1}$, a 3600–10000 Å range, peak quantum efficiency $\simeq56\%$ and typical resolution $\textrm{FWHM}\approx6-15$ Å with a 1.5\arcsec slit. Slit widths are 1\arcsec, 1.5\arcsec, 2\arcsec, 3\arcsec and 10\arcsec. The VPH grisms are VPHG300 (3507–10307 Å), VPHG600G (3588–7251 Å) and VPHG600R (6430–10031 Å).
+
+The detector is a deep-depletion Andor Newton 920 CCD (e2v CCD30-11, $1024\times256$ pixels, $26 \mu$m) with a peak quantum efficiency of $\sim$​95%.
+
+The 1.5 m Russian–Turkish Telescope (\rtt) at TÜBİTAK Observatory, Turkey (36\degr 49\arcmin30\arcsec N, 30\degr 20\arcmin08\arcsec E), stands at 2500 m. It uses Ritchey–Chrétien optics and operates at 3250–10000 Å. We used the low- and medium-resolution TÜBİTAK Faint Object Spectrograph and Camera (*TFOSC*) at the Cassegrain focus. An Andor iKon-L 936 BEX2-DD detector has been in use since May 2019. We used a 2\arcsec long slit and typically used grisms G8 ($\delta \lambda \approx 3$ Å, 5800–8300 Å) and G15 ($\delta \lambda \approx 12$ Å, 3230–9120 Å).
+
+We centered the long slit (1.5\arcsec, 2\arcsec or 3\arcsec for ADAM and 2\arcsec for *TFOSC*) on each galaxy nucleus. After each exposure we used the autoguider to shift the target 10–15$\arcsec$ along the slit in either direction. Seeing was better than 2.5\arcsec. At evening and morning twilight each night we observed spectrophotometric standards from the European Southern Observatory list.^[<https://www.eso.org/sci/observing/tools/standards/spectra/stanlis.html>] After each target sequence we took 2–3 calibration exposures with line and continuum lamps. We reduced the data with *PyRAF*^[<https://iraf-community.github.io/pyraf.html>] and our own software.
+We corrected all spectra for interstellar extinction [@extinct_law]. We calculated the color excess $E(B-V)$ with *GALExtin*^[<http://www.galextin.org/>] using the reddening map from [@Schlafly14] and $R_\textrm{V} = 3.1$ from [@Schlafly11].
+
+### Archival SDSS and 6dF data
+
+For objects with archival SDSS or 6dF spectra we used those data without further observations. The Baryon Oscillation Spectroscopic Survey (BOSS [@boss_survey2013]) is part of the survey with the 2.5 m wide-field SDSS telescope [@sdssdr16]. The dual-channel BOSS fiber spectrograph [@boss_spectrograph2013] covers overlapping blue (3600–6350 Å) and red (5650–10000 Å) bands. Its resolution is $\sim$​2–5 Å, with mean $\fwhmres \simeq 3.2$ Å for both channels combined.
+
+For southern targets we used the 6dF Galaxy Survey (6dFGS [@6dftotal]) on the 1.2 m UK Schmidt Telescope in Australia. Its multi-fiber spectrograph covers $5.7\degr$ with two low-resolution gratings ($R\approx1000$) in overlapping V and R bands. The projected fiber diameter is $\approx 6.7$\arcsec. The spectra are in counts without flux calibration, so absolute emission-line fluxes are unavailable. Equivalent widths and ratios of nearby lines suffice for AGN classification.
+
+::: {#tbl-opt-obs}
+
+```{=latex}
+\begin{tabular}{lccccc}
+\toprule
+\art\ source & Date & Telescope & Grism & Slit & Exposure, s\\
+\midrule
+\multicolumn{6}{c}{\sample{1}}\\
+SRGA\,J043209.6$+$354917 & 2020-09-15 & \rtt & G15 & 2\arcsec & $5\times900$\\
+SRGA\,J045049.8$+$301449 & 2020-10-22 & \azt & VPHG600G & 2\arcsec & $4\times600$\\
+SRGA\,J152101.9$+$320430 & 2020-04-24 & \azt & VPHG600G & 2\arcsec & $2\times1200$\\
+& 2020-04-24 & \azt & VPHG600R & 2\arcsec & $3\times1200$\\
+SRGA\,J200431.6$+$610211 & 2020-10-22 & \azt & VPHG600G & 2\arcsec & $5\times300$\\
+SRGA\,J224125.9$+$760343 & 2020-06-21 & \rtt & G15 & 2\arcsec & $3\times1800$\\
+SRGA\,J232446.8$+$440756 & 2020-06-10 & \rtt & G15 & 2\arcsec & $9\times600$\\
+\hline
+\multicolumn{6}{c}{\sample{2}}\\
+SRGA\,J025234.3$+$431004 & 2021-09-29 & \azt & VPHG600G & 2\arcsec & $3\times300$\\
+SRGA\,J062627.2$+$072734 & 2021-11-05 & \rtt & G15 & 2\arcsec & $8\times600$\\
+SRGA\,J070636.4$+$635109 & 2021-05-13 & \azt & VPHG600G & 2\arcsec & $7\times200$\\
+SRGA\,J092021.6$+$860249 & 2021-10-31 & \azt & VPHG600G & 2\arcsec & $4\times300$\\
+SRGA\,J195702.4$+$615036 & 2021-05-12 & \rtt & G15 & 2\arcsec & $5\times600$\\
+SRGA\,J221913.2$+$362014 & 2021-10-31 & \azt & VPHG600G & 3\arcsec & $3\times600$\\
+& 2021-10-31 & \azt & VPHG600R & 3\arcsec & $3\times600$\\
+SRGA\,J223714.9$+$402939 & 2021-05-13 & \azt & VPHG600G & 3\arcsec & $3\times200$\\
+SRGA\,J232037.8$+$482329 & 2021-11-05 & \rtt & G15 & 2\arcsec & $4\times120$\\
+SRGA\,J235250.6$-$170449 & 2021-09-11 & \azt & VPHG600G & 2\arcsec & $4\times300$\\
+SRGA\,J030838.1$-$552041 & 2002-11-06 & 6dF & 580V & -- & $4\times1200$ \\
+& 2002-11-06 & 6dF & 425R & -- & $4\times600$ \\
+SRGA\,J052959.8$-$340157 & 2003-11-28 & 6dF & 580V & -- & $4\times1200$ \\
+& 2003-11-28 & 6dF & 425R & -- & $2\times600$ \\
+SRGA\,J055053.7$-$621457 & 2006-01-02 & 6dF & 580V & -- & $4\times1200$ \\
+& 2006-01-02 & 6dF & 425R & -- & $4\times600$ \\
+SRGA\,J060241.1$-$595152 & 2005-04-14 & 6dF & 580V & -- & $4\times1200$ \\
+& 2005-04-14 & 6dF & 425R & -- & $4\times600$ \\
+SRGA\,J061322.9$-$290027 & 2001-11-16 & 6dF & 600V & -- & $4\times1200$ \\
+& 2001-11-16 & 6dF & 316R & -- & $4\times600$ \\
+SRGA\,J063324.9$-$561424 & 2003-01-05 & 6dF & 580V & -- & $4\times1200$ \\
+& 2003-01-05 & 6dF & 425R & -- & $4\times600$ \\
+SRGA\,J064421.5$-$662620 & 2005-04-10 & 6dF & 580V & -- & $4\times1200$ \\
+& 2005-04-10 & 6dF & 425R & -- & $4\times600$  \\
+SRGA\,J072823.5$-$440823 & 2002-12-12 & 6dF & 580V & -- & $3\times1200$\\
+& 2002-12-12 & 6dF & 425R & -- & $4\times600$ \\
+\hline
+\multicolumn{6}{c}{\sample{3}}\\
+SRGA\,J001439.6$+$183503 & 2022-10-31 & \azt & VPHG600G & 3\arcsec & $5\times300$\\
+SRGA\,J002240.8$+$804348 & 2022-10-31 & \azt & VPHG600G & 2\arcsec & $3\times600$\\
+& 2022-11-01 & \azt & VPHG600R & 2\arcsec & $3\times600$\\
+SRGA\,J010742.9$+$574419 & 2022-03-04 & \azt & VPHG600G & 3\arcsec & $6\times600$\\
+SRGA\,J021227.3$+$520953 & 2022-11-18 & \azt & VPHG600G & 2\arcsec & $4\times600$\\
+& 2022-11-21 & \azt & VPHG600R & 2\arcsec & $4\times600$\\
+SRGA\,J025208.4$+$482955 & 2022-11-01 & \azt & VPHG600G & 2\arcsec & $3\times600$\\
+SRGA\,J045432.1$+$524003 & 2022-11-01 & \azt & VPHG600G & 2\arcsec & $3\times600$\\
+SRGA\,J051313.5$+$662747 & 2022-11-01 & \azt & VPHG600G & 2\arcsec & $3\times200$\\
+SRGA\,J110945.8$+$800815 & 2022-11-03 & \azt & VPHG600G & 2\arcsec & $5\times300$\\
+& 2022-11-03 & \azt & VPHG600R & 2\arcsec & $2\times300$\\
+SRGA\,J161251.4$-$052100 & 2003-05-30 & 6dF  & VPH580V  &   --     & $3\times1200$\\
+& 2003-05-30 & 6dF  & VPH425R  &   --     & $3\times600$\\
+SRGA\,J161943.7$-$132609 & 2004-04-16 & 6dF  & VPH580V  &   --     & $5\times1200$\\
+& 2004-04-16 & 6dF  & VPH425R  &   --     & $4\times600$\\
+SRGA\,J182109.8$+$765819 & 2022-11-17 & \azt & VPHG600G & 2\arcsec & $5\times600$\\
+SRGA\,J193707.6$+$660816 & 2022-11-01 & \azt & VPHG600G & 1.5\arcsec & $6\times300$\\
+SRGA\,J200331.2$+$701332 & 2022-11-18 & \azt & VPHG600G & 3\arcsec & $4\times600$\\
+& 2022-11-18 & \azt & VPHG600R & 3\arcsec & $4\times600$\\
+SRGA\,J211149.5$+$722815 & 2022-11-21 & \azt & VPHG600G & 2\arcsec & $4\times600$\\
+& 2022-11-21 & \azt & VPHG600R & 2\arcsec & $5\times600$\\
+\hline
+\multicolumn{6}{c}{\sample{4}}\\
+SRGA\,J000132.9$+$240237 & 2013-09-08 & SDSS & Channel B  &  --      & $4\times3600$\\
+& 2013-09-08 & SDSS & Channel R  &  --      & $4\times3600$\\
+SRGA\,J001059.5$+$424341 & 2023-11-09 & \azt & VPHG600G & 2\arcsec & $4\times600$\\
+& 2023-11-09 & \azt & VPHG600R & 2\arcsec & $4\times600$\\
+SRGA\,J023800.1$+$193818 & 2023-11-08 & \azt & VPHG600G & 2\arcsec & $3\times600$\\
+SRGA\,J025900.3$+$502958 & 2023-09-19 & \azt & VPHG600G & 2\arcsec & $4\times300$\\
+& 2023-09-19 & \azt & VPHG600R & 2\arcsec & $3\times300$\\
+SRGA\,J040335.6$+$472440 & 2023-11-13 & \azt & VPHG600G & 2\arcsec & $4\times600$\\
+SRGA\,J165143.2$+$532539 & 2023-04-13 & \azt & VPHG600G & 2\arcsec & $4\times300$\\
+SRGA\,J181749.5$+$234311 & 2023-05-19 & \azt & VPHG600G & 2\arcsec & $4\times300$\\
+SRGA\,J191628.1$+$711619 & 2023-04-13 & \azt & VPHG600G & 2\arcsec & $4\times600$\\
+SRGA\,J194412.5$-$243619 & 2003-08-04 & 6dF  & VPH580V  & --       & $6\times1200$\\
+& 2003-08-04 & 6dF  & VPH425R  & --       & $5\times600$\\
+SRGA\,J195226.6$+$380011 & 2023-11-09 & \azt & VPHG600R & 2\arcsec & $4\times600$\\
+SRGA\,J201633.2$+$705525 & 2023-11-09 & \azt & VPHG600G & 2\arcsec & $5\times600$\\
+\bottomrule
+\end{tabular}
+```
+
+Log of optical observations
+:::
+
+## X-ray observations {#sec-ch1-xray-obs}
+
+The \srg survey provided hard X-ray data with \art and soft X-ray data with \ero. We used the first scan for sample 1 [@zaznobin2021], the first two (\ass{2}) for sample 2 [@uskov2022] and four full scans plus about 40% of the fifth (\ass{5}) for samples 3 [@uskov2023] and 4 [@uskov2024]. Since \ero entered sleep mode on February 26, 2022, SRGA J040335.6$+$​472440 lacks fifth-scan \ero data. The \art telescope continued scanning until March 7, 2022 and covered this source. We analyzed both datasets jointly over 0.2–20 keV.
+
+### ART-XC spectral extraction
+
+We applied similar processing to all four samples, combining the seven telescope modules. We extracted counts within 120\arcsec for samples 1–3 and 71\arcsec for sample 4. We used a diagonal response matrix based on survey observations of the Crab Nebula and estimated the background from 30–70 keV \art data and wavelet decompositions of survey images [@pavlinsky2022].
+
+The main difference between samples was the choice of energy bands. We used 4–12 keV for sample 1 [@zaznobin2021], 4–8, 8–12 and 12–20 keV for sample 2, 4–7 and 7–12 keV for sample 3, and 4–7, 7–12 and 12–20 keV for sample 4. These faint sources typically yielded fewer than 20 net counts across several short scans, insufficient for detailed spectroscopy with \art alone.
+
+### eROSITA spectral extraction
+
+We processed all four samples with the calibration and reduction system developed and maintained at the Space Research Institute. It incorporates elements of eSASS (eROSITA Science Analysis Software System) and software from the Russian \ero consortium’s X-ray catalog team. Unless stated otherwise, we used all seven modules at 0.2–9.0 keV, extracting spectra within $R=60\arcsec$ and estimating the background in an annulus from $R_{\textrm{in}}=120\arcsec$ to $R_{\textrm{out}}=300\arcsec$. We masked unrelated sources in the annulus within circles of radius $R=40\arcsec$.
+
+For sample 1 we grouped events into eight bands at 0.3–0.5, 0.5–0.7, 0.7–1, 1–1.5, 1.5–2, 2–4, 4–6 and 6–9 keV.
+
+For samples 2–4 we required at least three counts per spectral bin.
+
+## Results
+
+### Optical spectra
+
+::: {#fig-opt-spec layout-ncol="1"}
+
+![](figures/new_agn1/opt_specs/SRGAJ043209.6+354917.png){fig-alt="SRGA J043209.6+354917" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn1/opt_specs/SRGAJ045049.8+301449.png){fig-alt="SRGA J045049.8+301449" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn1/opt_specs/SRGAJ152101.9+320430.png){fig-alt="SRGA J152101.9+320430" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn1/opt_specs/SRGAJ200431.6+610211.png){fig-alt="SRGA J200431.6+610211" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn1/opt_specs/SRGAJ224125.9+760343.png){fig-alt="SRGA J224125.9+760343" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn1/opt_specs/SRGAJ232446.8+440756.png){fig-alt="SRGA J232446.8+440756" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ025234.3+431004.png){fig-alt="SRGA J025234.3+431004" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ062627.2+072734.png){fig-alt="SRGA J062627.2+072734" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ070636.4+635109.png){fig-alt="SRGA J070636.4+635109" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ092021.6+860249.png){fig-alt="SRGA J092021.6+860249" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ195702.4+615036.png){fig-alt="SRGA J195702.4+615036" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ221913.2+362014.png){fig-alt="SRGA J221913.2+362014" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ223714.9+402939.png){fig-alt="SRGA J223714.9+402939" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ232037.8+482329.png){fig-alt="SRGA J232037.8+482329" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ235250.6-170449.png){fig-alt="SRGA J235250.6-170449" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ030838.1-552041.png){fig-alt="SRGA J030838.1-552041" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ052959.8-340157.png){fig-alt="SRGA J052959.8-340157" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ055053.7-621457.png){fig-alt="SRGA J055053.7-621457" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ060241.1-595152.png){fig-alt="SRGA J060241.1-595152" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ061322.9-290027.png){fig-alt="SRGA J061322.9-290027" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ063324.9-561424.png){fig-alt="SRGA J063324.9-561424" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ064421.5-662620.png){fig-alt="SRGA J064421.5-662620" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn2/opt_specs/SRGAJ072823.5-440823.png){fig-alt="SRGA J072823.5-440823" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ001439.7+183504.png){fig-alt="SRGA J001439.6+183503" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ002240.6+804348.png){fig-alt="SRGA J002240.8+804348" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ010744.2+574428.png){fig-alt="SRGA J010742.9+574419" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ021227.2+520953.png){fig-alt="SRGA J021227.3+520953" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ025208.3+482954.png){fig-alt="SRGA J025208.4+482955" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ045432.1+524003.png){fig-alt="SRGA J045432.1+524003" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ051313.5+662747.png){fig-alt="SRGA J051313.5+662747" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ110945.8+800815.png){fig-alt="SRGA J110945.8+800815" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ161251.4-052100.png){fig-alt="SRGA J161251.4-052100" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ161943.8-132609.png){fig-alt="SRGA J161943.7-132609" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ182109.8+765819.png){fig-alt="SRGA J182109.8+765819" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ193707.6+660817.png){fig-alt="SRGA J193707.6+660816" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ200332.9+701331.png){fig-alt="SRGA J200331.2+701332" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn3/opt_specs/SRGAJ211149.6+722806.png){fig-alt="SRGA J211149.5+722815" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn4/opt_specs/SRGAJ000132.9+240237.png){fig-alt="SRGA J000132.9+240237" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn4/opt_specs/SRGAJ001059.5+424341.png){fig-alt="SRGA J001059.5+424341" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn4/opt_specs/SRGAJ023800.1+193818.png){fig-alt="SRGA J023800.1+193818" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn4/opt_specs/SRGAJ025900.3+502958.png){fig-alt="SRGA J025900.3+502958" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn4/opt_specs/SRGAJ040335.6+472440.png){fig-alt="SRGA J040335.6+472440" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn4/opt_specs/SRGAJ165143.2+532539.png){fig-alt="SRGA J165143.2+532539" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn4/opt_specs/SRGAJ181749.5+234311.png){fig-alt="SRGA J181749.5+234311" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn4/opt_specs/SRGAJ191628.1+711619.png){fig-alt="SRGA J191628.1+711619" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn4/opt_specs/SRGAJ194412.5-243619.png){fig-alt="SRGA J194412.5-243619" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn4/opt_specs/SRGAJ195226.6+380011.png){fig-alt="SRGA J195226.6+380011" group="fig-opt-spec" loading="lazy"}
+
+![](figures/new_agn4/opt_specs/SRGAJ201633.2+705525.png){fig-alt="SRGA J201633.2+705525" group="fig-opt-spec" loading="lazy"}
+
+Optical spectra with the principal emission and absorption lines marked. Labels identify the telescope or survey used for each spectrum.
+:::
+
+Figure [-@fig-opt-spec] shows the optical spectra. All exhibit emission lines. We measured their fluxes and widths to determine redshifts, classify the objects and investigate their physical properties.
+
+We fitted polynomial continua and Gaussian emission lines to measure central wavelength, full width at half maximum $\fwhmmes$, flux and equivalent width $EW$. We corrected for instrumental resolution using $\fwhm=\sqrt{\fwhmmes^2-\fwhmres^2}$, where $\fwhmres$ is the FWHM of calibration lamp lines for each dispersing element and slit. Appendix [-@sec-a], Table [-@tbl-ch1-lines] gives the line measurements for all sources.
+
+In sample 1 we measured widths of all lines, including narrow components. In samples 2–4 we report mainly broad-line widths. We also attempted to measure narrow lines, but most were comparable to the instrumental width, so we omit their $\fwhm$ values. For sample 2 we additionally measured observed narrow-line widths in 6dF spectra and report those significantly exceeding instrumental broadening. We estimated equivalent width ($EW$) confidence intervals by Monte Carlo simulation. Assuming Gaussian flux errors, we generated 1000 spectra, measured $EW$ in each and derived intervals from the $EW$ distribution. For flux upper limits we fixed the Gaussian centroid and set the width to the instrumental resolution. The 11 uncalibrated 6dF spectra yielded only positions, widths and equivalent widths.
+
+We derived redshift uncertainties from the standard error of the mean narrow-line redshift. For 6dF objects we adopted catalog redshifts from 6dFGS.
+
+### X-ray spectra
+
+The dusty torus surrounding the SMBH and the host interstellar medium can absorb AGN X-rays through photoelectric absorption. One aim was to estimate the intrinsic column density $\nh$ of neutral or weakly ionized matter. The short \srg scans yielded too few \art and \ero photons for detailed spectroscopy, but for most sources they still provided useful constraints on $\nh$, the spectral slope and absorption-corrected X-ray luminosity.
+
+We modeled all four samples in XSPEC^[<https://heasarc.gsfc.nasa.gov/xanadu/xspec/>] [@arnaud96] using the $W$ statistic, a modification of the C statistic [@cash1979] that accounts for Poisson background.
+For samples 1 through 4 we fitted 0.3–12, 0.2–20, 0.2–12 and 0.2–8 keV, respectively. We used XSPEC v12.9.0n for sample 1, v12.11.0n for sample 2 and v12.12.0 for samples 3 and 4. Spectral grouping also differed (Section [-@sec-ch1-xray-obs]). We fitted \art and \ero jointly for samples 1–3 and used only \ero for sample 4.
+
+Our baseline was a power law with a low-energy cutoff from Galactic and intrinsic absorption. Limited counts in sample 1 required us to fix the photon index at $\Gamma = 1.8$, typical of Seyfert galaxies. For samples 2–4 we let the index vary.
+
+Six objects in samples 2–4 showed excess counts below $\sim 1$ keV relative to the baseline. Both type 1 and type 2 AGN often exhibit soft excesses, whose origin remains debated. In type 1 AGN, a warm corona at a few million kelvin may Comptonize ultraviolet disk photons, while a hot corona ($T\sim 10^9$ K) produces the primary hard X-ray power law (e.g., [@turner1989; @guainazzi2007; @boissay2016]). Proposed mechanisms for type 2 AGN (e.g., [@guainazzi05; @guainazzi07]) include scattering of nuclear emission by diffuse gas outside the torus, emission from nuclear gas ionized and heated by radiation or shocks driven by black hole activity, and host emission from intense star formation.
+
+Establishing the shape and origin of the excess requires better \ero response calibration and deeper exposures. We therefore used simple models. For sample 2 we adopted a blackbody (\textsc{BB}) at a fixed $kT=0.1$ keV. For samples 3 and 4 we modeled thermal emission from hot, optically thin plasma (\textsc{APEC}, [@apec]), fixing the metal abundance at solar ($A^{APEC}=1$) for sample 3 and allowing it to vary for sample 4. Sample 1 required no soft component.
+
+We used the following XSPEC models.
+
+$$
+TBabs \times zTBabs \times zpowerlaw,
+$$ {#eq-sec-ch1-1}
+
+$$
+TBabs \times (zTBabs  \times zpowerlaw + APEC),
+$$ {#eq-sec-ch1-2}
+
+$$
+TBabs\times (zTBabs \times zpowerlaw + BB).
+$$ {#eq-sec-ch1-3}
+
+Here \textsc{TBabs} [@wilms2000] describes Galactic interstellar absorption using neutral hydrogen columns from HI4PI [@bekhti16], while \textsc{zTBabs} describes intrinsic absorption at the source redshift. For samples 1 and 2 we used slightly different absorption models, \textsc{phabs} for the Galaxy and \textsc{zphabs} for the source. We expect negligible differences from \textsc{TBabs}.
+
+We used a likelihood ratio to assess the improvement from adding a soft component. By Wilks’ theorem, $-2(lnL_1 - lnL_2)$ asymptotically follows a $\chi^2$ distribution with degrees of freedom equal to the difference between those of the nested models. Here $-2lnL_1$ and $-2lnL_2$ correspond to $Cstat$ for fits with and without the soft component, respectively. We used a 95% confidence criterion to select the two-component model. The adopted thresholds were $\Delta Cstat = 3.8, 6.0, 7.8$ for $dof=1 ,2, 3$ degrees of freedom, respectively.
+
+Table [-@tbl-sample-xray-params] reports spectral fits with 90% confidence intervals. Figure [-@fig-xray-plots] shows data, best fits and residuals, with \ero spectra rebinned for clarity. For sample 1 we plot $F_E(E)$, converting counts to photons assuming a power law with $\Gamma=1.8$. These plots should not be used for precise flux measurements. Spectra for samples 2–4 are shown in counts.
+
+Interpretation of Table [-@tbl-sample-xray-params] requires caution because identifying the origin of the soft excess requires further work and refinement of the \ero response. Adding a soft component produces no statistically significant change in the main continuum slope or hydrogen column density.
+
+The sample 4 Seyfert 1.9 galaxy SRGA J000132.9$+$​240237 has an unusually hard spectrum. A power-law fit gives $\Gamma<0.5$ (Table [-@tbl-sample-xray-params]), far from the typical AGN value of $\Gamma\sim 1.8$. Comptonization in a hot plasma cannot produce such a hard power law (e.g., [@pozdnyakov83]). Adding a soft component failed to recover a typical slope. We may be seeing a heavily obscured AGN dominated by reflection from its dusty torus. We tested \textsc{PEXRAV} [@magdziarz1995]. Originally designed for reflection of a power law from a plane of optically thick neutral matter, it should also approximate the reflected spectrum for other geometries, including a torus (e.g., [@melazzini23]).
+
+In XSPEC the resulting two-component model, hereafter \textsc{PL+PEXRAV}, takes the form
+
+$$
+TBabs\times (zTBabs \times zpowerlaw + PEXRAV).
+$$ {#eq-pl-refl}
+
+We set $rel_\textrm{refl}$ in PEXRAV negative to retain only reflection because \textsc{zPOWERLAW} already accounts for the direct continuum. We tied the incident slope and normalization to \textsc{zPOWERLAW}, omitted a high-energy cutoff, adopted solar abundances and fixed the inclination cosine at 0.5. These assumptions have little effect on fit quality.
+
+With only 25.7 net \ero counts we cannot constrain \textsc{PL+PEXRAV} parameters usefully. The power-law result $\Gamma< 0.5$ nevertheless suggests reflection dominates. We therefore simplified \textsc{PL+PEXRAV} by fixing the slope at the canonical AGN value $\Gamma=1.8$ and removing the direct component. In the standard AGN picture this corresponds to a viewing angle at which the torus completely obscures the central source. The resulting \textsc{PEXRAV} model is
+
+$$
+TBabs\times PEXRAV.
+$$ {#eq-refl}
+
+The $Cstat$ values indicate that this model fits SRGA J000132.9$+$​240237 as well as an absorbed power law.
+
+A high-quality broadband X-ray spectrum extending preferably to $\sim 50$–100 keV would allow more realistic modeling of radiative transfer in the torus.
+
+::: {#tbl-sample-xray-params}
+
+```{=latex}
+\begin{tabular}{lcccccccc}
+\toprule
+Source \art\ & $\nhmw$ & $\nh$ & $\Gamma$ & $F_{4-12}^\textrm{PL}$& $kT$  & $F_{0.5-10}^\textrm{APEC/BB}$ & A$^\textrm{APEC}$ & $Cstat$ (dof)\\
+\midrule
+\multicolumn{9}{c}{\sample{1}} \\
+SRGA\,J$043209.6\!+\!354917$ & $2.6$ & $3.0^{+0.8}_{-0.7}$      & $1.8$ (fixed) & $107_{-53}^{+62}$ & & & & $-$ \\
+SRGA\,J$045049.8\!+\!301449$ & $2.2$ & $38^{+11}_{-10}$     & $1.8$ (fixed) & $110_{-55}^{+64}$ & & & & $-$ \\
+SRGA\,J$152102.3\!+\!320418$ & $0.2$ & $25^{+6}_{-6}$     & $1.8$ (fixed) & $40_{-24}^{+24}$ & & &  & $-$\\
+SRGA\,J$200431.6\!+\!610211$ & $1.0$ & $4.4^{+2.2}_{-1.4}$      & $1.8$ (fixed) & $50_{-25}^{+29}$ & & & & $-$ \\
+SRGA\,J$224125.9\!+\!760343$ & $1.7$ & $ < 0.4$      & $1.8$ (fixed) & $33_{-25}^{+19}$ & & & & $-$ \\
+SRGA\,J$232446.8\!+\!440756$ & $1.3$ & $> 300$       & $1.8$ (fixed) & $122_{-61}^{+71}$ & & & & $-$ \\
+\hline
+\multicolumn{9}{c}{\sample{2}} \\
+SRGA\,J$025234.3\!+\!431004$ & $1.0$   & $78^{+391}_{-71}$    & $0.6^{+2.4}_{-1.3}$ & $24_{-12}^{+49}$  &              &                      &  &  $12$ ($10$)   \\
+SRGA\,J$070636.4\!+\!635109$ & $0.4$   & $<0.2$               & $1.1^{+0.2}_{-0.2}$ & $19^{+9}_{-7}$    &              &                      &  &  $68$ ($53$)   \\
+& $0.4$   & $<4.8$               & $1.0^{+0.5}_{-0.4}$ & $23^{+15}_{-10}$  & $0.1$ (fixed) & $0.6_{-0.4}^{+0.3}$  &  &  $61$ ($52$)   \\
+SRGA\,J$092021.6\!+\!860249$ & $0.5$   & $<0.2$               & $2.2^{+0.1}_{-0.1}$ & $10^{+2}_{-2}$    &              &                      &  &  $230$ ($212$) \\
+SRGA\,J$195702.4\!+\!615036$ & $0.7$   & $<0.3$               & $1.7^{+0.1}_{-0.1}$ & $23^{+5}_{-4}$    &              &                      &  &  $289$ ($283$) \\
+SRGA\,J$221913.2\!+\!362014$ & $1.0$   & $80^{+53}_{-41}$     & $1.8^{+1.0}_{-0.9}$ & $22^{+12}_{-9}$   &              &                      &  &  $19$ ($14$)   \\
+SRGA\,J$223714.9\!+\!402939$ & $1.2$   & $<0.6$               & $1.4^{+0.1}_{-0.1}$ & $52^{+11}_{-9}$   &              &                      &  &  $183$ ($189$) \\
+& $1.2$   & $ 2.3^{+1.6}_{-1.5}$ & $1.7^{+0.3}_{-0.3}$ & $41^{+15}_{-12}$  & $0.1$ (fixed) & $2.9_{-1.5}^{+1.2}$  &  &  $177$ ($189$) \\
+SRGA\,J$232037.8\!+\!482329$ & $1.3$   & $<0.4$               & $1.5^{+0.2}_{-0.2}$ & $14^{+5}_{-4}$    &              &                      &  &  $119$ ($92$)  \\
+SRGA\,J$235250.6\!-\!170449$ & $0.2$   & $1.7^{+0.7}_{-0.6}$  & $1.3^{+0.2}_{-0.2}$ & $60^{+21}_{-17}$  &              &                      &  &  $94$ ($120$)  \\
+\hline
+\multicolumn{9}{c}{\sample{3}} \\
+SRGA\,J001439.6$+$183503   & $0.4$ & $109_{-57}^{+85}$      & $1.6_{-1.4}^{+1.8}$    & $41_{-15}^{+35}$   &                        &                        &          & 33.6 (19)\\
+&                         & $115_{-57}^{+88}$              & $1.7_{-1.4}^{+1.8}$    & $41_{-15}^{+35}$   & $0.77_{-0.22}^{+0.29}$ & $0.14_{-0.08}^{+0.11}$ & 1 (fixed) & 21.8 (17)\\
+SRGA\,J002240.8$+$804348   & $1.4$ & $0.4_{-0.3}^{+0.3}$    & $1.90_{-0.15}^{+0.16}$ & $22_{-3}^{+4}$     &                        &                        &          & 265.2 (279)\\
+SRGA\,J010742.9$+$574419   & $3.2$ & $<3.1$                 & $1.9_{-0.4}^{+0.4}$    & $9_{-3}^{+3}$      &                        &                        &          & 123.1(118)\\
+SRGA\,J021227.3$+$520953   & $1.5$ & $< 0.8$                & $2.04_{-0.14}^{+0.37}$ & $6.4_{-1.3}^{+1.3}$&                        &                        &          & 146.5 (155)\\
+SRGA\,J025208.4$+$482955   & $1.8$ & $3.2_{-1.2}^{+1.4}$    & $1.7_{-0.3}^{+0.4}$    & $16_{-4}^{+5}$     &                        &                        &          & 110.5 (104)\\
+SRGA\,J045432.1$+$524003   & $3.4$ & $7.7_{-2.5}^{+2.9}$    & $1.5_{-0.3}^{+0.3}$    & $56_{-10}^{+12}$   &                        &                        &          & 102.1 (102)\\
+SRGA\,J051313.5$+$662747   & $0.9$ & $11_{-4}^{+5}$         & $1.5_{-0.5}^{+0.6}$    & $28_{-7}^{+9}$   &                        &                        &          & 71.0 (60)\\
+&       & $15_{-5}^{+7}$         & $1.9_{-0.6}^{+0.7}$    & $23_{-6}^{+7}$    & $0.24_{-0.19}^{+0.19}$ & $0.28_{-0.17}^{+0.21}$ & 1(fixed)  & 58.9 (58)\\
+SRGA\,J110945.8$+$800815   & $0.4$ & $1.8_{-1.7}^{+2.5}$    & $0.7_{-0.4}^{+0.5}$    & $16_{-6}^{+8}$    &                        &                        &          & 50.3 (47)\\
+SRGA\,J161251.4$-$052100   & $1.0$ & $12_{-3}^{+4}$         & $1.9_{-0.5}^{+0.5}$    & $19_{-5}^{+6}$    &                        &                        &          & 73.0 (80)\\
+SRGA\,J161943.7$-$132609   & $1.5$ & $<3.5$                 & $0.9_{-0.3}^{+0.5}$    & $26_{-8}^{+10}$   &                        &                        &          & 87.0 (82)\\
+SRGA\,J182109.8$+$765819   & $0.5$ & $34_{-13}^{+16}$       & $1.1_{-0.6}^{+0.8}$    & $15_{-4}^{+4}$     &                        &                        &          & 62.8 (58)\\
+SRGA\,J193707.6$+$660816   & $0.8$ & $0.32_{-0.13}^{+0.14}$ & $2.33_{-0.09}^{+0.10}$ & $7.3_{-0.7}^{+0.8}$     &                        &                        &          & 379.8 (350)\\
+SRGA\,J200331.2$+$701332   & $1.0$ & $2.2_{-0.4}^{+0.4}$    & $2.00_{-0.14}^{+0.15}$ & $10.6_{-1.4}^{+1.6}$     &                        &                        &          & 352.8 (314)\\
+SRGA\,J211149.5$+$722815   & $1.5$ & $8_{-4}^{+5}$          & $1.2_{-0.4}^{+0.5}$    & $13_{-3}^{+4}$     &                        &                        &          & 112.1 (119)\\
+&       & $14_{-4}^{+5}$         & $1.6_{-0.4}^{+0.5}$    & $10_{-2}^{+3}$     & $0.46_{-0.17}^{+0.25}$ & $0.14_{-0.07}^{+0.09}$ & 1(fixed)  & 97.6 (117)\\
+\multicolumn{9}{c}{\sample{4}} \\
+SRGA\,J000132.9$+$240237 & $0.4$ & $< 9$                  & $-0.5_{-0.8}^{+0.9}$   & $20_{-16}^{+36}$      &                       &               &                      & 11.3 (12) \\
+SRGA\,J001059.5$+$424341 & $0.7$ & $< 0.5$                & $2.20_{-0.15}^{+0.25}$ & $5.4_{-1.8}^{+1.6}$   &                       &               &                      & 168.4 (171) \\
+SRGA\,J023800.1$+$193818 & $0.8$ & $< 0.2$                & $2.29_{-0.08}^{+0.18}$ & $4.8\pm1.3$           &                       &               &                      & 168 (183) \\
+SRGA\,J025900.3$+$502958 & $2.9$ & $1.1_{-0.8}^{+0.9}$    & $2.2_{-0.3}^{+0.4}$    & $9_{-3}^{+5}$         &                       &               &                      & 111.4 (140) \\
+SRGA\,J040335.6$+$472440 & $5.2$ & $< 1.9$                & $1.9_{-0.2}^{+0.4}$    & $16_{-6}^{+7}$        &                       &               &                      & 110.3 (98) \\
+SRGA\,J165143.2$+$532539 & $0.5$ & $< 0.15$               & $1.28_{-0.07}^{+0.12}$ & $13.7_{-2.5}^{+1.3}$  &                       &               &                      & 302.9 (256) \\
+& $0.5$ & $9_{-2}^{+3}$          & $2.5_{-0.4}^{+0.5}$    & $5_{-2}^{+3}$         & $0.24_{-0.02}^{+0.04}$& $1.39\pm0.16$ &$0.07_{-0.04}^{+0.06}$& 248.3 (253) \\
+SRGA\,J181749.5$+$234311 & $1.2$ & $16_{-4}^{+5}$         & $2.0_{-0.5}^{+0.6}$    & $29_{-12}^{+18}$      &                       &               & &  113.3 (88) \\
+SRGA\,J191628.1$+$711619 & $0.9$ & $0.45_{-0.18}^{+0.19}$ & $2.08\pm0.11$          & $8.1_{-1.2}^{+1.4}$   &                       &               & &  358.4 (365) \\
+SRGA\,J194412.5$-$243619 & $0.8$ & $< 0.5$                & $0.66_{-0.17}^{+0.23}$ & $53_{-18}^{+11}$      &                       &               & &  87.4 (61) \\
+SRGA\,J195226.6$+$380011 & $2.2$ & $< 0.6$                & $2.22_{-0.15}^{+0.31}$ & $9\pm3$               &                       &               & &  138.3 (164) \\
+SRGA\,J201633.2$+$705525 & $1.0$ & $1.6_{-0.6}^{+0.7}$    & $1.9_{-0.2}^{+0.3}$    & $4.0_{-1.3}^{+1.7}$   &                       &               & &  212.3 (215) \\
+\bottomrule
+\end{tabular}
+```
+
+X-ray spectral parameters.
+:::
+
+X-ray spectral parameters (continued). Reflection model.
+
+```{=latex}
+\begin{tabular}{lcccccc}
+\toprule
+Source \art\ &  $\nhmw$ & $\Gamma$ & $F_{4-12}^\textrm{PEXRAV}$ & $\cos i$ & $A^\textrm{PEXRAV}$ & Cstat (dof)\\
+\midrule
+\multicolumn{7}{c}{\sample{4}} \\
+SRGA\,J000132.9$+$240237 & $0.4$ & $1.8$ (fixed) & $13_{-5}^{+6}$ & $0.5$ (fixed) & $1$ (fixed) & 10.9 (14) \\
+\bottomrule
+\end{tabular}
+```
+
+::: {.notes}
+
+$\nhmw$ and $\nh$ are the Galactic and intrinsic gas columns, respectively, in units of $10^{21}$ hydrogen atoms per square centimeter.
+$F_{4-12}^{PL}$ is the 4–12 keV power-law flux corrected for Galactic and intrinsic absorption ($10^{-13}$ erg s$^{-1}$ cm$^{-2}$).
+$\Gamma$ is the power-law photon index.
+$kT$ is the plasma or blackbody temperature in keV for APEC or BB, respectively.
+$F_{0.5-10}^{APEC/BB}$ is the 0.5–10 keV soft component flux (APEC or BB) corrected for Galactic absorption ($10^{-13}$ erg s$^{-1}$ cm$^{-2}$).
+A$^\textrm{APEC}$ and A$^\textrm{PEXRAV}$ are metal abundances relative to solar in APEC and PEXRAV.
+$F_{4-12}^\textrm{PEXRAV}$ is the 4–12 keV PEXRAV flux corrected for Galactic absorption.
+$cosI$ is the inclination cosine in PEXRAV.
+We omit Cstat values for sample 1 because the original paper [@zaznobin2021] did not report them. All objects had satisfactory fits.
+
+:::
+
+::: {#fig-xray-plots layout-ncol="2"}
+
+![](figures/new_agn1/xray_specs/SRGAJ043209.6+354917.png){fig-alt="SRGA J043209.6+354917" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn1/xray_specs/SRGAJ045049.8+301449.png){fig-alt="SRGA J045049.8+301449" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn1/xray_specs/SRGAJ152102.3+320418.png){fig-alt="SRGA J152101.9+320430" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn1/xray_specs/SRGAJ200431.6+610211.png){fig-alt="SRGA J200431.6+610211" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn1/xray_specs/SRGAJ224125.9+760343.png){fig-alt="SRGA J224125.9+760343" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn1/xray_specs/SRGAJ232446.8+440756.png){fig-alt="SRGA J232446.8+440756" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn2/xray_specs/SRGAJ025234.3+431004.png){fig-alt="SRGAJ025234.3+431004" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn2/xray_specs/SRGAJ070636.4+635109.png){fig-alt="SRGAJ070636.4+635109" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn2/xray_specs/SRGAJ092021.6+860249.png){fig-alt="SRGAJ092021.6+860249" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn2/xray_specs/SRGAJ195702.4+615036.png){fig-alt="SRGAJ195702.4+615036" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn2/xray_specs/SRGAJ221913.2+362014.png){fig-alt="SRGAJ221913.2+362014" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn2/xray_specs/SRGAJ223714.9+402939.png){fig-alt="SRGAJ223714.9+402939" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn2/xray_specs/SRGAJ232037.8+482329.png){fig-alt="SRGAJ232037.8+482329" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn2/xray_specs/SRGAJ235250.6-170449.png){fig-alt="SRGAJ235250.6-170449" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ001439.7+183504.png){fig-alt="SRGAJ001439.7+183504" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ002240.6+804348.png){fig-alt="SRGAJ002240.6+804348" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ010744.2+574428.png){fig-alt="SRGAJ010744.2+574428" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ021227.2+520953.png){fig-alt="SRGAJ021227.2+520953" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ025208.3+482954.png){fig-alt="SRGAJ025208.3+482954" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ045432.1+524003.png){fig-alt="SRGAJ045432.1+524003" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ051313.5+662747.png){fig-alt="SRGAJ051313.5+662747" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ110945.8+800815.png){fig-alt="SRGAJ110945.8+800815" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ161251.4-052100.png){fig-alt="SRGAJ161251.4-052100" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ161943.8-132609.png){fig-alt="SRGAJ161943.8-132609" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ182109.8+765819.png){fig-alt="SRGAJ182109.8+765819" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ193707.6+660817.png){fig-alt="SRGAJ193707.6+660817" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ200332.9+701331.png){fig-alt="SRGAJ200332.9+701331" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn3/xray_specs/SRGAJ211149.6+722806.png){fig-alt="SRGAJ211149.6+722806" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn4/xray_specs/SRGAJ000132.9+240237.png){fig-alt="SRGAJ000132.9+240237" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn4/xray_specs/SRGAJ001059.5+424341.png){fig-alt="SRGAJ001059.5+424341" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn4/xray_specs/SRGAJ023800.1+193818.png){fig-alt="SRGAJ023800.1+193818" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn4/xray_specs/SRGAJ025900.3+502958.png){fig-alt="SRGAJ025900.3+502958" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn4/xray_specs/SRGAJ040335.6+472440.png){fig-alt="SRGAJ040335.6+472440" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn4/xray_specs/SRGAJ165143.2+532539.png){fig-alt="SRGAJ165143.2+532539" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn4/xray_specs/SRGAJ181749.5+234311.png){fig-alt="SRGAJ181749.5+234311" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn4/xray_specs/SRGAJ191628.1+711619.png){fig-alt="SRGAJ191628.1+711619" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn4/xray_specs/SRGAJ194412.5-243619.png){fig-alt="SRGAJ194412.5-243619" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn4/xray_specs/SRGAJ195226.6+380011.png){fig-alt="SRGAJ195226.6+380011" group="fig-xray-plots" loading="lazy"}
+
+![](figures/new_agn4/xray_specs/SRGAJ201633.2+705525.png){fig-alt="SRGAJ201633.2+705525" group="fig-xray-plots" loading="lazy"}
+
+X-ray spectra from \art (blue) and \ero (red) with best fits from Table [-@tbl-sample-xray-params]. Arrows mark upper limits. Each lower panel gives the data-to-model ratio. Soft components are shown for SRGA J070636.4+635109 and SRGA J223714.9+402939 (\textsc{PL+BB}) and for SRGA J001439.6+183503, SRGA J051313.5+662747 and SRGA J211149.5+722815 (\textsc{PL+APEC}).
+:::
+
+### Source classification
+
+Table [-@tbl-results-obs] lists optical redshifts and types for all AGN together with estimated X-ray luminosities. For SRGA J070636.4$+$​635109 and SRGA J052959.8$-$​340157 in sample 2 the original paper [@uskov2022] reported Sy1.8. The Sy1.9 classification in Table [-@tbl-results-obs] is more appropriate.
+
+We adopted standard optical criteria based on emission-line flux ratios [@oster; @veron] and widths.
+
+- Broad components of permitted lines such as the hydrogen Balmer series distinguish type 1 (Sy1) from type 2 (Sy2) Seyferts. Sy1 galaxies exhibit broad components, typically $\textrm{FWHM}> 2\times 10^3$ km s$^{-1}$. In Sy2 galaxies permitted and forbidden lines have comparable widths ($\textrm{FWHM}\lesssim 5\times 10^2$ km s$^{-1}$) [@oster].
+
+- Intermediate types reflect the relative strengths of the broad Balmer components. In Sy1.5 the broad and narrow \hb components have comparable intensities. Sy1.8 shows weak broad \hb, and Sy1.9 shows a weak broad component only in \ha.
+
+- Narrow-line Seyfert 1 galaxies (NLSy1) have relatively narrow broad Balmer components ($\textrm{FWHM}\lesssim 2000$ km s$^{-1}$) and strong Fe II pseudocontinuum emission.
+
+- For objects without broad lines we use the narrow-line ratios \niiha and \oiiihb on the Baldwin, Phillips and Terlevich (BPT) diagram [@bpt] to distinguish Seyferts from star-forming galaxies and LINERs. Seyferts typically have [O III]/H$\beta\gtrsim3$.
+
+Figure [-@fig-classification-bpt] shows our BPT diagram. Four sources lacked the narrow-line measurements needed for classification. Other evidence allowed us to assign Seyfert types to them.
+
+- In SRGA J224125.9+760343 we cannot reliably distinguish [N II]$\lambda$​6583, but the relatively broad \ha line ($\fwhm = 2300\pm100$ km s$^{-1}$) supports an NLSy1 classification.
+
+- SRGA J001439.6+183503 lacks [O III]$\lambda$​5007 and $\hb$. Its high 4–12 keV luminosity ($\sim 3 \times 10^{42}$ erg s$^{-1}$) and exclusively narrow \ha emission indicate Sy2.
+
+- In SRGA J002240.8+804348 narrow \ha and [N II]$\lambda$​6583 are difficult to separate, but broad \ha and \hb indicate Sy1.
+
+- For SRGA J201633.2+705525 the \ha region lies outside the spectral coverage. Broad \hb identifies it as Sy1.
+
+Most objects occupy the Seyfert region of the BPT diagram. A few have ambiguous line ratios.
+
+- SRGA J070636.4+635109 could be a low-luminosity AGN (LINER) or a Seyfert on the BPT diagram. Broad \ha, absent \hb and high X-ray luminosity ($\lx=6_{-2}^{+4} \times10^{44}$ erg s$^{-1}$) point to Sy1.9.
+
+- SRGA J235250.6$-$​170449 could be star-forming, composite or, at the edge of the confidence interval, a Seyfert. Broad \ha and \hb unambiguously identify it as Sy1.
+
+- SRGA J010742.9+574419 falls in the composite region, probably because narrow \ha and [N II]$\lambda$​6583 are difficult to separate. Broad \ha with $\fwhm=3750\pm 120$ km s$^{-1}$ supports Sy1.9.
+
+::: {#fig-classification-bpt layout-ncol="1"}
+
+![](figures/new_agn/BPT.png){fig-alt="BPT" group="fig-classification-bpt" loading="lazy"}
+
+BPT diagram [@bpt] for our AGN, plotted separately for the four Seyfert classes. Error bars give 1$\sigma$ confidence intervals for flux ratios. Arrows denote 2$\sigma$ lower limits. Classification boundaries are from [@kauff03] (solid), [@kewly01] (dotted) and [@scha07] (dashed).
+:::
+
+::: {#tbl-results-obs}
+
+```{=latex}
+\begin{tabular}{lccc}
+\toprule
+Object & Optical type & $z^1$ & $\log\lx$$^2$ \\
+\midrule
+\multicolumn{4}{c}{\sample{1}}\\
+SRGA\,J043209.6$+$354917 & Sy1     & $0.0506\pm 0.0010$    & $43.8_{-0.3}^{+0.2}$\\
+SRGA\,J045049.8$+$301449 & Sy1.9   & $0.03308\pm 0.00004$  & $43.4_{-0.3}^{+0.2}$\\
+SRGA\,J152102.3$+$320418 & Sy2     & $0.1143\pm 0.0003$    & $44.1_{-0.4}^{+0.2}$\\
+SRGA\,J200431.6$+$610211 & Sy2     & $0.05866\pm 0.00013$  & $43.6_{-0.3}^{+0.2}$\\
+SRGA\,J224125.9$+$760343 & NLSy1   & $0.2834\pm 0.0004$    & $44.9_{-0.6}^{+0.2}$\\
+SRGA\,J232446.8$+$440756 & Sy2     & $0.0462\pm 0.0002$    & $43.8_{-0.3}^{+0.2}$\\
+\hline
+\multicolumn{4}{c}{\sample{2}}\\
+SRGA\,J025234.3$+$431004       & Sy2   & $0.05123\pm 0.00024$ & $43.2_{-0.3}^{+0.5}$\\
+SRGA\,J062627.2$+$072734 & Sy1   & $0.04254\pm 0.00013$ & $43.0 \pm 0.7$$^{*}$ \\
+SRGA\,J070636.4$+$635109       & Sy1.9 & $0.01404\pm 0.00019$ & $42.0_{-0.2}^{+0.2}$\\
+SRGA\,J092021.6$+$860249       & Sy1   & $0.05286\pm 0.00013$ & $42.82_{-0.10}^{+0.08}$\\
+SRGA\,J195702.4$+$615036       & Sy1   & $0.05857\pm 0.00014$ & $43.28_{-0.08}^{+0.09}$\\
+SRGA\,J221913.2$+$362014       & Sy2   & $0.14667\pm 0.00003$ & $44.11_{-0.23}^{+0.19}$\\
+SRGA\,J223714.9$+$402939       & Sy1   & $0.05818\pm 0.00011$ & $43.52_{-0.15}^{+0.14}$\\
+SRGA\,J232037.8$+$482329       & Sy2   & $0.04197\pm 0.00017$ & $42.76_{-0.15}^{+0.13}$\\
+SRGA\,J235250.6$-$170449       & Sy1   & $0.05502\pm 0.00012$ & $43.64_{-0.14}^{+0.13}$\\
+SRGA\,J030838.1$-$552041 & Sy2   & 0.07791 & $43.8 \pm 0.3$$^*$ \\
+SRGA\,J052959.8$-$340157 & Sy1.9 & 0.07900 & $43.8 \pm 0.3$$^*$ \\
+SRGA\,J055053.7$-$621457 & Sy1   & 0.05875 & $43.0 \pm 0.3$$^*$ \\
+SRGA\,J060241.1$-$595152 & Sy2   & 0.10051 & $43.8 \pm 0.3$$^*$ \\
+SRGA\,J061322.9$-$290027 & Sy2   & 0.07051 & $44.1 \pm 0.16$$^*$ \\
+SRGA\,J063324.9$-$561424 & Sy2   & 0.04784 & $43.2 \pm 0.3$$^*$ \\
+SRGA\,J064421.5$-$662620 & Sy1   & 0.07843 & $42.9 \pm 0.6$$^*$ \\
+SRGA\,J072823.5$-$440823 & Sy1   & 0.08171 & $43.8 \pm 0.3$$^*$ \\
+\hline
+\multicolumn{4}{c}{\sample{3}}\\
+SRGAJ001439.6$+$183503 & Sy2   & $0.01800 \pm 0.00007$  & $42.5_{-0.2}^{+0.3}$\\
+SRGAJ002240.8$+$804348 & Sy1   & $0.11470  \pm 0.00130$ & $43.87_{-0.06}^{+0.07}$\\
+SRGAJ010742.9$+$574419 & Sy1.9 & $0.06992 \pm 0.00030$  & $43.03_{-0.18}^{+0.12}$\\
+SRGAJ021227.3$+$520953 & Sy1   & $0.23810 \pm 0.00011$  & $44.04_{-0.10}^{+0.08}$\\
+SRGAJ025208.4$+$482955 & Sy1.9 & $0.03366 \pm 0.00008$  & $42.62_{-0.12}^{+0.12}$\\
+SRGAJ045432.1$+$524003 & Sy1.9 & $0.03117 \pm 0.00012$  & $43.10_{-0.09}^{+0.08}$\\
+SRGAJ051313.5$+$662747 & Sy2   & $0.01479 \pm 0.00008$  & $42.05_{-0.13}^{+0.12}$\\
+SRGAJ110945.8$+$800815 & Sy2   & $0.18879 \pm 0.00031$  & $44.21_{-0.20}^{+0.18}$\\
+SRGAJ161251.4$-$052100 & Sy2   & $0.03055$              & $42.61_{-0.13}^{+0.12}$\\
+SRGAJ161943.7$-$132609 & Sy1.9 & $0.07891$              & $43.60_{-0.16}^{+0.14}$\\
+SRGAJ182109.8$+$765819 & Sy2   & $0.06310 \pm 0.00040$  & $43.16_{-0.13}^{+0.10}$\\
+SRGAJ193707.6$+$660816 & NLSy1 & $0.07136 \pm 0.00012$  & $42.96_{-0.04}^{+0.05}$\\
+SRGAJ200331.2$+$701332 & Sy1   & $0.09759 \pm 0.00002$  & $43.41_{-0.06}^{+0.06}$\\
+SRGAJ211149.5$+$722815 & Sy2   & $0.10611 \pm 0.00011$  & $43.46_{-0.10}^{+0.11}$\\
+\hline
+\multicolumn{4}{c}{\sample{4}}\\
+SRGAJ000132.9$+$240237 & Sy1.9 & $0.10478\pm0.00006$ & $43.7_{-0.7}^{+0.4}$\\
+SRGAJ001059.5$+$424341 & Sy1   & $0.14640\pm0.00009$ & $43.49_{-0.18}^{+0.11}$\\
+SRGAJ023800.1$+$193818 & Sy1   & $0.03350\pm0.00014$ & $42.10_{-0.14}^{+0.10}$\\
+SRGAJ025900.3$+$502958 & Sy1   & $0.09461\pm0.00013$ & $43.31_{-0.18}^{+0.19}$\\
+SRGAJ040335.6$+$472440 & Sy1   & $0.0967\pm0.0003$   & $43.58_{-0.20}^{+0.16}$\\
+SRGAJ165143.2$+$532539 & Sy1.9 & $0.02864\pm0.00004$ & $42.0_{-0.2}^{+0.2}$\\
+SRGAJ181749.5$+$234311 & Sy1.9 & $0.08134\pm0.00014$ & $43.7_{-0.2}^{+0.2}$\\
+SRGAJ191628.1$+$711619 & Sy1   & $0.09839\pm0.00017$ & $43.30_{-0.07}^{+0.07}$\\
+SRGAJ194412.5$-$243619 & Sy2   & $0.14021\pm0.00010$ & $44.45_{-0.18}^{+0.08}$\\
+SRGAJ195226.6$+$380011 & Sy1   & $0.07666\pm0.00007$ & $43.11_{-0.18}^{+0.12}$\\
+SRGAJ201633.2$+$705525 & Sy1   & $0.25791\pm0.00005$ & $43.91_{-0.17}^{+0.15}$\\
+\hline
+\end{tabular}
+```
+
+Properties of the active galactic nuclei
+:::
+
+::: {.notes}
+
+$^1$ Redshifts without quoted uncertainties come from 6dFGS.
+
+$^{2}$ Observed-frame 4–12 keV power-law luminosity corrected for Galactic and intrinsic absorption. We used the best-fitting \textsc{PL+APEC} or \textsc{PL+BB} model for soft excesses and \textsc{PL} otherwise (Table [-@tbl-sample-xray-params]). Errors give 90% confidence intervals excluding uncertainty in $z$.
+
+$^{*}$ For the western Galactic hemisphere, where the German consortium processes \ero data, we report observed-frame 4–12 keV luminosities without absorption correction, estimated from survey fluxes in the corresponding \art catalogs.
+
+:::
+
+### Black hole masses and accretion rates {#sec-ch1-masses}
+
+A single measurement of broad emission lines in type 1 AGN can yield a black hole mass estimate because these lines likely originate near the central black hole. The empirical relations use the virial theorem and are calibrated against more demanding reverberation mapping observations of individual AGN. For Sy1 and NLSy1 galaxies we used the luminosity and width of broad \ha. In SRGA J201633.2+705525, where \ha fell outside the spectral range, we used \hb. We excluded three Sy1 galaxies with only uncalibrated 6dF spectra, which cannot yield line luminosities.
+
+Our papers [@zaznobin2021; @uskov2022; @uskov2023; @uskov2024] did not give masses for every type 1 Seyfert, so we add the missing estimates here. For SRGA J224125.9+760343 the estimate in [@zaznobin2021] used H${\beta}$. Here we use the stronger broad H${\alpha}$ line.
+
+In our papers we neglected intrinsic extinction of broad \ha and \hb. Even type 1 AGN can contain appreciable dust along the line of sight. We therefore correct for extinction using the broad-line Balmer decrement (\ha/\hb), a standard reddening coefficient of $R_V=3.1$ and the extinction curve from [@cardelli1989].
+We use $A_V = 7.202 [\log(\textrm{H}\alpha/\textrm{H}\beta) - \log 3.06]$. The value 3.06 is typical of AGN with low intrinsic extinction and blue spectra [@dong2008]. The corresponding line extinctions are $A(\ha)=0.817 A_V$ and $A(\hb) = 1.165  A_V$. Table [-@tbl-masses] lists the measured decrements. Several \ha/\hb ratios of $\approx 2$ cannot be explained by standard recombination theory and probably reflect systematic errors in separating broad and narrow components. We applied the extinction correction only to the seven objects with \ha/\hb $>4.0$.
+
+We used the empirical mass relation for broad \ha (equation 6 in [@green2005]),
+
+$$
+M_\textrm{BH} = (2.0^{+0.4}_{-0.3}) \times 10^6 
+\left (\frac{L_{H\alpha}}{10^{42}\, \text{erg s}^{-1}}\right )^{0.55\pm0.02} \left (\frac{FWHM_{H\alpha}}{10^3\, \text{km s}^{-1}}\right )^{2.06\pm0.06} M_\odot\
+$$ {#eq-sec-ch1-6}
+
+or the corresponding relation for broad \hb (equation 7 in [@green2005]),
+
+$$
+M_\textrm{BH} = (3.6\pm0.2)\times 10^6 \left (
+  \frac{L_{H\beta}}{10^{42}\, \text{erg s}^{-1}}\right 
+  )^{0.55\pm0.02} 
+  \left (\frac{{FWHM}_{H\beta}}{10^3\, \text{km s}^{-1}}\right 
+  )^{2} M_\odot.
+$$ {#eq-mbh-hb}
+
+Table [-@tbl-masses] lists the resulting masses.
+
+::: {#tbl-masses}
+
+```{=latex}
+\begin{tabular}{lcccc}
+\toprule
+\art\ source & $\left(\frac{F(\ha)}{F(\hb)}\right)_\textrm{obs}$ & Black hole mass, $10^8 M_\odot$ & $\lbol$, $10^{44}$ erg s$^{-1}$ & $\lambda_\textrm{Edd}$\\
+\midrule
+\multicolumn{5}{c}{\sample{1}}\\
+SRGAJ043209.6+354917 & $3.5\pm0.8$ & $1.1\pm0.2$ & $10_{-3}^{+3}$ & $0.06_{-0.02}^{+0.02}$\\
+SRGAJ224125.9+760343 & $3.13\pm0.08$ & $0.33\pm0.07$ & $124_{-71}^{+39}$ & $2.6_{-1.6}^{+1.0}$\\
+\multicolumn{5}{c}{\sample{2}}\\
+SRGAJ062627.2+072734 & $4.3\pm0.3$ & $0.81\pm0.18$ & $1.5_{-0.9}^{+2.5}$ & $0.013_{-0.008}^{+0.021}$ \\
+SRGAJ092021.6+860249 & $2.3\pm0.4$ & $0.042\pm0.009$ & $1.17_{-0.15}^{+0.14}$ & $0.19_{-0.05}^{+0.05}$\\
+SRGAJ195702.4+615036 & $6.6\pm1.1$ & $0.9\pm0.3$ & $2.7_{-0.3}^{+0.3}$ & $0.022_{-0.008}^{+0.008}$\\
+SRGAJ223714.9+402939 & $2.1\pm0.2$ & $3.5\pm0.9$ & $4.7_{-0.9}^{+1.0}$ & $0.009_{-0.003}^{+0.003}$\\
+SRGAJ235250.6-170449 & $5.3\pm0.2$ & $7.2\pm1.7$ & $5.3_{-1.0}^{+1.1}$ & $0.0050_{-0.0015}^{+0.0016}$\\
+\multicolumn{5}{c}{\sample{3}}\\
+SRGAJ002240.8+804348 & $3.62\pm0.18$ & $2.6\pm0.6$ & $11.6_{-1.0}^{+1.2}$ & $0.030_{-0.007}^{+0.007}$\\
+SRGAJ021227.3+520953 & $6.8\pm0.4$ & $3.8\pm0.9$ & $18_{-2}^{+2}$ & $0.032_{-0.008}^{+0.008}$\\
+SRGAJ193707.6+660816 & $3.91\pm0.19$ & $0.12\pm0.02$ & $1.70_{-0.10}^{+0.11}$ & $0.099_{-0.019}^{+0.020}$\\
+SRGAJ200331.2+701332 & $3.5\pm0.4$ & $2.3\pm0.5$ & $4.1_{-0.3}^{+0.4}$ & $0.013_{-0.003}^{+0.003}$\\
+\multicolumn{5}{c}{\sample{4}}\\
+SRGAJ001059.5+424341 & $4.6\pm0.2$ & $2.5\pm0.6$ & $5.5_{-1.2}^{+0.9}$ & $0.015_{-0.005}^{+0.004}$\\
+SRGAJ023800.1+193818 & $3.4\pm0.5$ & $0.047\pm0.010$ & $0.23_{-0.04}^{+0.04}$ & $0.034_{-0.009}^{+0.009}$\\
+SRGAJ025900.3+502958 & $4.4\pm0.3$ & $1.1\pm0.2$ & $3.6_{-0.8}^{+1.1}$ & $0.022_{-0.007}^{+0.008}$\\
+SRGAJ040335.6+472440 & $2.2\pm0.2$ & $0.28\pm0.06$ & $5.8_{-1.5}^{+1.4}$ & $0.14_{-0.05}^{+0.05}$\\
+SRGAJ191628.1+711619 & $4.0\pm0.3$ & $1.0\pm0.2$ & $3.3_{-0.3}^{+0.3}$ & $0.022_{-0.005}^{+0.005}$\\
+SRGAJ195226.6+380011 & $6.9\pm0.5$ & $0.44\pm0.10$ & $2.3_{-0.5}^{+0.4}$ & $0.036_{-0.011}^{+0.010}$\\
+SRGAJ201633.2+705525$^*$ & $-$           & $1.35\pm0.19$    & $13_{-3}^{+3}$         & $0.064_{-0.016}^{+0.018}$\\
+\bottomrule
+\end{tabular}
+```
+
+Black hole masses, bolometric luminosities and Eddington ratios in type 1 Seyfert galaxies
+:::
+
+::: {.notes}
+
+Confidence intervals are at 68%.
+
+$^*$ We used \hb for this source and \ha for all others.
+
+:::
+
+Given $M_\textrm{BH}$ and bolometric luminosity $L_\textrm{bol}$, we estimate the ratio of the accretion rate to the critical rate at which the Eddington luminosity is reached, $\lambda_\textrm{Edd}$. Including helium gives $\ledd \approx 1.5\times10^{38}(M/M_\odot)$ erg s$^{-1}$. Absorption-corrected X-ray luminosity is a useful proxy for bolometric luminosity. For type 1 AGN we adopted the 2–10 keV bolometric correction from [@sazonov2012], $L_\textrm{bol}/\lx\sim 11$. We converted observed-frame 4–12 keV luminosities from Table [-@tbl-results-obs] to rest-frame 2–10 keV using a power law with the best-fitting slope $\Gamma$ for each object (Table [-@tbl-sample-xray-params]). Table [-@tbl-masses] gives $L_\textrm{bol}$ and $\lambda_\textrm{Edd}$.
+
+Using Table [-@tbl-masses] we plotted black hole mass against Eddington ratio (Fig. [-@fig-mbh-ledd]). Masses span $\sim 5\times 10^6$ to $\sim 7\times 10^8 M_{\odot}$. For most objects $\lambda_\textrm{Edd}$ ranges from $\sim 0.5$% to $\sim 20$%, typical of Seyfert galaxies (e.g., [@prokhorenko21; @ananna2022]). The exception is the NLSy1 galaxy SRGA J224125.9+760343 with $\lbol\sim \ledd$, consistent with the view that narrow-line Seyfert 1 galaxies accrete near the critical rate [@mathur2000]. The other NLSy1, SRGA J193707.6+660816, has $\lambda_\textrm{Edd}\sim 0.1$. Its Balmer widths ($\textrm{FWHM}\approx 2200$–2400 km s$^{-1}$) place it near the NLSy1/Sy1 boundary. Besides the quoted statistical errors, empirical mass relations and bolometric corrections introduce substantial systematic uncertainties.
+
+::: {#fig-mbh-ledd layout-ncol="1"}
+
+![](figures/new_agn/mbh_ledd.png){fig-alt="mbh_ledd" group="fig-mbh-ledd" loading="lazy"}
+
+Black hole mass versus Eddington ratio (Table [-@tbl-masses]) for type 1 AGN (Sy1 and NLSy1).
+:::
+
+### X-ray continuum slope and intrinsic absorption
+
+Using the fitted X-ray parameters (Table [-@tbl-sample-xray-params]), we plotted the photon index $\Gamma$ against the intrinsic absorbing column $\nh$ (Fig. [-@fig-nh-gamma]).
+
+Figure [-@fig-nh-gamma] shows 39 sources. Several exhibit a soft excess
+below $\sim1$ keV. For these objects $\Gamma$ and $\nh$ come from the appropriate two-component model, \textsc{PL + APEC} or \textsc{PL + BB}.
+
+The slopes cluster around the typical AGN value $\Gamma\approx 1.8$, consistent with [@trakhtenbrot17]. The NLSy1 galaxy SRGA J193707.6+660816 stands out with a much steeper slope, $\Gamma=2.33\pm 0.10$, common among NLSy1 galaxies [@brandt1997; @leighly1999].
+
+The distribution of $\nh$ (Fig. [-@fig-nh-gamma]) agrees with the optical types. Most Sy1.9 and Sy2 galaxies have substantial intrinsic absorption, $\nh > 10^{22}$ cm$^{-2}$. SRGA J232446.8$+$​440756 (Sy2) and SRGA J000132.9$+$​240237 (Sy1.9) may be Compton-thick ($\nh > 10^{24}$ cm$^{-2}$). Deeper broadband X-ray observations are needed to constrain $\nh$ reliably in these sources. All Sy1 and NLSy1 objects show weak or undetected intrinsic absorption, $\nh < 10^{21.5}$ cm$^{-2}$.
+
+::: {#fig-nh-gamma layout-ncol="1"}
+
+![](figures/new_agn/nh_gamma.png){fig-alt="nh_gamma" group="fig-nh-gamma" loading="lazy"}
+
+Power-law slope versus intrinsic absorbing column for the best-fitting X-ray model (Table [-@tbl-sample-xray-params]), shown separately for each Seyfert class. Open squares mark sample 1 sources with fixed $\Gamma=1.8$. Errors and upper limits are at 90% confidence. For SRGA J000132.9$+$​240237 (Sy1.9), whose spectrum is consistent with reflection, we show the likely limit $\nh > 10^{24}$ cm$^{-2}$ assuming $\Gamma=1.8$.
+:::
+
+### Multiwavelength properties
+
+::: {#tbl-multiwave}
+
+```{=latex}
+\begin{tabular}{lccc}
+\toprule
+\art\ source & Counterpart & $W1-W2$ & Radio, mJy \\
+\midrule
+\hline
+\multicolumn{4}{c}{\sample{1}}  \\
+SRGA\,J043209.6$+$354917 & 2MASX~J04320796\!+\!3549287\quad  WISEA\,J043207.95+354928.8 \quad  VLASS1QLCIR\,J043207.89+354929.0 & $0.68\pm0.03$ & $2.5\pm0.4$ (2--4\,GHz) \\
+SRGA\,J045049.8$+$301449 & LEDA 1896296\quad  WISEA J045048.00+301502.8\quad  VLASS1QLCIR\,J045047.99+301503.0 & $0.38\pm0.03$ & $3.1\pm0.3$ (2--4\,GHz) \\
+SRGA\,J152102.3$+$320418 & WISEA\,J152101.83+320414.6 \quad  VLASS1QLCIR\,J152101.85+320414.4 & $1.20\pm0.03$ & $1.3\pm0.3$ (2--4\,GHz) \\
+SRGA\,J200431.6$+$610211 & 2MASX\,J20043237+6102311 \quad  WISEA\,J200432.40+610230.8 & $0.89\pm0.03$ & \\
+SRGA\,J224125.9$+$760343 & WISEA\,J224125.79+760353.8 & $0.96\pm0.04$ & \\
+SRGA\,J232446.8$+$440756 & 2MASX\,J23244834+4407564\quad  WISEA\,J232448.36+440756.5 \quad  VLASS1QLCIR\,J232448.35+440756.6 & $0.84\pm0.03$ & $2.5\pm0.3$ (2--4\,GHz) \\
+\hline
+\multicolumn{4}{c}{\sample{2}}  \\
+SRGA\,J025234.3$+$431004 & LEDA\,90641 \quad  VLASS1QLCIR\,J025233.99+431003.0 & $0.77\pm0.03$ & $2.8\pm0.3$ (2--4\,GHz) \\
+SRGA\,J062627.2$+$072734 & LEDA\,136513 & $0.85\pm0.03$ & \\
+SRGA\,J070636.4$+$635109 & UGC~3660,\quad  VLASS1QLCIR\,J025233.99+431003. & $0.23\pm0.03$ & $1.0\pm0.3$ (2--4\,GHz) \\
+SRGA\,J092021.6$+$860249 & LEDA~2790304,\quad  VLASS1QLCIR\,J091954.62+860304.0 & $0.64\pm0.03$ & $4.9\pm0.2$ (2--4\,GHz) \\
+SRGA\,J195702.4$+$615036 & LEDA~2625686 & $0.65\pm0.03$ & \\
+SRGA\,J221913.2$+$362014 & WISEA\,J221914.50+362010.5\quad  VLASS1QLCIR\,J221914.46+362010.4 & $1.20\pm0.03$ & $1.4\pm0.2$ (2--4\,GHz) \\
+SRGA\,J223714.9$+$402939 & LEDA~5060459 \quad  NVSS\,223716+402936 & $0.73\pm0.03$ & $3.4\pm0.5$ (1.4\,GHz) \\
+SRGA\,J232037.8$+$482329 & LEDA~2316409,\quad  VLASS1QLCIR\,J232039.34+482326.3 & $0.32\pm0.03$ & $4.0\pm0.3$ (2--4\,GHz) \\
+SRGA\,J235250.6$-$170449 & 2MASS\,J23525142-1704372\quad  RACS-DR1\,J235251.3-170435 & $0.54\pm0.03$ & $3.0\pm0.7$ (850\,MHz)\\
+SRGA\,J030838.1$-$552041 & LEDA\,410289\quad  RACS-DR1\,J030838.3-552037 & $0.45\pm0.04$ & $4.5\pm0.4$ (850\,MHz)\\
+SRGA\,J052959.8$-$340157 & LEDA\,668116 \quad  VLASS1QLCIR\,J052959.21-340157.4 & $0.53\pm0.03$ & $11.7\pm0.4$ (2--4\,GHz) \\
+SRGA\,J055053.7$-$621457 & LEDA\,178653 \quad  RACS-DR1\,J055053.2-621454 & $0.76\pm0.03$ & $1.7\pm0.5$ (850\,MHz)\\
+SRGA\,J060241.1$-$595152 & LEDA\,178859 \quad  RACS-DR1\,J060240.7-595153 & $0.68\pm0.03$ & $3.8\pm0.8$ (850\,MHz) \\
+SRGA\,J061322.9$-$290027 & LEDA\,734640 \quad  VLASS1QLCIR\,J061324.28-290023.1 & $0.68\pm0.03$ & $8.5\pm0.3$ (2--4\,GHz) \\
+SRGA\,J063324.9$-$561424 & LEDA\,148903\quad  RACS-DR1\,J063326.5-561420 & $0.96\pm0.04$  & $16.1\pm0.4$ \\
+SRGA\,J064421.5$-$662620 & 2MASS\,J06442187-6626199\quad  RACS-DR1\,J064421.8-662620 & $0.84\pm0.03$ & $2.8\pm0.5$  \\
+SRGA\,J072823.5$-$440823 & 2MASS\,J07282338–4408241\quad  RACS-DR1\,J072823.7-440827 & $0.88\pm0.03$ & $3.5\pm0.5$ \\
+\hline
+\multicolumn{4}{c}{\sample{3}}  \\
+SRGA\,J001439.6$+$183503 & NGC\,52,\quad  VLASS1QLCIR\,J001440.13+183456.0 & $0.26\pm0.03$ & $3.8\pm0.4$ (2--4\,GHz) \\
+SRGA\,J002240.8$+$804348 & WISEA\,J002243.69+804346.1 & $0.61\pm0.03$ & \\
+SRGA\,J010742.9$+$574419 & WISEA\,J010743.11+574417.7 & $0.79\pm0.03$   \\
+SRGA\,J021227.3$+$520953 & 2MASS\,J02122646+5209533 & $0.89\pm0.03$    &  \\
+SRGA\,J025208.4$+$482955 & WISEA\,J025209.64+482959.4 & $0.71\pm0.03$    &  \\
+SRGA\,J045432.1$+$524003 & LEDA\,16297,\quad  VLASS1QLCIR\,J045431.78+524006.4 & $0.39\pm0.03$     & $4.2\pm0.3$ (2--4\,GHz) \\
+SRGA\,J051313.5$+$662747 & 2MASX\,J05131637+6627498,\quad  VLASS1QLCIR\,J051316.35+662750.2 & $0.50\pm0.03$     & $1.6\pm0.3$ (2--4\,GHz) \\
+SRGA\,J110945.8$+$800815 & WISEA\,J110943.77+800805.6,\quad  VLASS1QLCIR\,J110944.18+800804.9 & $0.76\pm0.04$     & $10.8\pm0.5$ (2--4\,GHz) \\
+SRGA\,J161251.4$-$052100 & LEDA\,3097794 & $0.78\pm0.03$    &  \\
+SRGA\,J161943.7$-$132609 & 2MASX\,J16194407-1326166\quad  RACS-DR1\,J161943.9-132610 & $0.81\pm0.03$     & $5.3\pm1.3$ \\
+SRGA\,J182109.8$+$765819 & LEDA\,2772547,\quad  VLASS1QLCIR\,J182111.52+765816.6 & $0.91\pm0.03$   & $1.1\pm0.3$  (2--4\,GHz) \\
+SRGA\,J193707.6$+$660816 & 2MASS\,J19370820+6608213,\quad  NVSS\,J193710+660830 & $0.64\pm0.03$     & $15.0\pm1.0$ (1.4\,GHz)\\
+SRGA\,J200331.2$+$701332 & 2MASS\,J20033397+7013369 & $0.89\pm0.03$     &  \\
+SRGA\,J211149.5$+$722815 & WISEA\,J211151.78+722816.4,\quad  VLASS1QLCIR\,J211151.87+722816.4 & $1.08\pm0.03$    & $2.4\pm0.3$ (2--4\,GHz) \\
+\hline
+\multicolumn{4}{c}{\sample{4}} \\
+SRGA\,J000132.9$+$240237 & 2MASX\,J00013232+2402304,\quad  VLASS1QLCIR\,J000132.25+240231.4 & $0.86\pm0.03$ & $224\pm3$ (2--4\,GHz)  \\
+SRGA\,J001059.5$+$424341 & WISEA\,J001059.72+424352.8 & $0.71\pm 0.05$ & \\
+SRGA\,J023800.1$+$193818 & 2MASS\,J02375999+1938118 &  $0.11\pm 0.03$ & \\
+SRGA\,J025900.3$+$502958 & LEDA\,2374943,\quad  VLASS1QLCIR\,J025900.99+503014.6 & $0.79\pm0.03$ & $1.6\pm0.3$ (2--4\,GHz)\\
+SRGA\,J040335.6$+$472440 & 2MASS\,J04033641+4724383 &  $0.94\pm 0.03$  & \\
+SRGA\,J165143.2$+$532539 & SBS\,1650+535,\quad  VLASS1QLCIR\,J165143.74+532539.7 &  $0.75\pm0.03$ & $2.9\pm0.4$ (2--4\,GHz) \\
+SRGA\,J181749.5$+$234311 & LEDA\,1692433,\quad  VLASS1QLCIR\,J181748.99+234312.8 &  $0.65\pm 0.03$ & $5.7\pm0.4$ (2--4\,GHz) \\
+SRGA\,J191628.1$+$711619 & WISEA\,J191629.25+711616.4 & $0.59\pm0.03$ & \\
+SRGA\,J194412.5$-$243619 & 2MASX\,J19441243-2436217,\quad  VLASS1QLCIR\,J194412.41-243620.8 & $1.06\pm0.03$ & $ 3.0\pm 0.3$ (1.4\,GHz)\\
+SRGA\,J195226.6$+$380011 & 2MASS\,J19522509+3800269 &  $0.88\pm 0.03$ & \\
+SRGA\,J201633.2$+$705525 & WISEA\,J201632.61+705527.2 \quad  VLASS1QLCIR\,J201627.08+705531.8 & $1.04\pm 0.03$ & $1.3\pm0.4$ (2--4\,GHz) \\
+\end{tabular}
+```
+
+Multiwavelength properties of active galactic nuclei
+:::
+
+::: {.notes}
+
+$^1$ Optical, infrared or radio counterpart.
+$^2$ Infrared color.
+$^3$ Flux density at the frequency in parentheses for detections in VLASS, NVSS or RACS.
+
+:::
+
+Table [-@tbl-multiwave] gives optical, infrared and radio properties. These include the counterpart designation with coordinates from VizieR^[<https://vizier.cds.unistra.fr/>], the mid-infrared color $W1-W2$ from the AllWISE catalog [@allwisecat] of the WISE mission [@wright2010] and radio flux densities from VLASS [@{2020PASP..132c5001L}], NVSS [@{1998AJ....115.1693C}] and RACS [@{2021PASA...38...58H}]. The surveys operate at 2–4 GHz, 1.4 GHz and 887.5 MHz, respectively. VLASS and NVSS cover $\delta > -40^\circ$ and RACS covers $-80^\circ \le \delta \le +30^\circ$. At least one survey covers each target.
+
+Table [-@tbl-multiwave] differs slightly from the radio identifications in our papers on samples 1–4, which used NVSS for some sources and VLASS for others without southern surveys. For consistency we now favor VLASS where available and RACS for southern targets. SRGA J223714.9+402939 appears only in NVSS of the two northern surveys, and the VLASS entry for SRGA J193707.6+660816 lacks a flux density. We use NVSS for both in Table [-@tbl-multiwave]. Two objects at $\delta > -40^\circ$ (SRGA J235250.6-170449 and SRGA J161943.7-132609) appear in RACS alone. We did not estimate upper limits for nondetections because sensitivity depends on sky position and observing epoch in a complex way.
+
+A standard AGN selection criterion uses mid-infrared color $W1-W2$ from Vega magnitudes in $W1$ ($3.4\mu$m) and $W2$ ($4.6\mu$m). A reliable threshold for luminous Seyfert galaxies and quasars is $W1-W2>0.5\div 0.8$ [@stern2012]. Hot dust ($T\lesssim 1500$ K) in the surrounding torus intercepts and reradiates much of the optical and ultraviolet disk emission and soft coronal X-rays. Lower-luminosity AGN can be bluer, mainly because of host starlight, and may fall below the threshold.
+
+::: {#fig-lx-w1w2 layout-ncol="1"}
+
+![](figures/new_agn/lx_w1w2.png){fig-alt="lx_w1w2" group="fig-lx-w1w2" loading="lazy"}
+
+Infrared color $W1-W2$ versus X-ray luminosity. Error bars give 90% confidence intervals.
+:::
+
+All but six objects have $W1-W2>0.5$.
+
+Figure [-@fig-lx-w1w2] shows a positive correlation between X-ray luminosity, a good proxy for bolometric luminosity, and infrared color $W1-W2$. As $\lx$ increases, objects become redder, likely because the torus contributes a growing fraction of the infrared emission relative to the host.
+
+Radio emission is detected in 32 of 48 objects (67%) covered by NVSS, VLASS and RACS. SRGA J000132.9+240237 is particularly bright ($F_\nu\approx 224$ mJy at 3 GHz) and may also be Compton-thick. Figure [-@fig-lrad-lx] compares X-ray and radio luminosities. We converted flux densities in Table [-@tbl-multiwave] to 3 GHz assuming a power law $S_\nu \sim \nu^\alpha$ with a typical AGN index $\alpha=-0.7$ [@2017MNRAS.469.3468C]. Most radio detections have $L_\textrm{radio}/L_\textrm{x}=10^{-6} \div 10^{-4}$, where $L_\textrm{radio}\equiv \nu L_\nu$ at 3 GHz and $L_\textrm{x}$ is the 4–12 keV luminosity. SRGA J000132.9+240237 again stands out with $L_\textrm{radio}/L_\textrm{x}= 4_{-2}^{+3} \times10^{-3}$, warranting classification as radio-loud.
+
+::: {#fig-lrad-lx layout-ncol="1"}
+
+![](figures/new_agn/lrad_lx.png){fig-alt="lrad_lx" group="fig-lrad-lx" loading="lazy"}
+
+X-ray versus radio luminosity. Error bars give 90% confidence intervals.
+:::
+
+## Conclusions
+
+Observations with 1.5 m class optical telescopes (\azt and \rtt) and archival 6dF and SDSS spectra identified 48 AGN detected at 4–12 keV by the Mikhail Pavlinsky \art telescope aboard \srg in the 2019–2022 all-sky survey. Fifteen were new X-ray sources. Other observatories had detected the remaining 33, but their nature was unknown or poorly understood. All are relatively nearby Seyfert galaxies at $z=0.014$–0.283, comprising 19 Sy1, 17 Sy2, 10 Sy1.9 and 2 NLSy1 galaxies.
+
+Most of these sources (42) appear in the official \ass{5} catalog covering four full scans and 40% of the fifth. At publication [@sazonov2024], 1463 of 1545 sources (about 95%) had at least provisional identifications and classifications. AGN formed the largest group (911). The optical identifications reported here helped achieve this unusually high completeness. We continue observations and data reduction with the goal of 100% completeness in \ass{5}. We expect the effort to grow when the eight-scan \srg/\art catalog appears, provisionally in 2026, with $\sim 3000$ objects. Longer exposures increase sensitivity, raising both the number and the fraction of previously unknown faint sources.
+
+The ultimate aim is a statistically complete multiwavelength database for population studies of AGN and other objects. X-ray spectroscopy of \art AGN is equally important for this purpose.
+
+We analyzed 39 AGN spectra from the 0.2–8.0 keV \ero survey of the eastern Galactic hemisphere, obtained at nearly the same time as the \art detections. For some sources joint fits with \art extended coverage to 20 keV. We characterized each spectrum by continuum slope, intrinsic absorption and absorption-corrected flux.
+
+The 4–12 keV luminosities range from $\sim 10^{42}$ to $\sim 10^{45}$ erg s$^{-1}$, typical of AGN at $z\lesssim 0.3$ (e.g., [@ueda14; @sazonov15]). Most slopes lie near the canonical non-blazar AGN value $\Gamma = 1.8$, as in the large hard X-ray selected \swift/BAT sample [@ricci2017].
+
+Fifteen objects show significant intrinsic absorption of $\nh> 10^{22}$ cm$^{-2}$ accounting for uncertainties, including five above $10^{23}$ cm$^{-2}$. SRGA J000132.9+240237 has an unusually hard absorbed power-law fit with $\Gamma<0.5$, likely indicating reflection from the torus and a line-of-sight column possibly exceeding $10^{24}$ cm$^{-2}$. The \srg survey data cannot constrain the column reliably. This radio-loud source is a high priority for deeper observations. A recent long \art pointing awaits analysis.
+
+Another particularly interesting \srg/\art discovery we identified is the heavily obscured radio-loud quasar SRGA J2306+1556. We devote the next chapter to this much more detailed study, published separately from samples 1–4.
+
+For 18 type 1 Seyferts we estimated black hole masses from broad Balmer lines using empirical relations. Bolometric luminosities inferred from X-rays allowed us to estimate accretion rates in terms of Eddington ratios. Masses span $\sim 5\times10^6 M_\odot$ to $\sim 7\times10^8 M_\odot$ and $\lambda_\textrm{Edd}$ ranges from $\sim 0.5$% to $\sim 20\%$ except for the NLSy1 SRGA J224125.9+760343, with $\lbol\sim \ledd$. This supports the common view that narrow-line Seyfert 1 galaxies accrete near the critical rate [@mathur2000].
+
+This sample represents only a small fraction of \art AGN and cannot support conclusions about the entire nearby AGN population. So far, \art discoveries have chiefly been moderately absorbed AGN ($\nh\sim 10^{22}$–$10^{23}$ cm$^{-2}$). Earlier soft X-ray surveys, especially ROSAT, had already found most less absorbed AGN, while hard X-ray surveys with INTEGRAL/IBIS and Swift/BAT had found most more heavily absorbed objects. As the ongoing survey accumulates exposure, future \art catalogs should reveal more new AGN across the full range of $\nh$.

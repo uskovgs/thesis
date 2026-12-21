@@ -1,0 +1,52 @@
+project:
+  type: book
+  post-render:
+    - python3 scripts/render_english.py
+
+book:
+  title: "Отождествление и многоволновое исследование активных ядер галактик, обнаруженных телескопом ART-XC орбитальной рентгеновской обсерватории Спектр-РГ"
+  author:
+    - name: Усков Григорий Сергеевич
+      orcid: "0000-0002-0274-1350"
+      affiliation: ИКИ РАН
+  sidebar:
+    title: "Отождествление и многоволновое исследование активных ядер галактик, обнаруженных телескопом ART-XC орбитальной рентгеновской обсерватории Спектр-РГ"
+  chapters:
+    - href: index.qmd
+      text: "О диссертации"
+    - introduction.qmd
+    - href: part1.qmd
+      text: "Отождествление и свойства АЯГ"
+    - href: part2.qmd
+      text: "Квазар SRGA J2306+1556"
+    - href: part3.qmd
+      text: "Квазар PG 1634+706"
+    - conclusion.qmd
+    - references.qmd
+  appendices:
+    - appendix.qmd
+
+lang: ru
+language:
+  title-block-affiliation-single: "Организация"
+bibliography: references-fixed.bib
+csl: csl/ieee.csl
+link-citations: true
+filters:
+  - filters/latex.lua
+format:
+  html:
+    theme:
+      light: litera
+      dark: [litera, common/litera-dark.scss]
+    grid:
+      sidebar-width: 290px
+      body-width: 810px
+    css: styles.css
+    include-after-body:
+      - common/theme.html
+      - common/galleries.html
+    html-math-method: mathml
+    toc-depth: 4
+    number-depth: 4
+    lightbox: auto

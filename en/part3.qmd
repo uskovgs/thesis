@@ -1,0 +1,436 @@
+# X-ray properties of the luminous quasar PG 1634+706 at z = 1.337 from SRG and XMM-Newton observations {#sec-ch3}
+
+[Russian PDF · p. 138](latex_src/dissertation.pdf#page=138){.pdf-page target="_blank" rel="noopener"}
+
+{{< include common/preamble.qmd >}}
+
+*This chapter is based on [paper 4](https://www.srg.cosmos.ru/uploads/publications/298c711c34c63b9e32a56f47c86cce59.pdf) in the list of publications related to the dissertation.*
+
+## Introduction {#sec-ch3-sec1}
+
+Active galactic nuclei emit across the electromagnetic spectrum from radio waves to gamma rays. Their primary X-rays are thought to originate in a hot, optically thin plasma layer (the corona) above the accretion disk. Repeated scattering by energetic electrons boosts ultraviolet disk photons to X-ray energies. In addition to this primary continuum, the spectrum usually contains a component produced by reflection from the disk surface and the surrounding dusty torus (see the review [@malizia2020]). X-rays can account for $\sim10$% of the bolometric luminosity [@elvis1994; @sazonov2004; @vasudevan2007; @shang2011; @sazonov2012], making X-ray observations a key probe of accretion onto supermassive black holes.
+
+Space observatories have provided detailed X-ray spectra of many Seyfert galaxies, relatively low-luminosity AGN ($\lx\lesssim10^{44}$ erg/s at 2–10 keV) at redshifts up to $\sim 0.1$ [@derosa2012; @ricci2017]. They typically harbor relatively low-mass black holes ($\mbh\lesssim10^9 M_\odot$) accreting at moderate rates below 10% of the Eddington limit [@khorunzhev2012; @prokhorenko2021; @ananna2022].
+Both black hole mass and accretion rate affect the disk and corona [@shakura1973]. We therefore need to study AGN with larger black holes or higher Eddington ratios alongside Seyferts. Narrow-line Seyfert 1 galaxies are of particular interest. Their relatively low-mass black holes often accrete near the critical rate, and their X-ray spectra tend to be soft [@jin2012].
+
+::: {#fig-sdss layout-ncol="1"}
+
+![](figures/pg1634/sdss.png){fig-alt="sdss" group="fig-sdss" loading="lazy"}
+
+Redshift versus absolute magnitude $M_i$ (K-corrected to $z=2$) for \pg (red) and quasars from SDSS Data Release 16 (DR16v4, black points, [@lyke2020]). We adopt $M_i=-30.65$ for \pg, calculated using equation (4) in [@richards2006] and the monochromatic luminosity at 2500 Å from table 2 of [@shemmer2014]. The SDSS spectroscopic survey did not cover this field, so DR16v4 does not include \pg.
+:::
+
+Extremely luminous quasars ($\lx\gtrsim10^{46}$ erg s$^{-1}$) are particularly interesting because their black holes, with masses $\mbh\gtrsim10^9 M_\odot$, probably accrete near the Eddington limit. Such sources are exceptionally rare. Even the nearest lie at large cosmological distances, making X-ray spectroscopy difficult. One example, \pg, stands out for its moderate redshift of $z=1.337$ [@neeleman2016] (Fig. [-@fig-sdss]). Its ultraviolet excess led to its inclusion in the Palomar–Green catalog [@green1986]. The \einstein observatory first detected its X-rays [@tananbaum1986]. Numerous pointed observations with different instruments have since allowed detailed studies of its spectrum and variability. Current estimates place \pg among the most powerful sources, with X-ray luminosity $\lx\sim10^{46}$ erg s$^{-1}$ and bolometric luminosity $\sim10^{48}$ erg s$^{-1}$ [@shemmer2014].^[The luminosity at 2500 Å reported in [@shemmer2014] is $\lambda L_{\lambda,2500}\sim3\times10^{47}$ erg s$^{-1}$. The typical bolometric correction for quasars is $\sim3$ [@krawczyk2013].] The H$\beta$ line width and luminosity imply a central black hole mass of $\sim10^{10} M_\odot$ and near-Eddington accretion [@kelly2008].
+
+In autumn 2019 a coordinated campaign observed \pg with three X-ray instruments, \ero and the Mikhail Pavlinsky \art telescope aboard \srg, and the EPN camera aboard \xmm [@jansen2001]. Several \srg visits took place during calibration and performance verification on the spacecraft’s journey to the Sun–Earth L2 region (July–December 2019). The \xmm visits nearly coincided with the \srg observations. These combined data allowed us to measure the X-ray spectrum precisely and assess variability. We present the main results below.
+
+As in previous chapters, we adopt a $\Lambda$CDM cosmology with $H_0 = 70$ km/s/Mpc and $\Omega_\Lambda = 0.7$.
+
+::: {#tbl-obs-2019}
+
+```{=latex}
+\begin{tabular}{llll}
+\toprule
+Observing interval & Observatory & Telescopes and instruments & Exposure, ks\\
+\midrule
+2019-09-29 21:38 -- 09-30 13:05 & \srg\ & \art, eROSITA (TM6) & 48.3, 55.0  \\
+2019-10-20 14:42 -- 10-21 01:52 & \srg\ & \art, \ero\ (TM1-7) & 37.7, 39.0 \\
+2019-10-25 18:02 -- 10-26 00:58 & \xmm\ & EPIC-PN & 14.4\\
+2019-11-23 09:11 -- 20:18 & \srg\ & \art, \ero\ (TM1-7) & 37.0, 38.3\\
+2019-11-24 14:38 -- 19:54 & \xmm\ & EPIC-PN & 12.7\\
+2019-11-26 07:05 -- 18:14 & \srg\ & \ero (TM1-7) & 39.8\\
+2019-11-26 14:32 -- 22:19 & \xmm\ & EPIC-PN & 17.3\\
+\bottomrule
+\end{tabular}
+```
+
+X-ray observations of \pg in 2019.
+:::
+
+::: {.notes}
+
+The first column gives start and end times in UT. The next two columns list observatories and instruments, with active \ero cameras in parentheses. The last column gives the effective exposure corrected for vignetting.
+
+:::
+
+## Observations and data analysis {#sec-ch3-data}
+
+The data comprise seven observations in autumn 2019 (Table [-@tbl-obs-2019]), four with \srg and three with \xmm. In all \srg visits, \pg lay within 13\arcmin of the \ero optical axis. The October pair of observations was separated by about five days and each November pair by less than a day. Only \ero module six (TM6) operated on September 29. All seven cameras (TM1–TM7) operated during the next three visits.
+
+During the Calibration and Performance Verification (Cal-PV) phase, \pg was observed at different offsets from the common axis of \ero and \art. It lay almost on axis during the first visit, about 2\arcmin–3\arcmin off axis during the second and third, and about 13\arcmin off axis during the last. The effective area of \art decreases sharply at large offsets. We therefore used the November 26 \ero data only for flux variability and excluded both instruments’ data from that visit from spectral fitting.
+
+The autumn \xmm observations used Small Window mode, with a field of 258 by 258 arcseconds for EPIC-PN and only 110 by 110 arcseconds for EPIC-MOS. The MOS field was too small to define an adequate background region for spectroscopy. We therefore used only EPIC-PN (hereafter EPN) data.
+
+### SRG/eROSITA
+
+::: {#fig-img-ero layout-ncol="3"}
+
+![](figures/pg1634/erosita_image.png){fig-alt="erosita_image" group="fig-img-ero" loading="lazy"}
+
+![](figures/pg1634/artxc_image.png){fig-alt="artxc_image" group="fig-img-ero" loading="lazy"}
+
+![](figures/pg1634/xmm_image.png){fig-alt="xmm_image" group="fig-img-ero" loading="lazy"}
+
+X-ray images of \pg from the observations in Table [-@tbl-obs-2019] with \srg/\ero (0.3–8 keV), \srg/\art (3–12 keV) and \xmm/EPN (0.3–12 keV). Solid green circles mark source extraction regions and dashed circles mark background regions. The \xmm regions correspond to October 25, 2019 (OBSID=0852980501). Red circles on the \ero image mark other sources excluded from spectral and timing analyses.
+:::
+
+We processed \ero observations using the eROSITA Science Analysis Software System (*eSASS*, release esass\_211201), calibration database caldb\_211201 and utilities developed at the Space Research Institute.
+
+We selected events with *evtool* (v2.29.2/2.18)^[<https://erosita.mpe.mpg.de/edr/DataAnalysis/evtool_doc>], retaining only good time intervals defined by QUALGTI and excluding all spacecraft slews. Table [-@tbl-obs-2019] gives vignetting-corrected exposures.
+
+We extracted spectra and light curves with *srctool*. We used a circular source region of radius 1\arcmin (Fig. [-@fig-img-ero]) and a background annulus from 2\arcmin to 3.5\arcmin. We masked events within 20\arcsec of other \ero sources (Fig. [-@fig-img-ero]).
+
+We grouped spectral channels to at least 30 total counts per bin, as for \art below. Light curves used 1 ks bins except on September 29, 2019, when we used 4 ks bins. Each bin contained at least 15 source and background counts combined. We discarded intervals outside the GTIs and estimated 68% confidence intervals for the count rate with Monte Carlo simulations of Poisson source and background counts.
+
+### SRG/ART-XC
+
+We extracted spectra with the standard \art software adapted for this study and the latest calibrations. We constructed photon, exposure and vignetting maps in separate energy bands. To account for particle background we used model maps derived from source-free intervals of the all-sky survey. We extracted the \pg spectrum within 2\arcmin and estimated the background in a 7\arcmin–9\arcmin annulus (Fig. [-@fig-img-ero]). In the annulus we normalized the model to the observed background accounting for exposure. We then used the scaled map to subtract the background in the source region and applied the vignetting correction to the remaining counts to recover the nominal effective area.
+
+Several faint point sources detected by \ero lie within $2\arcmin$ of \pg (Fig. [-@fig-img-ero]). Their combined contribution to the 0.3–8 keV flux is at most $5\%$ according to \ero. Although \art cannot resolve them from the quasar, their contribution is too small to affect the spectrum appreciably.
+
+We used only channels with $E>5$ keV because the \art response near the lower detector threshold at $\sim3$–4 keV is insufficiently calibrated. We grouped the remaining channels to at least 30 counts per bin to permit $\chi^2$ fitting of the background-subtracted \art data.
+
+### XMM-Newton/EPN
+
+We processed the \xmm/EPN data with Science Analysis System (SAS) v20.0 and calibration files current at the time of its release.
+
+We retained single and double events (PATTERN $\leq$ 4) at 0.3–12 keV, removing periods of high background^[<https://www.cosmos.esa.int/web/xmm-newton/sas-thread-epic-filterbackground>] and events on and near defective pixels (FLAG=0).
+
+We extracted spectra and timing data with *xmmselect*, optimizing source and background regions for signal-to-noise ratio. The right panel of Fig. [-@fig-img-ero] combines the three 2019 \xmm observations.
+
+We binned light curves at 1 ks and discarded bins with fractional exposure FRACEXP$<0.1$. Each bin retained at least 15 source counts. Grouping spectra to at least five counts per channel allowed us to use the $W$ statistic, a modification of the Cash statistic for Poisson background (hereafter Cstat).
+
+## Short-term variability {#sec-ch3-lcurve}
+
+::: {#fig-lc-ero layout-ncol="1"}
+
+![](figures/pg1634/LC_ero_xmm.png){fig-alt="LC_ero_xmm" group="fig-lc-ero" loading="lazy"}
+
+Count rates in counts per second from \srg/\ero (green) and \xmm/EPN (orange) for individual visits at 0.3–2.3 keV (upper panels) and 2.3–6.0 keV (lower panels). The absolute count rates of the two instruments cannot be compared directly.
+:::
+
+::: {#tbl-time-stat-pg}
+
+```{=latex}
+\begin{tabular}{rllcc}
+\toprule
+Telescope & Date & $\chi^2$ (dof) & $1-p$ & $\sigma_{\textrm{rms}}^2$, $10^{-4}$\\
+\midrule
+\multicolumn{5}{c}{Energy band 0.3–2.3 keV}\\
+\midrule
+\ero & 2019-09-29 & 8.3(12) & 0.759 & $-11\pm7$\\
+\ero  & 2019-10-20 & 33.9(39) & 0.702 & $-2\pm2$\\
+\ero  & 2019-11-23 & 38.7(39) & 0.482 & $-0.2\pm3$\\
+\ero  & 2019-11-26 & 31.9(39) & 0.782 & $-4\pm3$ \\
+EPN  & 2019-10-25 & 25.1(22) & 0.291 & $6\pm16$\\
+EPN  & 2019-11-24 & 17.4(18) & 0.499 & $-3\pm8$\\
+EPN  & 2019-11-26 & 18.1(26) & 0.872 & $-11\pm12$\\
+\midrule
+\multicolumn{5}{c}{Energy band 2.3–6.0 keV}\\
+\midrule
+\ero  & 2019-09-29 & 7.1(12) & 0.853 & $-222\pm81$\\
+\ero  & 2019-10-20 & 45.6(39) & 0.217 & $63\pm67$\\
+\ero  & 2019-11-23 & 39(39) & 0.468 & $11\pm55$\\
+\ero  & 2019-11-26 & 52.7(39) & 0.070 & $60\pm111$\\
+EPN  & 2019-10-25 & 15(22) & 0.862 & $-108\pm104$\\
+EPN  & 2019-11-24 & 18.9(18) & 0.399 & $60\pm141$\\
+EPN  & 2019-11-26 & 22.9(26) & 0.637 & $56\pm118$ \\
+\bottomrule
+\end{tabular}
+```
+
+Short-term X-ray variability statistics.
+:::
+
+To investigate intraday variability in \pg, we constructed count-rate time series for each \srg/\ero and \xmm/EPN observation. Figure [-@fig-lc-ero] shows the results for 0.3–2.3 and 2.3–6.0 keV.
+
+We followed the procedure in Chapter [-@sec-ch2]. We measured the significance $1-p$ of variability with the $\chi^2$ test (Eq. [-@eq-chi2]), its amplitude with $\sigma^2_\textrm{rms}$ (Eq. [-@eq-sigmarms]) and the uncertainty using Eq. [-@eq-sigmarms-err].
+Table [-@tbl-time-stat-pg] lists $\chi^2$ (degrees of freedom in parentheses), $1-p$ and the normalized excess variance $\sigma^2_{\mathrm{rms}}$.
+
+No individual \srg/\ero or \xmm observation showed significant variability above 2$\sigma$.
+
+We also tested for linear trends in the count rates. Only the November 26, 2019 \xmm observation at 0.3–2.3 keV showed a significant improvement over a constant model ($p<10^{-4}$), indicating a gradual increase during the visit. The partly overlapping \srg/\ero observation that began several hours earlier showed no similar trend.
+
+## X-ray spectrum {#sec-ch3-spec}
+
+::: {#fig-art-ero-sum-spec layout-ncol="1"}
+
+![](figures/pg1634/specs_art_ero_sum.png){fig-alt="specs_art_ero_sum" group="fig-art-ero-sum-spec" loading="lazy"}
+
+Spectra of \pg obtained at different epochs with \srg/\ero (green) and \srg/\art (orange). We fitted all three epochs jointly with a power law modified by Galactic absorption, using a common slope and independent normalizations (Table [-@tbl-fit-pars-art-ero-xmm]). The spectra are rebinned for display. Each lower panel gives the data-to-model ratio.
+:::
+
+::: {#fig-xmm-sum-spec layout-ncol="1"}
+
+![](figures/pg1634/specs_xmm_sum.png){fig-alt="specs_xmm_sum" group="fig-xmm-sum-spec" loading="lazy"}
+
+As in Fig. [-@fig-art-ero-sum-spec] for the \xmm data.
+:::
+
+::: {#tbl-fit-pars-art-ero-xmm}
+
+```{=latex}
+\begin{tabular}{llll}
+\toprule
+\multicolumn{4}{c}{SRG/\ero, \art} \\
+\midrule
+Date & 2019-09-29 & 2019-10-20 & 2019-11-23\\
+Energy band, keV &  0.3--13 & 0.3--12 & 0.3--13\\
+\midrule
+Counts & 4409.0+556.0 & 25108.8+395.0 & 29712.6+507.0\\
+$\Gamma$ & \multicolumn{3}{c}{$1.843\pm0.008$} \\
+$F_X$, $10^{-13}$~erg/s/cm$^2$ & $5.17_{-0.11}^{+0.11}$ & $5.92_{-0.09}^{+0.09}$ & $7.03_{-0.11}^{+0.11}$\\
+Constant & $1.21\pm0.06$ & $0.96\pm0.05$ & $1.02\pm0.05$\\
+$\chi^2$ (dof) & \multicolumn{3}{c}{1032 (790)} \\
+\midrule
+\multicolumn{4}{c}{XMM-Newton/EPN} \\
+\midrule
+Date & 2019-10-25 & 2019-11-24 & 2019-11-26\\
+Energy band, keV & 0.3--11.8 & 0.3--11.8 & 0.3--11.8 \\
+\midrule
+Counts & 5872.8 & 6602.6 & 8269.2\\
+$\Gamma$ & \multicolumn{3}{c}{$1.828\pm0.011$} \\
+$F$ (4--12 keV), $10^{-13}$~erg/s/cm$^2$ & $6.42_{-0.16}^{+0.16}$ & $8.01_{-0.19}^{+0.20}$ & $7.72_{-0.19}^{+0.19}$\\
+Cstat (dof) & \multicolumn{3}{c}{2101 (2133)} \\
+\bottomrule
+\end{tabular}
+```
+
+Absorbed power-law fits to the \srg and \xmm spectra.
+:::
+
+::: {.notes}
+
+Counts gives the net source counts, summed over \ero and \art for \srg. The photon index is $\Gamma$ and $F$ is the observed-frame 4–12 keV flux corrected for Galactic absorption. Constant scales \art relative to \ero, and dof denotes degrees of freedom.
+
+:::
+
+We fitted spectra with *XSPEC* (v12.12.0^[<https://heasarc.gsfc.nasa.gov/xanadu/xspec>], [@arnaud96]). We analyzed \ero and \art jointly and \xmm/EPN separately. We used the $\chi^2$ statistic for grouped \srg spectra and the $W$ statistic (modified $C$ statistic) for \xmm/EPN.
+
+Our initial model was a single power law with Galactic absorption, expressed in *XSPEC* notation as
+
+$$
+TBabs \times zpowerlaw,
+$$
+
+where TBabs describes Galactic absorption [@wilms2000]. Following earlier work on \pg (e.g., [@piconcelli2005]), we fixed the line-of-sight hydrogen column at the Galactic value $\nh=5.74\times10^{20}$ cm$^{-2}$ [@elvis1989].
+
+Figures [-@fig-art-ero-sum-spec] and [-@fig-xmm-sum-spec] show the empirical fits. For the combined \ero and \art data, we tied the photon index $\Gamma$ across epochs and allowed independent normalizations to account for flux changes. A free cross-calibration factor between the instruments accounts for possible calibration differences and off-axis response variations. Similarly, we fitted the three \xmm spectra with a common $\Gamma$ and independent normalizations.
+Table [-@tbl-fit-pars-art-ero-xmm] lists the fitted parameters. Unless stated otherwise, uncertainties are at 68% confidence and upper limits at $2\sigma$.
+
+An absorbed power law broadly describes the spectra, with three conspicuous residuals. We find a soft excess at $E\sim 0.3$–0.4 keV, a local count-rate enhancement at $E\sim$​2.7 keV and a dip at $E\sim0.5$ keV. The first two appear in both datasets, though less prominently in \xmm. The 0.5 keV dip is clear in the November 23, 2019 \srg spectrum and marginally visible on October 20, 2019.
+
+The soft excess at rest-frame $E\lesssim1$ keV in \pg is common in high-quality spectra of type 1 AGN. Its physical origin remains debated (e.g., [@turner1989; @guainazzi2007; @boissay2016]). One explanation invokes Comptonization of ultraviolet disk photons in a warm corona at a few million kelvin. The main hard X-ray power law is generally attributed to a hot corona at $T\sim10^9$ K.
+
+The excess near 2.7 keV coincides with the expected energy of the K$\alpha$ line of neutral or weakly ionized iron (6.4 keV) after redshifting to $6.4/(1+z)=2.74$ keV. It may represent a fluorescent iron line or an unresolved blend of such lines.
+
+Together with the low-energy excess, the dip near 0.5 keV in the \ero spectra suggests a more complex spectrum than our simple continuum models allow.
+
+The soft excess in \pg is too weak for detailed study. We therefore excluded $E<0.7$ keV and restricted further analysis to 0.7–13 keV, focusing on the continuum shape and the Fe K$\alpha$ feature.
+
+::: {#fig-specs-art-ero-by-date layout-ncol="1"}
+
+![](figures/pg1634/specs_art_ero_by_date.png){fig-alt="specs_art_ero_by_date" group="fig-specs-art-ero-by-date" loading="lazy"}
+
+Fits to the \srg/\ero (green) and \srg/\art (orange) spectra of \pg at different epochs with the *PL+GAUSS+PEXRAV* model including Galactic absorption (Table [-@tbl-fit-pars-art-ero]). Solid lines show the total model and individual components, the power law (*PL*), Gaussian line (*GAUSS*) and reflection (*PEXRAV*, where present). Spectra are rebinned for display. Each lower panel shows the data-to-model ratio.
+:::
+
+::: {#tbl-fit-pars-art-ero}
+
+```{=latex}
+\begin{tabular}{llll}
+\toprule
+Date & 2019-09-29 & 2019-10-20 & 2019-11-23\\
+Energy band, keV & 0.7--13 keV & 0.7--12 keV & 0.7--13 keV \\
+\midrule
+\multicolumn{4}{c}{Model \emph{PL}}\\
+\midrule
+$\Gamma$ & $1.78\pm0.02$ & $1.864\pm0.015$ & $1.850_{-0.013}^{+0.014}$\\
+$F_{\textrm{PL}}$ (4--12 keV), $10^{-13}$~erg/s/cm$^2$ & $5.7\pm0.2$ & $5.74\pm0.15$ & $7.05\pm0.16$\\
+$\chi^2$ (dof) & $98.8~(91)$ & $316.2~(263)$ & $326~(272)$\\
+\midrule
+\multicolumn{4}{c}{Model \emph{PL+GAUSS}}\\
+\midrule
+$\Gamma$ & $1.78\pm0.02$ & $1.876\pm0.016$ & $1.866\pm0.014$\\
+$F_{\textrm{PL}}$ (4--12 keV), $10^{-13}$~erg/s/cm$^2$ & $5.7\pm0.2$ & $5.60\pm0.16$ & $6.82\pm0.17$\\
+$E_{\textrm{line}}$, keV & $6.8_{-0.4}^{+0.2}$ & $6.52_{-0.13}^{+0.11}$ & $6.44\pm0.16$\\
+$\sigma_{\textrm{line}}$, keV & $< 0.6$ (68\%) & $0.30_{-0.12}^{+0.20}$ & $0.52_{-0.13}^{+0.12}$\\
+$EW$, keV & $0.08\pm0.07$ & $0.11_{-0.04}^{+0.03}$ & $0.14\pm0.04$ \\
+$\chi^2$ (dof) & $97~(88)$ & $302.1~(260)$ & $306.7~(269)$\\
+\midrule
+\multicolumn{4}{c}{Model \emph{PL+GAUSS+PEXRAV}}\\
+\midrule
+$\Gamma$ & $1.95_{-0.08}^{+0.09}$ & $1.90\pm0.03$ & $1.870_{-0.018}^{+0.025}$\\
+$F_{\textrm{PL}}$ (4--12 keV), $10^{-13}$~erg/s/cm$^2$ & $4.1_{-0.7}^{+0.6}$ & $5.4\pm0.3$ & $6.8_{-0.3}^{+0.2}$\\
+$E_{\textrm{line}}$, keV & $6.8\pm0.3$ & $6.51_{-0.14}^{+0.12}$ & $6.44_{-0.16}^{+0.15}$\\
+$\sigma_{\textrm{line}}$, keV & $< 0.8$ (68\%) & $0.32_{-0.13}^{+0.23}$ & $0.51_{-0.11}^{+0.14}$\\
+$EW$, keV & $0.12\pm0.08$ & $0.12\pm0.04$ & $0.14_{-0.06}^{+0.04}$\\
+$R_{\textrm{refl}}$ & $0.19_{-0.11}^{+0.08}$ & $<0.12$ & $<0.07$  \\
+$\chi^2$ (dof) & $89.7~(87)$ & $301.1~(259)$ & $306.7~(268)$\\
+\bottomrule
+\end{tabular}
+```
+
+Fits of different models to the \srg spectra.
+:::
+
+::: {.notes}
+
+$\Gamma$ and $F_{\textrm{PL}}$ give the power-law slope and observed-frame 4–12 keV power-law flux corrected for Galactic absorption. $E_{\textrm{line}}$, $\sigma_{\textrm{line}}$ and $EW$ are the Gaussian line centroid energy, width and equivalent width. $R_{\textrm{refl}}$ is the reflection fraction and dof the number of degrees of freedom.
+
+:::
+
+::: {#fig-specs-xmm-by-date layout-ncol="1"}
+
+![](figures/pg1634/specs_xmm_by_date.png){fig-alt="specs_xmm_by_date" group="fig-specs-xmm-by-date" loading="lazy"}
+
+As in Fig. [-@fig-specs-art-ero-by-date] for the \xmm data.
+:::
+
+::: {#tbl-fit-pars-xmm}
+
+```{=latex}
+\begin{tabular}{llll}
+\toprule
+Date & 2019-10-25 & 2019-11-24 & 2019-11-26\\
+Energy band, keV & 0.7--11.8 keV & 0.7--11.8 keV & 0.7--11.8 keV \\
+\midrule
+\multicolumn{4}{c}{Model \emph{PL}}\\
+\midrule
+$\Gamma$ & $1.78\pm0.03$ & $1.79\pm0.03$ & $1.78\pm0.03$\\
+$F_{\textrm{PL}}$ (4--12 keV), $10^{-13}$~erg/s/cm$^2$ & $6.8\pm0.3$ & $8.4\pm0.4$ & $8.3_{-0.3}^{+0.4}$\\
+Cstat (dof) & $562.5~(584)$ & $547.7~(574)$ & $710.9~(747)$\\
+\midrule
+\multicolumn{4}{c}{Model \emph{PL+GAUSS}}\\
+\midrule
+$\Gamma$ & $1.81\pm0.03$ & $1.79\pm0.03$ & $1.79\pm0.03$\\
+$F_{\textrm{PL}}$ (4--12 keV), $10^{-13}$~erg/s/cm$^2$ & $6.4_{-0.3}^{+0.4}$ & $8.4\pm0.4$ & $8.2\pm0.4$\\
+$E_{\textrm{line}}$, keV & $6.5$ (fixed) & $6.5$ (fixed) & $6.5$ (fixed)\\
+$\sigma_{\textrm{line}}$, keV & $0.50$ (fixed) & $0.50$ (fixed) & $0.50$ (fixed)\\
+$EW$, keV & $0.20\pm0.06$ & $<0.11$ & $<0.13$ \\
+Cstat (dof) & $551.7~(583)$ & $547.7~(573)$ & $710.6~(746)$\\
+\midrule
+\multicolumn{4}{c}{Model \emph{PL+GAUSS+PEXRAV}}\\
+\midrule
+$\Gamma$ & $1.83_{-0.05}^{+0.06}$ & $1.81_{-0.04}^{+0.05}$ & $1.90\pm0.06$\\
+$F_{\textrm{PL}}$ (4--12 keV), $10^{-13}$~erg/s/cm$^2$ & $6.1_{-0.7}^{+0.6}$ & $8.0_{-0.8}^{+0.7}$ & $6.6\pm0.7$\\
+$E_{\textrm{line}}$, keV & $6.50$ (fixed) & $6.50$ (fixed) & $6.50$ (fixed)\\
+$\sigma_{\textrm{line}}$, keV & $0.50$ (fixed) & $0.50$ (fixed) & $0.50$ (fixed)\\
+$EW$, keV & $0.20_{-0.06}^{+0.05}$ & $<0.08$  & $<0.17$  \\
+$R_{\textrm{refl}}$ & $<0.3$ & $<0.2$ & $0.22_{-0.11}^{+0.09}$\\
+Cstat (dof) & $551.5~(582)$ & $547.4~(572)$ & $704.4~(745)$\\
+\bottomrule
+\end{tabular}
+```
+
+Fits of different models to the \xmm spectra.
+:::
+
+We next fitted each \srg and \xmm spectrum independently, allowing both continuum shape and normalization to vary between epochs. We omitted the cross-calibration constant between \ero and \art at this stage.
+
+We tested three models. The baseline model (*PL*) is a power law with Galactic absorption ($TBabs\times zpowerlaw$ in *XSPEC*). To describe the feature near 6.4 keV in the quasar rest frame, we added a Gaussian emission line to obtain $TBabs(zpowerlaw + zgauss)$, hereafter *PL+GAUSS*.
+
+If reflection of hard coronal X-rays from the disk or dusty torus produces the iron line, we also expect a reflected continuum above $\sim 10$ keV in the rest frame. Our third model adds reflection of the power law by a cold disk [@magdziarz1995], giving $TBabs(zpowerlaw + zgauss + pexrav)$ or *PL+GAUSS+PEXRAV*. We set the *PEXRAV* normalization parameter $rel_{\textrm{refl}}$ relative to *PL* to a negative value to isolate reflection (see the *XSPEC* documentation). We use the notation $R_{\textrm{refl}}\equiv -rel_{\textrm{refl}}$.
+
+We tied the incident slope in *PEXRAV* to that of *PL*, adopted solar heavy-element abundances from [@anders1989], fixed the cosine of the inclination to 0.5 and neglected the high-energy recoil cutoff.
+
+Since the iron line is weak in \xmm spectra, in both *PL+GAUSS* and *PL+GAUSS+PEXRAV* fits to these data we fixed its centroid and width at the weighted means from the *PL+GAUSS+PEXRAV* fits to \srg spectra.
+
+Figures [-@fig-specs-art-ero-by-date] and [-@fig-specs-xmm-by-date] show the three-component *PL+GAUSS+PEXRAV* fits to \srg and \xmm spectra. Tables [-@tbl-fit-pars-art-ero] and [-@tbl-fit-pars-xmm] give the parameters for *PL*, *PL+GAUSS* and *PL+GAUSS+PEXRAV*.
+
+Adding the iron line significantly improves the fits to the October 20 and November 23, 2019 \srg spectra and the October 25, 2019 \xmm spectrum. The September 29 spectrum has much poorer counting statistics because only one of seven \ero modules was active. The \srg/\ero data indicate a nonzero line width and constrain the centroid to $\sim 6.3$–$\sim 6.6$ keV on October 20 and November 23, consistent with 6.4 keV.
+
+No spectrum shows significant continuum reflection (*PEXRAV*), although the last \xmm observation (November 26, 2019) provides marginal evidence at $\sim 2$ standard deviations.
+
+::: {#fig-lc-fit-params layout-ncol="1"}
+
+![](figures/pg1634/lc_fit_params.png){fig-alt="lc_fit_params" group="fig-lc-fit-params" loading="lazy"}
+
+Evolution of *PL+GAUSS+PEXRAV* parameters during the autumn 2019 \srg (orange) and \xmm (green) observations. From top to bottom the panels show power-law slope, power-law flux in $10^{-13}$ erg/s/cm$^2$, iron line equivalent width and relative reflection normalization (Tables [-@tbl-fit-pars-art-ero] and [-@tbl-fit-pars-xmm]).
+:::
+
+Figure [-@fig-lc-fit-params] shows the evolution of *PL+GAUSS+PEXRAV* parameters. Neither the power-law slope nor the iron line equivalent width changes significantly. They remain near $\sim 1.9$ and $\sim 120$ eV, respectively. The power-law flux shows a statistically significant upward trend.
+
+## Long-term evolution
+
+::: {#fig-lc-long-term layout-ncol="1"}
+
+![](figures/pg1634/LC.png){fig-alt="LC" group="fig-lc-long-term" loading="lazy"}
+
+Long-term evolution of the rest-frame 2–10 keV luminosity of \pg. Errors are 1$\sigma$ statistical uncertainties. The lower axis gives observation dates and the upper axis shows elapsed time since the first observation in the source rest frame.
+:::
+
+As discussed in Section [-@sec-ch3-sec1], repeated X-ray observations of \pg since 1981 allow us to trace its activity over approximately 17 years in its rest frame. Table [-@tbl-xray-obs] summarizes observations with Einstein, ROSAT, ASCA, Chandra, XMM-Newton, Swift and \srg.
+
+::: {#tbl-xray-obs}
+
+```{=latex}
+\begin{tabular}{lccccc}
+\toprule
+Date & Observatory & OBSID & Exposure, ks & References & $L_{\textrm{X}}$, $10^{45}$ erg/s\\
+\midrule
+1981-02-06 & Einstein & 5351 & 1.83 & 1, 4, 9 & $7.0_{-1.4}^{+1.4}$\\
+1991-03-15 & ROSAT & 700246 & 9.01 & 9 & $6.76_{-0.04}^{+0.04}$\\
+1994-05-02 & ASCA & 71036000 & 47.7 & 2, 3, 9 & $11.1_{-0.4}^{+0.4}$\\
+1999-08-21 & Chandra & 1269 & 10.83 & 7, 8, 9 & $6.8_{-0.2}^{+0.2}$\\
+2000-03-23 & Chandra & 47 & 5.39 & 8, 9 & $10.2_{-0.4}^{+0.4}$\\
+2000-03-23 & Chandra & 62 & 4.85 & 8, 9 & $10.3_{-0.4}^{+0.4}$\\
+2000-03-24 & Chandra & 69 & 4.86 & 8, 9 & $10.1_{-0.4}^{+0.4}$\\
+2000-03-24 & Chandra & 70 & 4.86 & 8, 9 & $9.7_{-0.4}^{+0.4}$\\
+2000-03-24 & Chandra & 71 & 4.41 & 8, 9 & $10.3_{-0.5}^{+0.5}$\\
+2002-11-22 & XMM-Newton & 143150101 & 13.7 & 4, 6, 5, 9 & $12.5_{-0.4}^{+0.4}$\\
+2007-06-29 & Swift & 36672001 & 1.32 & 9 & $4.9_{-0.8}^{+1.0}$\\
+2007-06-29 & Swift & 36673001 & 1.48 & 9 & $5.9_{-0.9}^{+1.0}$\\
+2007-07-11 & Swift & 36672002 & 7.34 & 9 & $5.2_{-0.4}^{+0.4}$\\
+2008-04-22 & Swift & 36671002 & 2.09 & 9 & $8.8_{-0.9}^{+1.0}$\\
+2008-04-24 & Swift & 36673002 & 2.56 & 9 & $7.3_{-0.7}^{+0.8}$\\
+2008-04-26 & Swift & 36671003 & 3 & 9 & $8.8_{-0.7}^{+0.8}$\\
+2008-05-15 & Swift & 90030001 & 3.72 & 9 & $8.4_{-0.7}^{+0.7}$\\
+2008-06-12 & Swift & 90030002 & 3.25 & 9 & $5.5_{-0.6}^{+0.7}$\\
+2009-01-18 & Swift & 90030003 & 2.75 & 9 & $5.0_{-0.6}^{+0.7}$\\
+2012-06-11 & Swift & 91438001 & 1.26 & 9 & $6.8_{-1.0}^{+1.2}$\\
+2012-06-18 & Swift & 91438002 & 0.37 & 9 & $9_{-2}^{+3}$\\
+2012-06-22 & Swift & 91438004 & 0.42 & 9 & $8.4_{-1.9}^{+2.5}$\\
+2012-06-25 & Swift & 91438005 & 0.17 & 9 & $9_{-3}^{+4}$\\
+2012-06-26 & Swift & 91438006 & 0.36 & 9 & $10_{-2}^{+3}$\\
+2012-06-28 & Swift & 91438007 & 0.5 & 9 & $7.8_{-1.7}^{+2.2}$\\
+2012-07-01 & Swift & 91438008 & 5.88 & 9 & $11.5_{-0.6}^{+0.7}$\\
+2019-09-29 & \srg &  & 48.3, 55.0 & 10 & $6.31_{-0.11}^{+0.11}$\\
+2019-10-20 & \srg &  & 37.7, 39.0 & 10 & $7.13_{-0.05}^{+0.05}$\\
+2019-10-25 & XMM-Newton & 852980501 & 14.4 & 10 & $7.51_{-0.13}^{+0.13}$\\
+2019-11-23 & \srg &  & 37.0, 38.3 & 10 & $8.55_{-0.06}^{+0.06}$\\
+2019-11-24 & XMM-Newton & 852980301 & 12.7 & 10 & $9.43_{-0.15}^{+0.15}$\\
+2019-11-26 & XMM-Newton & 852980401 & 17.3 & 10 & $9.16_{-0.13}^{+0.13}$\\
+2019-11-26 & \srg &  & 39.8 & 10 & $8.40_{-0.07}^{+0.07}$\\
+\end{tabular}
+```
+
+X-ray observing history of \pg.
+:::
+
+::: {.notes}
+
+References (1) [@tananbaum1986], (2) [@nandra1995], (3) [@george2000], (4) [@page2004], (5) [@jimenez2005], (6) [@piconcelli2005], (7) [@harocorzo2007], (8) [@park2008], (9) [@shemmer2014], (10) this work.
+$L_\textrm{X}$ denotes the rest-frame 2–10 keV luminosity corrected for Galactic interstellar absorption.
+
+:::
+
+For comparison with earlier work we used [@shemmer2014], which lists observed 0.2–10 keV fluxes accounting for Galactic absorption for all observations through 2012. Those estimates assumed a power law with fixed $\Gamma=2$. We supplemented [@shemmer2014] with the new \srg and \xmm data, the latest observations included here.
+
+Table [-@tbl-xray-obs] gives the luminosities and confidence intervals. Formal uncertainties are small, usually $\lesssim2$%. In the joint \srg and \xmm spectral analysis (Tables [-@tbl-fit-pars-art-ero] and [-@tbl-fit-pars-xmm]), uncertainties on the power-law flux were considerably larger because the slope $\Gamma$ varied along with other model parameters, introducing degeneracies.
+
+Measurements from different instruments in slightly different energy bands inevitably introduce systematic uncertainties. For observations after 2000, careful cross-calibration and similar bandpasses generally keep these within 10–20% [@shemmer2014]. Earlier Einstein and ROSAT estimates may have much larger systematic errors because they rely on the soft 0.3–3.3 and 0.5–2.0 keV bands, respectively.
+
+Figure [-@fig-lc-long-term] traces the X-ray luminosity of \pg from 1981 to 2019. Despite long gaps, the light curve shows changes over days to years in the rest frame. The maximum of $\sim1.25\times10^{46}$ erg s$^{-1}$ (November 2002) and minimum of $\sim5\times10^{45}$ erg s$^{-1}$ (January 2009) imply a change by a factor of $2.5$. We find $\sigma^2_\textrm{rms}=0.030\pm0.016$ (Eq. [-@eq-sigmarms]), corresponding to a typical fractional amplitude of about 16%. During the 2019 \srg and \xmm campaign the luminosity was intermediate, rising gradually within $(6\text{--}9)\times10^{45}$ erg s$^{-1}$.
+
+We can compare these results with AGN variability more generally. Using a representative sample of X-ray bright SDSS quasars, \srg/\ero all-sky survey data and archival \xmm measurements, [@prokhorenko2024] found that typical variability increases with time interval and decreases with luminosity. For quasars with $L_\textrm{X}\sim10^{46}$ erg s$^{-1}$, two randomly chosen flux measurements 10–20 years apart typically differ by a factor of $\sim1.4$, with substantial object-to-object scatter. The behavior of \pg is typical for quasars of similar luminosity.
+
+## Conclusions
+
+Despite numerous earlier X-ray studies of \pg, the new \srg and \xmm observations considerably improve our measurement of its spectrum over the broad rest-frame range $\sim 1$–30 keV. A particularly interesting result is the detection of a broad iron emission line with a full width at half maximum of $\sim 1$ keV and equivalent width $\sim 120$ eV. The weighted mean centroid agrees with the 6.4 keV $K_\alpha$ transition of neutral iron and is inconsistent with the 6.7 keV triplet of helium-like iron expected from a hot, tenuous plasma. The broadening is statistically significant.
+
+Reflection of hard coronal X-rays from the accretion disk and possibly the dusty torus offers a natural explanation. We would also expect a reflected continuum. Neither \srg nor \xmm significantly detects it. The *PEXRAV* reflection fraction is $R_{\textrm{refl}}\lesssim 0.3$. This limit and the measured equivalent width are consistent with reflection from a cold, optically thick disk (e.g., [@george1991]). Doppler broadening in the disk would require line-of-sight velocities of $v_{\textrm{r}}/c\sim 0.06$, as often discussed for X-ray binaries and AGN (see the review [@miller2007]). Reflection from highly ionized inner disk gas could also broaden the feature by producing a blend of K$\alpha$ lines from different iron ions (e.g., [@nayakshin2000; @ross2005]).
+
+The power-law slopes measured in individual \srg and \xmm observations agree within uncertainties and span 1.8–2.0, typical of Seyfert galaxies and moderately luminous quasars. Thus \pg does not support a marked steepening of the continuum with luminosity or Eddington ratio, a trend reported in some AGN studies [@shemmer2008; @brightman2013] and questioned in others (e.g., [@trakhtenbrot2017]).
+
+We also studied the X-ray variability of \pg. Timescales here refer to the quasar rest frame. We found no significant variability over several hours. The luminosity did change between visits in autumn 2019, rising by about 50% over $\sim 25$ days. Comparing the new \srg and \xmm data with earlier X-ray observations shows that over 17 years the luminosity varied by at most a factor of 2.5. Variations over several weeks and several years have comparable amplitudes.

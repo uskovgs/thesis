@@ -1,0 +1,9 @@
+# Conclusion {.unnumbered}
+
+[Russian PDF · p. 164](latex_src/dissertation.pdf#page=164){.pdf-page target="_blank" rel="noopener"}
+
+{{< include common/preamble.qmd >}}
+
+This dissertation advances our understanding of the X-ray sources detected in the 4–12 keV all-sky survey with the Mikhail Pavlinsky \art telescope aboard \srg and of the physical properties and demographics of active galactic nuclei. Our systematic optical identification of AGN candidates substantially increased the identification completeness of the \ass{5} catalog. We established the nature of 48 objects, including 15 previously unknown X-ray sources. All are Seyfert galaxies of various types spanning a wide range of luminosities at redshifts $z=0.014$–0.283. One is radio-loud. Analysis of \ero and \art data revealed significant intrinsic absorption in several objects, including candidate Compton-thick AGN. Our black hole mass and Eddington ratio estimates confirm that accretion rates onto supermassive black holes in AGN vary widely.
+
+In addition to the main AGN sample, we studied two highly luminous quasars in greater detail, the radio-loud, heavily obscured SRGA J2306+1556 at $z=0.44$ and PG 1634+706 at $z=1.34$. Their observed properties shed light on the physics and demographics of the most energetic AGN. Our results contribute to the current picture of supermassive black hole growth across the Universe and refine estimates of the relative numbers of obscured and unobscured AGN in the local Universe. They can inform physical models of active galactic nuclei and help guide follow-up observations with current and future X-ray observatories.

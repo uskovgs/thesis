@@ -1,0 +1,22 @@
+<script>
+  // Quarto prepares the lightbox titles before citations and cross-references
+  // have been resolved. Use the finished captions for the enlarged images.
+  for (const figure of document.querySelectorAll("main figure.quarto-float-fig")) {
+    const caption = figure.querySelector("figcaption")?.cloneNode(true);
+    if (!caption) continue;
+    caption.querySelectorAll("annotation").forEach(node => node.remove());
+    const text = caption.textContent.trim();
+    for (const link of figure.querySelectorAll("a.lightbox")) {
+      const alt = link.querySelector("img").alt;
+      if (alt.startsWith("SRGA J")) {
+        const label = document.createElement("span");
+        label.className = "spectrum-label";
+        label.textContent = alt;
+        link.before(label);
+        link.title = alt;
+      } else {
+        link.title = text;
+      }
+    }
+  }
+</script>

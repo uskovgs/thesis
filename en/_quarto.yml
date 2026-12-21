@@ -1,0 +1,52 @@
+project:
+  type: book
+  post-render:
+    - python3 scripts/book_references.py
+
+book:
+  title: "Identification and Multiwavelength Study of Active Galactic Nuclei Detected by the ART-XC Telescope aboard the Spektr-RG X-ray Observatory"
+  author:
+    - name: Grigory Sergeevich Uskov
+      orcid: "0000-0002-0274-1350"
+      affiliation: Space Research Institute, Russian Academy of Sciences
+  sidebar:
+    title: "Identification and Multiwavelength Study of Active Galactic Nuclei Detected by the ART-XC Telescope aboard the Spektr-RG X-ray Observatory"
+  chapters:
+    - href: index.qmd
+      text: "About the dissertation"
+    - introduction.qmd
+    - href: part1.qmd
+      text: "AGN identification and properties"
+    - href: part2.qmd
+      text: "Quasar SRGA J2306+1556"
+    - href: part3.qmd
+      text: "Quasar PG 1634+706"
+    - conclusion.qmd
+    - references.qmd
+  appendices:
+    - appendix.qmd
+
+lang: en
+language:
+  title-block-affiliation-single: "Affiliation"
+bibliography: references-fixed.bib
+csl: csl/ieee.csl
+link-citations: true
+filters:
+  - filters/latex.lua
+format:
+  html:
+    theme:
+      light: litera
+      dark: [litera, common/litera-dark.scss]
+    grid:
+      sidebar-width: 290px
+      body-width: 810px
+    css: styles.css
+    include-after-body:
+      - common/theme.html
+      - common/galleries.html
+    html-math-method: mathml
+    toc-depth: 4
+    number-depth: 4
+    lightbox: auto

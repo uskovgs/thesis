@@ -1,0 +1,61 @@
+\changetocdepth {2}
+\babel@toc {russian}{}\relax 
+\tocheader 
+\contentsline {chapter}{Введение}{5}{chapter*.2}%
+\contentsline {section}{Актуальность темы исследования}{5}{section*.4}%
+\contentsline {section}{Цель и задачи диссертационной работы}{8}{section*.6}%
+\contentsline {section}{Научная новизна}{9}{section*.8}%
+\contentsline {section}{Научная и практическая значимость}{9}{section*.10}%
+\contentsline {section}{Основные положения, выносимые на защиту:}{10}{section*.12}%
+\contentsline {section}{Личный вклад автора}{12}{section*.14}%
+\contentsline {section}{Список публикаций по теме диссертации}{12}{section*.16}%
+\contentsline {section}{Апробация работы}{15}{section*.18}%
+\contentsline {section}{Структура и содержание диссертации}{16}{section*.20}%
+\contentsline {chapter}{\chapternumberline {1}Отождествление кандидатов в активные ядра галактик, обнаруженных телескопом \textit {ART-XC}\ им. М.Н. Павлинского обсерватории \textit {СРГ}\ в ходе рентгеновского обзора всего неба, и исследование их физических свойств}{21}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Введение}{21}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Выборка объектов}{24}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Оптические наблюдения}{29}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Наблюдения на российских телескопах}{33}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Архивные данные обзоров SDSS и 6dF}{35}{subsection.1.3.2}%
+\contentsline {section}{\numberline {1.4}Рентгеновские наблюдения}{38}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Извлечение спектров \textit {ART-XC}}{39}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Извлечение спектров \textit {eROSITA}}{39}{subsection.1.4.2}%
+\contentsline {section}{\numberline {1.5}Результаты}{40}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Оптические спектры}{40}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Рентгеновские спектры}{57}{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {1.5.3}Классификация объектов}{72}{subsection.1.5.3}%
+\contentsline {subsection}{\numberline {1.5.4}Оценка масс черных дыр и темпов аккреции}{76}{subsection.1.5.4}%
+\contentsline {subsection}{\numberline {1.5.5}Наклон рентгеновского континуума и внутреннее поглощение}{80}{subsection.1.5.5}%
+\contentsline {subsection}{\numberline {1.5.6}Многоволновые свойства объектов}{83}{subsection.1.5.6}%
+\contentsline {section}{\numberline {1.6}Заключение}{88}{section.1.6}%
+\contentsline {chapter}{\chapternumberline {2} SRGA\,J2306+1556: мощный рентгеновский, радиогромкий, сильно поглощенный квазар на z=0.44, обнаруженный обсерваторией СРГ }{92}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Введение}{92}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Рентгеновские наблюдения}{94}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Открытие и наблюдения во время обзора всего неба СРГ/ART-XC}{94}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Направленные наблюдения СРГ/ART-XC}{95}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Направленные наблюдения Swift/XRT}{97}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}Рентгеновский спектр}{98}{subsection.2.2.4}%
+\contentsline {subsection}{\numberline {2.2.5}Быстрая переменность}{104}{subsection.2.2.5}%
+\contentsline {subsection}{\numberline {2.2.6}Долговременная переменность}{106}{subsection.2.2.6}%
+\contentsline {section}{\numberline {2.3}Многоволновые наблюдения}{110}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Оптические спектры}{115}{subsection.2.3.1}%
+\contentsline {subsubsection}{Линии излучения}{117}{section*.67}%
+\contentsline {subsubsection}{Континнум}{119}{section*.70}%
+\contentsline {subsection}{\numberline {2.3.2}Радионаблюдения}{121}{subsection.2.3.2}%
+\contentsline {section}{\numberline {2.4}Спектральное распределение энергии}{127}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Родительская галактика и центральная черная дыра}{131}{section.2.5}%
+\contentsline {section}{\numberline {2.6}SRGA\,J2306+1556 в контексте населения квазаров}{133}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Заключение}{137}{section.2.7}%
+\contentsline {chapter}{\chapternumberline {3} Рентгеновские свойства мощного квазара PG\,1634+706 на z=1.337 по данным обсерваторий СРГ и XMM им. Ньютона }{138}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Введение}{138}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Наблюдения и анализ данных}{140}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}СРГ/eROSITA}{142}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}СРГ/ART-XC}{143}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}XMM-Newton/EPN}{144}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}Быстрая переменность}{145}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Рентгеновский спектр}{147}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Долговременная эволюция}{157}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Заключение}{161}{section.3.6}%
+\contentsline {chapter}{Заключение}{164}{chapter*.93}%
+\contentsline {chapter}{Список литературы}{165}{chapter*.94}%
+\contentsline {appendix}{\chapternumberline {\CYRA }Cпектральные особенности источников}{185}{appendix.A}%

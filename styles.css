@@ -1,0 +1,180 @@
+body {
+  --bs-link-color: #14597a;
+  --bs-link-hover-color: #0c3e57;
+  --book-heading: #17364b;
+  --book-note: #42505d;
+  --book-group: #eaf2f6;
+  --book-hover: #f2f7fa;
+}
+body.quarto-dark {
+  --bs-link-color: #90d1f3;
+  --bs-link-hover-color: #c4eaff;
+  --book-heading: #edf5fb;
+  --book-note: #b6c5d1;
+  --book-group: #283c4c;
+  --book-hover: #21313f;
+}
+main { min-width: 0; line-height: 1.65; }
+main h1.title {
+  font-size: clamp(1.55rem, 3.2vw, 2.2rem);
+  line-height: 1.2;
+  color: var(--book-heading);
+  text-wrap: balance;
+}
+main h2, main h3 { color: var(--book-heading); }
+#title-block-header .quarto-title {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: .6rem 1.2rem;
+}
+#title-block-header h1.title { flex: 1 1 24rem; min-width: 0; }
+.pdf-page {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  margin: .25rem 0 0 auto;
+  border: 1px solid var(--bs-border-color);
+  border-radius: .55rem;
+  padding: .38rem .62rem;
+  font: 500 .81rem/1.5 var(--bs-font-sans-serif);
+  color: var(--bs-link-color);
+  text-decoration: none;
+}
+.pdf-page:hover { background: var(--book-group); }
+.pdf-page i { font-size: 1rem; }
+.quarto-title-meta-author p a { text-decoration: none; }
+.quarto-title-meta-author p a:hover { text-decoration: underline; }
+#defense { margin-top: 2rem; line-height: 1.5; }
+/* Quarto uses the unnumbered heading for navigation; the title is already above. */
+#defense > h1 { display: none; }
+.defense-people dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 2.2rem 1.8rem;
+  margin: 2.3rem 0 1.8rem;
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+}
+.defense-people dt { font-weight: normal; }
+.defense-people dd, .defense-people dd p:last-child { margin: 0; }
+.defense-people dd { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .defense-people dl { display: block; margin: 1.6rem 0; }
+  .defense-people dt { margin: 1.5rem 0 .45rem; color: var(--book-note); }
+}
+.sidebar-title, .sidebar-item { line-height: 1.32; }
+#quarto-sidebar .sidebar-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .25rem;
+  font-size: .99rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+#quarto-sidebar .sidebar-tools-main { display: none; }
+.thesis-tools, .thesis-actions, .edition-picker {
+  display: flex;
+  align-items: center;
+}
+.thesis-tools {
+  background: var(--bs-body-bg);
+  border-bottom: 1px solid var(--bs-border-color);
+  padding: .65rem clamp(.75rem, 3vw, 3rem);
+  gap: .5rem;
+  justify-content: space-between;
+  color: var(--book-heading);
+  font-family: var(--bs-font-sans-serif);
+}
+.thesis-tools a { color: inherit; text-decoration: none; }
+.thesis-brand { font: 600 1.18rem/1.2 Georgia, serif; text-wrap: balance; }
+.thesis-actions { gap: .25rem; }
+.edition-picker {
+  padding: .18rem;
+  border-radius: 2rem;
+  margin-right: .65rem;
+  background: var(--book-group);
+  font-size: .79rem;
+  font-weight: 650;
+}
+.edition-picker > * { padding: .32rem .68rem; border-radius: 2rem; }
+.edition-picker [aria-current] { background: var(--book-heading); color: var(--bs-body-bg); }
+.edition-picker a:hover { text-decoration: underline; }
+.thesis-tools :is(.tool-icon, .quarto-color-scheme-toggle) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 50%;
+  font-size: 1.15rem;
+}
+.thesis-tools :is(.tool-icon, .quarto-color-scheme-toggle):hover {
+  background: var(--book-group);
+}
+.thesis-tools i { display: flex; }
+@media (max-width: 560px) {
+  .thesis-tools { padding: .5rem; }
+  .thesis-brand { font-size: .96rem; }
+  .thesis-actions { gap: 0; }
+  .edition-picker { margin-right: .15rem; }
+  .edition-picker > * { padding: .32rem .48rem; }
+  .thesis-tools :is(.tool-icon, .quarto-color-scheme-toggle) { width: 2rem; }
+}
+#quarto-sidebar .sidebar-item { padding-block: .22rem; }
+.notes, figcaption { font-size: .9rem; }
+.notes { margin-bottom: 1.5rem; color: var(--book-note); }
+.notes p { margin-bottom: .45rem; }
+.quarto-float-tbl > div, main > .table-scroll, span[id^="eq-"] {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+main table.table { font-size: .86rem; line-height: 1.45; }
+main table.table :is(th,td) {
+  white-space: nowrap;
+  padding: .5rem .65rem;
+  vertical-align: middle;
+}
+main table.table tr > [colspan]:only-child {
+  text-align: left !important;
+  color: var(--book-heading);
+  background: var(--book-group);
+  font-weight: 600;
+}
+main table.table tbody tr:hover > td { background: var(--book-hover); }
+main math { font-size: 1.06em; }
+main .figure-img { height: auto; }
+/* Keep axes and labels on transparent plots readable without changing data colors. */
+.quarto-dark main .figure-img, .quarto-dark .gslide-image img { background: white; }
+#refs .csl-entry, main p { overflow-wrap: anywhere; }
+@media (max-width: 680px) {
+  .quarto-layout-row { flex-wrap: wrap; }
+  .quarto-layout-row .quarto-layout-cell { flex-basis: 100% !important; }
+  .quarto-layout-cell img { max-height: 80vh; object-fit: contain; }
+}
+.spectrum-label {
+  display: block;
+  text-align: center;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+  margin-top: .75rem;
+}
+@media (max-width: 640px) {
+  #title-block-header.quarto-title-block.default .quarto-title-meta-author {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .2rem;
+  }
+  #title-block-header .quarto-title-meta-author > :nth-child(2) {
+    grid-row: 3;
+    margin-top: .6rem;
+  }
+  #title-block-header .quarto-title-meta-author > :nth-child(3) { grid-row: 2; }
+  #title-block-header .quarto-title-meta-author > * { grid-column: 1; }
+  .quarto-title-meta-author p { white-space: normal; }
+}
+@media (max-width: 370px) {
+  .thesis-tools { flex-direction: column; gap: .25rem; }
+  .thesis-actions { gap: .6rem; }
+}
